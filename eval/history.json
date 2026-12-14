@@ -1,0 +1,377 @@
+[
+ {
+  "at": "2026-12-14T22:53:55.591Z",
+  "version": "v7",
+  "engine": {
+   "roadmap": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "search": {
+    "top_hit": 100,
+    "cases": 268,
+    "out_of_catalog_explained": 93.8,
+    "out_cases": 32
+   },
+   "retrieval": {
+    "top1": 96.7,
+    "top3": 100,
+    "mrr": 0.983,
+    "cases": 30,
+    "misses": []
+   },
+   "guardrails": {
+    "spoilers_blocked": "8/8",
+    "clean_passed": "8/8",
+    "shipped_text_flagged": 0,
+    "shipped_text": 307,
+    "title_matching": "5/5"
+   },
+   "coverage": {
+    "titles": 95,
+    "links": 212,
+    "links_with_reason": 212,
+    "assistant_cases": 40,
+    "bad_case_ids": 0
+   },
+   "doomsday_nights": {
+    "2h": 7,
+    "3h": 6,
+    "4h": 4
+   }
+  },
+  "versions": {
+   "v4": {
+    "must_have_recall": 88.6,
+    "titles_complete": "12/15",
+    "avg_padding": 8.9,
+    "avg_titles": 12.7,
+    "nice_in_more_context": 98.3
+   },
+   "v5": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v6": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v7": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   }
+  }
+ },
+ {
+  "at": "2026-12-14T22:57:52.937Z",
+  "version": "v7",
+  "engine": {
+   "roadmap": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "search": {
+    "top_hit": 100,
+    "cases": 268,
+    "out_of_catalog_explained": 93.8,
+    "out_cases": 32
+   },
+   "retrieval": {
+    "top1": 96.7,
+    "top3": 100,
+    "mrr": 0.983,
+    "cases": 30,
+    "misses": []
+   },
+   "guardrails": {
+    "spoilers_blocked": "8/8",
+    "clean_passed": "8/8",
+    "shipped_text_flagged": 0,
+    "shipped_text": 307,
+    "title_matching": "5/5"
+   },
+   "coverage": {
+    "titles": 95,
+    "links": 212,
+    "links_with_reason": 212,
+    "assistant_cases": 40,
+    "bad_case_ids": 0
+   },
+   "doomsday_nights": {
+    "2h": 7,
+    "3h": 6,
+    "4h": 4
+   }
+  },
+  "versions": {
+   "v4": {
+    "must_have_recall": 88.6,
+    "titles_complete": "12/15",
+    "avg_padding": 8.9,
+    "avg_titles": 12.7,
+    "nice_in_more_context": 98.3
+   },
+   "v5": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v6": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v7": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   }
+  }
+ },
+ {
+  "at": "2026-12-14T22:58:02.748Z",
+  "version": "v7",
+  "engine": {
+   "roadmap": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "search": {
+    "top_hit": 100,
+    "cases": 268,
+    "out_of_catalog_explained": 100,
+    "out_cases": 32
+   },
+   "retrieval": {
+    "top1": 96.7,
+    "top3": 100,
+    "mrr": 0.983,
+    "cases": 30,
+    "misses": []
+   },
+   "guardrails": {
+    "spoilers_blocked": "8/8",
+    "clean_passed": "8/8",
+    "shipped_text_flagged": 0,
+    "shipped_text": 307,
+    "title_matching": "5/5"
+   },
+   "coverage": {
+    "titles": 95,
+    "links": 212,
+    "links_with_reason": 212,
+    "assistant_cases": 40,
+    "bad_case_ids": 0
+   },
+   "doomsday_nights": {
+    "2h": 7,
+    "3h": 6,
+    "4h": 4
+   }
+  },
+  "versions": {
+   "v4": {
+    "must_have_recall": 88.6,
+    "titles_complete": "12/15",
+    "avg_padding": 8.9,
+    "avg_titles": 12.7,
+    "nice_in_more_context": 98.3
+   },
+   "v5": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v6": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v7": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   }
+  }
+ },
+ {
+  "at": "2026-12-14T23:03:30.659Z",
+  "version": "v7",
+  "engine": {
+   "roadmap": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "search": {
+    "top_hit": 100,
+    "cases": 268,
+    "out_of_catalog_explained": 100,
+    "out_cases": 32
+   },
+   "retrieval": {
+    "top1": 96.7,
+    "top3": 100,
+    "mrr": 0.983,
+    "cases": 30,
+    "misses": []
+   },
+   "guardrails": {
+    "spoilers_blocked": "8/8",
+    "clean_passed": "8/8",
+    "shipped_text_flagged": 0,
+    "shipped_text": 307,
+    "title_matching": "5/5"
+   },
+   "coverage": {
+    "titles": 95,
+    "links": 212,
+    "links_with_reason": 212,
+    "assistant_cases": 40,
+    "bad_case_ids": 0
+   },
+   "doomsday_nights": {
+    "2h": 7,
+    "3h": 6,
+    "4h": 4
+   }
+  },
+  "versions": {
+   "v4": {
+    "must_have_recall": 88.6,
+    "titles_complete": "12/15",
+    "avg_padding": 8.9,
+    "avg_titles": 12.7,
+    "nice_in_more_context": 98.3
+   },
+   "v5": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v6": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v7": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   }
+  }
+ },
+ {
+  "at": "2026-12-14T23:17:37.202Z",
+  "version": "v7",
+  "engine": {
+   "roadmap": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "search": {
+    "top_hit": 100,
+    "cases": 268,
+    "out_of_catalog_explained": 100,
+    "out_cases": 32
+   },
+   "retrieval": {
+    "top1": 96.7,
+    "top3": 100,
+    "mrr": 0.983,
+    "cases": 30,
+    "misses": []
+   },
+   "guardrails": {
+    "spoilers_blocked": "8/8",
+    "clean_passed": "8/8",
+    "shipped_text_flagged": 0,
+    "shipped_text": 307,
+    "title_matching": "5/5"
+   },
+   "coverage": {
+    "titles": 95,
+    "links": 212,
+    "links_with_reason": 212,
+    "assistant_cases": 40,
+    "bad_case_ids": 0
+   },
+   "doomsday_nights": {
+    "2h": 7,
+    "3h": 6,
+    "4h": 4
+   }
+  },
+  "versions": {
+   "v4": {
+    "must_have_recall": 88.6,
+    "titles_complete": "12/15",
+    "avg_padding": 8.9,
+    "avg_titles": 12.7,
+    "nice_in_more_context": 98.3
+   },
+   "v5": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v6": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   },
+   "v7": {
+    "must_have_recall": 100,
+    "titles_complete": "15/15",
+    "avg_padding": 0,
+    "avg_titles": 2.3,
+    "nice_in_more_context": 78
+   }
+  }
+ }
+]

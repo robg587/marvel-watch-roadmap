@@ -1,0 +1,15 @@
+{
+  "name": "marvel-watch-roadmap",
+  "version": "7.0.0",
+  "private": true,
+  "description": "Pick a Marvel title and get what to watch first. Single-page app with retrieval, a tool-using assistant, evals and an MCP server.",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node build.js && node tests.js",
+    "eval": "node eval/run.js",
+    "mcp": "node mcp/server.js",
+    "test:mcp": "node mcp/test.js",
+    "sim": "node sim/simulate.js index.html 1000"
+  },
+  "license": "MIT"
+}

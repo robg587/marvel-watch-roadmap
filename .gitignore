@@ -1,0 +1,6 @@
+node_modules/
+*.log
+sim/results*.json
+sim/v*.html
+.DS_Store
+RESUME-BULLETS.md
