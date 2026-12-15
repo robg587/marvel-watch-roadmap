@@ -1,0 +1,27 @@
+{
+ "note": "Frozen before any solver code exists. Expectations come from TIME-BUDGET-DESIGN.md and the engine lists, not from solver output. Value rule used for expectations: direct written link of the target = 10, other Essentials = 5, Full context only = 1, inferred link on an unreleased target = half. Key episodes = 80% value where a guide exists. Ties: fewer items, then earlier release.",
+ "defaults": {"tv": true, "ext": true},
+ "cases": [
+  {"id":"T01","target":"iw","budget":480,"mustInclude":["gotg","cw","ds"],"mustExclude":["rag"],"saysEssentialsDontFit":true,"why":"Four direct links (513 min) don't fit. Any three are worth the same, so the tie goes to the earliest three"},
+  {"id":"T02","target":"iw","budget":1440,"mustInclude":["av","gotg","aou","cw","ds","gotg2","hc","rag","bp"],"saysEssentialsDontFit":false,"why":"All nine essentials (about 20 h) fit"},
+  {"id":"T03","target":"thun","budget":180,"mustInclude":["bw"],"mustExclude":["fws"],"saysEssentialsDontFit":true,"why":"Essentials need about 6.7 h. Black Widow is the direct link and fits"},
+  {"id":"T04","target":"thun","budget":480,"mustInclude":["bw","fws"],"fullSeason":["fws"],"saysEssentialsDontFit":false,"why":"Both essentials fit. FATWS has no key-episode guide, so the full season is used"},
+  {"id":"T05","target":"doomsday","budget":120,"mustInclude":["cabnw"],"maxItems":1,"saysEssentialsDontFit":true,"why":"Only one title fits. Confirmed links beat inferred ones. Brave New World and First Steps tie, and the earlier release wins"},
+  {"id":"T06","target":"doomsday","budget":360,"mustInclude":["cabnw","thun","ff"],"mustExclude":["eg","dp","loki2"],"saysEssentialsDontFit":true,"why":"Three confirmed films fit exactly in 360 min. Same budget as C01 case C22"},
+  {"id":"T07","target":"doomsday","budget":720,"mustInclude":["loki2","cabnw","thun","ff"],"saysEssentialsDontFit":true,"why":"All four confirmed links fit. Swapping Loki for Endgame and Deadpool & Wolverine scores the same but needs more items"},
+  {"id":"T08","target":"nwh","budget":240,"mustInclude":["ffh"],"saysEssentialsDontFit":true,"why":"Far From Home is the only direct link that fits with room left for nothing essential"},
+  {"id":"T09","target":"dp","budget":300,"mustInclude":["dp1","dp2"],"mustExclude":["logan"],"saysEssentialsDontFit":true,"why":"Both Deadpool films fit. Logan doesn't fit after them"},
+  {"id":"T10","target":"mom","budget":240,"mustInclude":["ds"],"mustExclude":["wv"],"saysEssentialsDontFit":true,"why":"WandaVision (405 min) can't fit. Doctor Strange can"},
+  {"id":"T11","target":"marvels","budget":240,"mustInclude":["cm"],"mustExclude":["msm"],"saysEssentialsDontFit":true,"why":"Ms. Marvel (270 min, no guide) is over budget on its own"},
+  {"id":"T12","target":"eg","budget":180,"seen":["iw"],"exactlyOneOf":["aw","cm"],"mustExclude":["iw"],"saysEssentialsDontFit":true,"why":"Infinity War is seen. Ant-Man and the Wasp and Captain Marvel are direct links worth full value, and only one fits"}
+ ],
+ "properties": [
+  "P1 Over budget: no plan exceeds its budget, for every title and every preset (30, 120, 360, 720, 1440 min).",
+  "P2 Direct links first: no lower-value title is chosen while a direct link that would fit in its place is skipped.",
+  "P3 Value never goes down as the budget goes up.",
+  "P4 Every skipped candidate has a reason, and reasons pass the spoiler word check.",
+  "P5 Deterministic: the same inputs give the same plan.",
+  "P6 Never worse than cutting the Essentials list in order at the same budget, measured by total value.",
+  "P7 Seen titles and filtered-out titles never appear."
+ ]
+}
