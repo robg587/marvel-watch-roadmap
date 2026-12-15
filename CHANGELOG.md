@@ -5,6 +5,7 @@ Each entry gives the problem, its root cause, the change, what I expected, what 
 
 ## 9.0.0-rc.1, December 15, 2026, engine v9 (branch only, not live)
 
+- **Changed (content, B11).** The reason on The First Avenger for The Winter Soldier no longer names Bucky. It now reads "Steve's origin, plus Peggy Carter and Hydra from his war years." Lists are unchanged.
 - **Changed (engine).** Continuity lines. A character's earlier film counts as their own story only if the target can see that film's timeline. Only the on-screen X-Men reset in Days of Future Past is marked. Written story links still cross lines, so Days of Future Past keeps both timelines. Titles the rule leaves out move to Full context with a reason.
 - **Measured.** 48 of 2,280 lists changed, all for First Class, Apocalypse and Dark Phoenix, each reviewed in eval/v9/V9-REPORT.md. R03 list cases unchanged at 42 of 44. R04 list cases, rescored as regression, went from 13 of 16 with 6 unneeded titles to 15 of 16 with none. C01 for our app went from 18 to 19 of 20 with no unneeded hours. All tests pass.
 - **Limits.** R04 is no longer blind, so these are regression numbers. Thunderbolts* still misses Ant-Man and the Wasp until the cast review. A blind R05 set is the real test.
