@@ -1,5 +1,7 @@
 # Sharing the beta
 
+**There is also a public site** that works without a Claude account, once GitHub Pages is switched on: https://robg587.github.io/marvel-watch-roadmap/ . It has the same lists but no AI planner, group or in-app feedback. See PUBLIC-SITE.md. Use it for friends who don't have Claude.
+
 The app is a claude.ai artifact. Only you can change who sees it, from the artifact's **Share** menu on claude.ai. Claude can't change sharing.
 
 **Link.** https://claude.ai/artifact/VnVh9XuUFehD86z611W7SL

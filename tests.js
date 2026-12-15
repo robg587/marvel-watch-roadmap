@@ -234,7 +234,7 @@ await p.click('#m-full');await p.uncheck('#f-tv');await p.waitForTimeout(80);
 ok((await p.textContent('#warn')).includes('context'),'full context warns about hidden context titles, got '+await p.textContent('#warn'));
 await p.check('#f-tv');await p.click('#m-ess');await p.waitForTimeout(80);
 // old saved modes move to the new ones
-for(const [o,n] of [['more','ess'],['all','full'],['ess','ess'],['crash','crash'],['bogus','ess']]){await p.evaluate(m=>localStorage.setItem('mcu-road',JSON.stringify({m})),o);await p.reload();await p.waitForTimeout(150);
+for(const [o,n] of [['more','ess'],['all','full'],['ess','ess'],['crash','crash'],['bogus','ess']]){await p.evaluate(m=>{localStorage.setItem('mcu-road',JSON.stringify({m}));history.replaceState(null,'',location.pathname+'#'+location.hash.slice(1).split('&')[0])},o);await p.reload();await p.waitForTimeout(150);
   ok((await p.getAttribute('#m-'+n,'aria-pressed'))==='true',`saved mode ${o} should open as ${n}`)}
 await p.evaluate(()=>localStorage.clear());await p.reload();await p.waitForTimeout(150);
 // X-Men '97 roadmap
@@ -245,7 +245,8 @@ await p.click('#copy');await p.waitForTimeout(100);
 ok(await p.$eval('#cpbox',x=>!x.hidden&&x.value.includes('1.')),'copy fallback shows the list');
 
 // ---------- 5. v4 features ----------
-await p.evaluate(()=>localStorage.clear());await p.goto(URL+'#doomsday');await p.waitForTimeout(200);
+// 8.2.0: settings now ride in the link, so start from a clean link and reload
+await p.evaluate(()=>{localStorage.clear();history.replaceState(null,'',location.pathname+'#doomsday')});await p.reload();await p.waitForTimeout(200);
 // day plan: with today = Dec 14, 2026, Doomsday is 4 days out
 await p.evaluate(()=>{window.__TODAY='2026-12-14T12:00:00';MCU.render()});await p.waitForTimeout(50);
 ok((await p.$eval('#p-days',x=>x.value))==='4','plan defaults to days until release, got '+await p.$eval('#p-days',x=>x.value));

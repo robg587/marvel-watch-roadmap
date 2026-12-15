@@ -27,7 +27,7 @@ let diff=0,raw=0,opt=0;for(const k of ka){if(A.out[k]!==B.out[k])raw++;if(noBg(A
 ok(diff===0,'default lists are the v8 lists minus background items');ok(opt===0,'opt-in lists identical to v8');console.log(`lists that lost background items: ${raw}`);const errsN=Object.values(B.out).filter(v=>v.startsWith('ERR:'));console.log('lists that throw in both builds:',errsN.length,[...new Set(errsN)].slice(0,3),Object.keys(B.out).filter(k=>B.out[k].startsWith('ERR:')).slice(0,6));console.log(`engine lists compared: ${ka.length}, differences: ${diff}`);
 let cd=0,kn=0;for(const k of Object.keys(A.cards)){if(A.cards[k]!==B.cards[k])kn++;if(A.cards[k]!==noKn(B.cards[k])){cd++;if(cd<5)console.log('CARD DIFF',k)}}
 ok(cd===0&&Object.keys(A.cards).length>=285,'rendered roadmaps identical');console.log(`rendered roadmaps compared: ${Object.keys(A.cards).length}, differences: ${cd}, with key-episode note: ${kn}`);
-fs.writeFileSync(path.join(R,'eval','output-diff-8.2.0.json'),JSON.stringify({old:'eval/benchmark/R03-build.html',new:'index.html',lists:ka.length,listDiffs:diff,listsLosingBg:raw,optInDiffs:opt,cardsWithKeyNote:kn,throwInBoth:Object.keys(B.out).filter(k=>B.out[k].startsWith('ERR:')),rendered:Object.keys(A.cards).length,renderedDiffs:cd},null,1));
+fs.writeFileSync(path.join(R,'eval','output-diff-8.3.0.json'),JSON.stringify({old:'eval/benchmark/R03-build.html',new:'index.html',lists:ka.length,listDiffs:diff,listsLosingBg:raw,optInDiffs:opt,cardsWithKeyNote:kn,throwInBoth:Object.keys(B.out).filter(k=>B.out[k].startsWith('ERR:')),rendered:Object.keys(A.cards).length,renderedDiffs:cd},null,1));
 
 // beta label, disclaimer, version
 const cx=await b.newContext();await cx.addInitScript(()=>{window.__UID='me';window.__OWNER=true});await cx.addInitScript({path:R+'/fakeclaude.js'});
@@ -35,7 +35,7 @@ const p=await cx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message
 await p.goto(NEW+'#thun');await p.waitForTimeout(300);
 ok((await p.textContent('.beta'))==='Fan-made Beta','beta label');
 ok(/Not affiliated with or endorsed by Marvel, Disney, Sony, Fox or Netflix/.test(await p.textContent('footer')),'disclaimer');
-ok(/Beta 8\.2\.0\. Recommendation engine v8/.test(await p.textContent('#ver')),'version line');
+ok(/Beta 8\.3\.0\. Recommendation engine v8/.test(await p.textContent('#ver')),'version line');
 ok(!(await p.evaluate(()=>document.getElementById('fb').open)),'feedback closed by default');
 // form
 await p.click('#fb summary');
@@ -49,7 +49,7 @@ await p.click('#fb-un li:first-child label');await p.fill('#fb-miss','Ant-Man an
 await p.click('#fb-send');await p.waitForTimeout(150);
 ok(/saved/.test(await p.textContent('#fb-msg')),'saved message');
 let st=await p.evaluate(()=>window.__STORE.feedback.me.items);
-ok(st.length===1&&st[0].target==='thun'&&st[0].mode==='ess'&&st[0].rel===4&&st[0].ease===5&&st[0].again==='yes'&&st[0].unneeded.length===1&&st[0].list.length===2&&st[0].app==='8.2.0'&&st[0].engine==='v8','record fields');
+ok(st.length===1&&st[0].target==='thun'&&st[0].mode==='ess'&&st[0].rel===4&&st[0].ease===5&&st[0].again==='yes'&&st[0].unneeded.length===1&&st[0].list.length===2&&st[0].app==='8.3.0'&&st[0].engine==='v8','record fields');
 ok(!('n' in st[0])&&!('name' in st[0])&&!('w' in st[0]),'no name or seen list stored');
 ok((await p.inputValue('#fb-miss'))===''&&!(await p.locator('#fb input:checked').count()),'form reset');
 await p.click('#m-full');await p.click('label:has(input[name=fb-rel][value="2"])');await p.click('#fb-send');await p.waitForTimeout(150);

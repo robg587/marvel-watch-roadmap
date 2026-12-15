@@ -298,6 +298,13 @@ try{const o=JSON.parse(localStorage.getItem('mcu-road')||'{}');if(o&&typeof o===
 // v8 levels are crash/ess/full. v5 to v7 used ess/more/all: "more" was essentials plus a few extras, "all" the long chain.
 if(S.m==='more')S.m='ess';if(S.m==='all')S.m='full';if(!['crash','ess','full'].includes(S.m))S.m='ess';
 const save=()=>{try{localStorage.setItem('mcu-road',JSON.stringify(S))}catch(e){}};
+// 8.2.0: a link can carry the view settings, like #thun&m=crash&tv=0. Seen marks never go in a link.
+const HK={m:['crash','ess','full'],o:['rel','story']},HB=['tv','ext','key'];
+function readHash(){const [t,...kv]=location.hash.slice(1).split('&');let ch=false;
+  for(const p of kv){const [k,v]=p.split('=');if(HK[k]&&HK[k].includes(v)){if(S[k]!==v){S[k]=v;ch=true}}else if(HB.includes(k)&&(v==='0'||v==='1')){if(S[k]!==(v==='1')){S[k]=v==='1';ch=true}}}
+  return {t:decodeURIComponent(t||''),ch}}
+// the address bar shows only settings that differ from the defaults; a copied link spells them all out
+const hashFor=all=>S.t+[...Object.keys(HK),...HB].filter(k=>all||S[k]!==DEF[k]).map(k=>'&'+k+'='+(HB.includes(k)?+S[k]:S[k])).join('');
 const shown=x=>(S.tv||x.ty==='m')&&(S.ext||x.st==='M');
 const planAll=(t,o)=>E.plan(t,o||S);
 // 8.2.0: when filters hide a title, v8 pulls in the films behind it as 'bg' items. That surprised people who turned TV off
@@ -391,7 +398,7 @@ function render(){
   $('thru').innerHTML='<option value="">Pick a title</option>'+L.map((x,i)=>`<option value="${i}">${i+1}. ${esc(x.t)}</option>`).join('');
   const nx=L.find(x=>!S.w[x.id]);
   $('nx').textContent=nx?`${nx.t} (${yr(nx.d)})`:g.t;
-  if(location.hash.slice(1)!==S.t&&!/^(eval|label|feedback)$/.test(location.hash.slice(1)))history.replaceState(null,'','#'+S.t);
+  if(location.hash.slice(1)!==hashFor()&&!/^(eval|label|feedback)$/.test(location.hash.slice(1)))history.replaceState(null,'','#'+hashFor());
   $('cpbox').hidden=true;
   renderPlan(L,g);renderGroup(L);renderVotes();syncMine();if(typeof fbSync==='function')fbSync();
   save();
@@ -484,7 +491,7 @@ async function connect(){
       const mine=VOTE.list.find(v=>v.id===G.uid);if(mine)VOTE.mine=new Set(mine.p);renderVotes()},()=>{});
   }catch(e){clearTimeout(timer);G.state='error';renderGroup()}
 }
-function pick(id){if(!by[id])return;S.t=id;hide();q.value='';if(location.hash.slice(1)!==id)location.hash=id;render();q.blur();document.querySelector('main').scrollIntoView({block:'start'})}
+function pick(id){if(!by[id])return;S.t=id;hide();q.value='';if(location.hash.slice(1).split('&')[0]!==id)location.hash=hashFor().replace(/^[^&]*/,id);render();q.blur();document.querySelector('main').scrollIntoView({block:'start'})}
 // search
 const q=$('q'),ul=$('sugg');let hits=[],sel=0;
 function hide(){ul.hidden=true;q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant')}
@@ -540,11 +547,11 @@ $('copy').onclick=async()=>{
   if(await cp(txt)){box.hidden=true;say('List copied. Paste it in a text to your friends.')}
   else{box.value=txt;box.hidden=false;box.focus();box.select();say('Copying was blocked here, so the list is below. It\'s already selected. Copy it from there.')}
 };
-$('link').onclick=async()=>{const box=$('cpbox');if(await cp(location.href)){box.hidden=true;say('Link copied. It opens on this roadmap.')}else{box.value=location.href;box.hidden=false;box.focus();box.select();say('Copying was blocked here, so the link is below, already selected.')}};
+$('link').onclick=async()=>{const box=$('cpbox'),u=location.href.split('#')[0]+'#'+hashFor(true);if(await cp(u)){box.hidden=true;say('Link copied. It opens on this roadmap with your settings.')}else{box.value=u;box.hidden=false;box.focus();box.select();say('Copying was blocked here, so the link is below, already selected.')}};
 $('thru').onchange=e=>{const v=e.target.value;if(v==='')return;const L=plan(S.t).filter(shown);L.slice(0,+v+1).forEach(x=>S.w[x.id]=1);render();say(`Marked ${+v+1} titles as seen.`)};
 $('clr').onclick=()=>{S.w={};render();say('Checks cleared.')};
-window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(by[h]&&h!==S.t){S.t=h;render()}});
-const h0=location.hash.slice(1);if(by[h0])S.t=h0;
+window.addEventListener('hashchange',()=>{const h=readHash();if(by[h.t]&&(h.t!==S.t||h.ch)){S.t=h.t;render()}});
+{const h0=readHash();if(by[h0.t])S.t=h0.t}
 if(!by[S.t])S.t=DEF.t;
 /*@AI*/
 window.MCU={D,by,plan:(t,o)=>plan(t,{...S,...o}),shown,buildPlan:(t,h,o)=>buildPlan(plan(t,{...S,...(o||{})}).filter(shown),h),KE,WHY,G,render,E,AI,askAI,LAB,scoreCase,totals,engineScores,agreement,route};

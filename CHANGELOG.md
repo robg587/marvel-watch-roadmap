@@ -3,6 +3,15 @@
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
 
+## 8.3.0, December 15, 2026, shareable settings and a public site
+
+Interface and build only. The engine is still v8, byte-identical.
+
+- **Added.** Links carry the view settings, for example `#thun&m=crash&tv=0`. The address bar shows only settings that differ from the defaults. "Copy link" spells them all out, so a friend sees the same list. Seen marks never go in a link. Bad values are ignored.
+- **Added.** A public static site for GitHub Pages, built from the same sources by `build-public.js` into `docs/`. It has the planner, 95 title pages, a title index, an about page with known issues, a feedback questionnaire that sends nothing, and a sitemap. The AI planner, watch group, votes, in-app feedback and eval lab are removed, because they need Claude's platform. Fonts are served from the site. See PUBLIC-SITE.md.
+- **Measured.** 1,914 app checks, 33 beta checks and 52 public-site checks pass. Lists are unchanged from 8.2.0.
+- **Limits.** Pages has to be switched on in the repo settings. The site shows v8's known mistakes, and the about page lists them.
+
 ## 8.2.0, December 15, 2026, two interface fixes
 
 Interface changes only. The recommendation engine is still v8. `src/engine.js` and `src/evalcases.js` are byte-identical to 8.1.0-beta.1.

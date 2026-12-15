@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://robg587.github.io/marvel-watch-roadmap/sitemap.xml

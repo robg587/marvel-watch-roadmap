@@ -1,6 +1,6 @@
 # Standalone website: feasibility
 
-**Status.** Assessment only. Nothing has been bought or deployed.
+**Status.** Built as recommended below. See PUBLIC-SITE.md. Nothing has been bought.
 
 ## Why it matters more after C01
 
