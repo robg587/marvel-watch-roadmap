@@ -83,8 +83,11 @@ ok(!kinds.length,'mode kinds: '+kinds.slice(0,5).join('; '));
 const whys=await p.evaluate(()=>Object.values(MCU.WHY));
 for(const w of whys)ok(!spoil.test(w)&&!w.includes('\u2014'),'possible spoiler in reason: '+w);
 // a hidden essential is walked through: series off, Doomsday still reaches The Avengers behind Loki
-const hid=await p.evaluate(()=>MCU.plan('doomsday',{m:'ess',o:'rel',tv:false,ext:true}).filter(x=>x.id==='av'||x.id==='loki2').map(x=>x.id+':'+x.kind).sort().join());
+// 8.2.0: the walk-through only shows when asked for (bgo). By default the hidden show is warned about, nothing is added.
+const hid=await p.evaluate(()=>MCU.plan('doomsday',{m:'ess',o:'rel',tv:false,ext:true,bgo:true}).filter(x=>x.id==='av'||x.id==='loki2').map(x=>x.id+':'+x.kind).sort().join());
 ok(hid==='av:bg,loki2:ess','hidden walk-through, got '+hid);
+const hid0=await p.evaluate(()=>MCU.plan('doomsday',{m:'ess',o:'rel',tv:false,ext:true,bgo:false}).filter(x=>x.kind==='bg').length);
+ok(hid0===0,'B5: no background titles by default, got '+hid0);
 // release order is sorted by date
 const rel=await p.evaluate(()=>MCU.plan('doomsday',{m:'all',o:'rel',tv:true,ext:true}).map(x=>x.d));
 ok(rel.every((d,i)=>!i||rel[i-1]<=d),'release order not sorted');
@@ -156,7 +159,24 @@ ok(/hours/.test(await p.textContent('#tl')),'time left shows hours');
 await p.click('#o-story');await p.waitForTimeout(100);
 const first=await p.textContent('.st h3');ok(first.includes('Captain Marvel'),'story order starts with Captain Marvel (set in 1995), got '+first);
 await p.click('#m-crash');await p.waitForTimeout(50);ok((await p.getAttribute('#m-crash','aria-pressed'))==='true'&&(await p.textContent('#rs')).startsWith('Crash course.'),'crash course button');
-await p.uncheck('#f-tv');await p.waitForTimeout(80);ok((await p.textContent('.road')).includes('Background for'),'background cards say what they are for');await p.check('#f-tv');
+// B5: turning TV off never makes the list longer, unless the person asks for the background titles
+{const n0=+(await p.textContent('#n'));await p.uncheck('#f-tv');await p.waitForTimeout(80);const n1=+(await p.textContent('#n'));
+ok(n1<=n0,`B5: TV off does not grow the list (${n0} to ${n1})`);ok(!(await p.textContent('.road')).includes('Background for'),'B5: no background cards by default');
+const add=p.locator('#bgadd');if(await add.count()){ok(/Add what the hidden titles build on \(\d+ more, \+[\d.]+ hours\)/.test(await add.textContent()),'B5: opt-in button names count and hours');
+await add.click();await p.waitForTimeout(80);ok((await p.textContent('.road')).includes('Background for'),'background cards say what they are for');
+await p.click('#bgdrop');await p.waitForTimeout(80);ok(+(await p.textContent('#n'))===n1,'B5: remove puts the list back')}
+else ok(false,'B5: opt-in button missing');
+await p.check('#f-tv')}
+// B6: with key episodes on, long shows without a guide say so; a list with only such shows says so near the toggle
+{const st=await p.evaluate(()=>({t:MCU.E.by?location.hash:'',}));await p.evaluate(()=>{location.hash='def'});await p.waitForTimeout(120);
+await p.check('#f-key');await p.waitForTimeout(60);const road=await p.textContent('.road');
+ok(/No key-episode guide for this show yet/.test(road),'B6: per-card note on long shows without a guide');
+const kn=await p.evaluate(()=>{const e=document.getElementById('keynote');return e.hidden?'':e.textContent});
+const hasKE=await p.evaluate(()=>MCU.plan('def').filter(MCU.shown).some(x=>MCU.KE[x.id]));
+ok(hasKE?kn==='':/None of the long shows/.test(kn),'B6: toggle note matches guide coverage');
+await p.evaluate(()=>{location.hash='aou'});await p.waitForTimeout(120);
+ok(!/No key-episode guide/.test(await p.textContent('.road')),'B6: no note on film-only lists');
+await p.evaluate(h=>{location.hash=h},st.t||'doomsday');await p.waitForTimeout(120)}
 await p.click('#o-rel');await p.click('#m-ess');await p.waitForTimeout(50);ok((await p.textContent('#n'))==='6','essentials count in UI');
 // hash load of unknown id falls back
 await p.goto(URL+'#nonsense');await p.waitForTimeout(200);ok((await p.textContent('#rt')).startsWith('Before'),'unknown hash still renders');

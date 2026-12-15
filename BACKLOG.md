@@ -10,8 +10,8 @@
 | P1 | B2. Cast metadata accuracy and independent review | MW-58, MW-35, MW-06 | Data quality |
 | P2 | B3. Ghost context for Thunderbolts* | MW-58 | Data (resolved through B2) |
 | P2 | B4. Extra titles before revised X-Men timelines | MW-64, MW-65 | Acceptance tests for B1 |
-| P2 | B5. Replacement titles when TV series are turned off | MW-70 | Interface behavior |
-| P3 | B6. No disclosure when Key Episodes Only has no effect | MW-73 | Interface disclosure |
+| Done in 8.2.0 | B5. Replacement titles when TV series are turned off | MW-70 | Interface behavior |
+| Done in 8.2.0 | B6. No disclosure when Key Episodes Only has no effect | MW-73 | Interface disclosure |
 
 ---
 
@@ -67,6 +67,8 @@
 
 ## B5. Replacement titles when TV series are turned off (P2)
 
+**Status. Fixed in 8.2.0.** Background titles now need an opt-in button. See CHANGELOG.
+
 - **Observed.** For Thunderbolts*, turning off TV and specials hid The Falcon and the Winter Soldier but added three background films. Viewing time went from 6 hours 44 minutes to 9 hours 58 minutes (up 48%). A warning names the hidden series.
 - **Suspected root cause.** A v5 design choice. When a filter hides an essential title, the engine "walks through" it and adds what it builds on, so the story is not lost. It does this without asking.
 - **User impact.** A filter people use to save time can make the list longer. That works against what the user just asked for.
@@ -80,6 +82,8 @@
   - Tests cover the opt-in path and the default path.
 
 ## B6. No disclosure when Key Episodes Only has no effect (P3)
+
+**Status. Fixed in 8.2.0.** Cards and the toggle now say when no guide exists. See CHANGELOG.
 
 - **Observed.** For Doctor Strange in the Multiverse of Madness, Key Episodes Only changed nothing. WandaVision, the only series on the list, has no key-episode data. Runtime stayed at 817 minutes.
 - **Suspected root cause.** Key-episode data exists for only 4 series (Agents of S.H.I.E.L.D., Daredevil, X-Men: The Animated Series, What If...?). The toggle is global, and nothing tells the user which series lack data.

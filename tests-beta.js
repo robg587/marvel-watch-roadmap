@@ -1,29 +1,33 @@
-// Beta 8.1.0 checks. (1) Every recommendation list is identical to the evaluated v8 build (eval/benchmark/R03-build.html,
+// Beta checks, updated for 8.2.0. (1) Every recommendation list matches to the evaluated v8 build (eval/benchmark/R03-build.html,
 // the same build R04 ran on). (2) Beta label, disclaimer, version line. (3) Feedback form, storage, owner export.
 const {chromium}=require('playwright'),path=require('path'),fs=require('fs');
 const R=__dirname,OLD='file://'+R+'/eval/benchmark/R03-build.html',NEW='file://'+R+'/index.html';
 let pass=0,fail=0;const ok=(c,m)=>{if(c)pass++;else{fail++;console.log('FAIL',m)}};
 (async()=>{
 const b=await chromium.launch();
-const dump=async url=>{const cx=await b.newContext();await cx.addInitScript(()=>{window.__TODAY='2026-12-15T12:00:00'});const p=await cx.newPage();await p.goto(url+'#doomsday');await p.waitForTimeout(300);
-  const out=await p.evaluate(()=>{const M=window.MCU,o={};
+const dump=async (url,bgo)=>{const cx=await b.newContext();await cx.addInitScript(()=>{window.__TODAY='2026-12-15T12:00:00'});const p=await cx.newPage();await p.goto(url+'#doomsday');await p.waitForTimeout(300);
+  const out=await p.evaluate(bgo=>{const M=window.MCU,o={};
     for(const id of Object.keys(M.by)){const x={id};for(const m of ['crash','ess','full'])for(const ord of ['rel','story'])for(const tv of [true,false])for(const ext of [true,false]){
-      const opt={m,o:ord,tv,ext,hide:false,w:{}};
+      const opt={m,o:ord,tv,ext,hide:false,w:{},bgo};
       let v;try{v=M.plan(x.id,opt).map(y=>[y.id,y.kind,y.ess,y.basis,M.shown(y)].join(':')).join(',')}catch(e){v='ERR:'+e.message}o[[x.id,m,ord,tv,ext].join('|')]=v}}
-    return o});
+    return o},bgo);
   // rendered cards for every title at each level, default filters
   const cards={};
   for(const id of await p.evaluate(()=>Object.keys(window.MCU.by)))for(const m of ['crash','ess','full']){
     await p.evaluate(([id,m])=>{location.hash=id},[id,m]);await p.click('#m-'+m);
     cards[id+'|'+m]=await p.evaluate(()=>document.getElementById('road').innerHTML+'|'+document.getElementById('n').textContent+'|'+document.getElementById('tl').textContent+'|'+document.getElementById('warn').textContent+'|'+document.getElementById('prov').textContent)}
   await cx.close();return {out,cards}};
-const A=await dump(OLD),B=await dump(NEW);
+const A=await dump(OLD),B=await dump(NEW,false),C=await dump(NEW,true);
+// 8.2.0 change B5: background items stay out unless asked for. So the new default list is the old list minus 'bg' items,
+// and with the opt-in it is the old list exactly. Card HTML differs only by the B6 key-episode note.
+const noBg=v=>v.startsWith('ERR:')?v:v.split(',').filter(e=>e&&e.split(':')[1]!=='bg').join(',');
+const noKn=v=>v.replace(/<p class="kn">[^<]*<\/p>/g,'');
 const ka=Object.keys(A.out);ok(ka.length===Object.keys(B.out).length&&ka.length>2000,'same list keys '+ka.length);
-let diff=0;for(const k of ka)if(A.out[k]!==B.out[k]){diff++;if(diff<5)console.log('DIFF',k)}
-ok(diff===0,'engine lists identical');const errsN=Object.values(B.out).filter(v=>v.startsWith('ERR:'));console.log('lists that throw in both builds:',errsN.length,[...new Set(errsN)].slice(0,3),Object.keys(B.out).filter(k=>B.out[k].startsWith('ERR:')).slice(0,6));console.log(`engine lists compared: ${ka.length}, differences: ${diff}`);
-let cd=0;for(const k of Object.keys(A.cards))if(A.cards[k]!==B.cards[k]){cd++;if(cd<5)console.log('CARD DIFF',k)}
-ok(cd===0&&Object.keys(A.cards).length>=285,'rendered roadmaps identical');console.log(`rendered roadmaps compared: ${Object.keys(A.cards).length}, differences: ${cd}`);
-fs.writeFileSync(path.join(R,'eval','beta-output-diff.json'),JSON.stringify({old:'eval/benchmark/R03-build.html',new:'index.html',lists:ka.length,listDiffs:diff,throwInBoth:Object.keys(B.out).filter(k=>B.out[k].startsWith('ERR:')),rendered:Object.keys(A.cards).length,renderedDiffs:cd},null,1));
+let diff=0,raw=0,opt=0;for(const k of ka){if(A.out[k]!==B.out[k])raw++;if(noBg(A.out[k])!==B.out[k]){diff++;if(diff<5)console.log('DIFF',k)}if(A.out[k]!==C.out[k]){opt++;if(opt<5)console.log('OPT DIFF',k)}}
+ok(diff===0,'default lists are the v8 lists minus background items');ok(opt===0,'opt-in lists identical to v8');console.log(`lists that lost background items: ${raw}`);const errsN=Object.values(B.out).filter(v=>v.startsWith('ERR:'));console.log('lists that throw in both builds:',errsN.length,[...new Set(errsN)].slice(0,3),Object.keys(B.out).filter(k=>B.out[k].startsWith('ERR:')).slice(0,6));console.log(`engine lists compared: ${ka.length}, differences: ${diff}`);
+let cd=0,kn=0;for(const k of Object.keys(A.cards)){if(A.cards[k]!==B.cards[k])kn++;if(A.cards[k]!==noKn(B.cards[k])){cd++;if(cd<5)console.log('CARD DIFF',k)}}
+ok(cd===0&&Object.keys(A.cards).length>=285,'rendered roadmaps identical');console.log(`rendered roadmaps compared: ${Object.keys(A.cards).length}, differences: ${cd}, with key-episode note: ${kn}`);
+fs.writeFileSync(path.join(R,'eval','output-diff-8.2.0.json'),JSON.stringify({old:'eval/benchmark/R03-build.html',new:'index.html',lists:ka.length,listDiffs:diff,listsLosingBg:raw,optInDiffs:opt,cardsWithKeyNote:kn,throwInBoth:Object.keys(B.out).filter(k=>B.out[k].startsWith('ERR:')),rendered:Object.keys(A.cards).length,renderedDiffs:cd},null,1));
 
 // beta label, disclaimer, version
 const cx=await b.newContext();await cx.addInitScript(()=>{window.__UID='me';window.__OWNER=true});await cx.addInitScript({path:R+'/fakeclaude.js'});
@@ -31,7 +35,7 @@ const p=await cx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message
 await p.goto(NEW+'#thun');await p.waitForTimeout(300);
 ok((await p.textContent('.beta'))==='Fan-made Beta','beta label');
 ok(/Not affiliated with or endorsed by Marvel, Disney, Sony, Fox or Netflix/.test(await p.textContent('footer')),'disclaimer');
-ok(/Beta 8\.1\.0-beta\.1\. Recommendation engine v8/.test(await p.textContent('#ver')),'version line');
+ok(/Beta 8\.2\.0\. Recommendation engine v8/.test(await p.textContent('#ver')),'version line');
 ok(!(await p.evaluate(()=>document.getElementById('fb').open)),'feedback closed by default');
 // form
 await p.click('#fb summary');
@@ -45,7 +49,7 @@ await p.click('#fb-un li:first-child label');await p.fill('#fb-miss','Ant-Man an
 await p.click('#fb-send');await p.waitForTimeout(150);
 ok(/saved/.test(await p.textContent('#fb-msg')),'saved message');
 let st=await p.evaluate(()=>window.__STORE.feedback.me.items);
-ok(st.length===1&&st[0].target==='thun'&&st[0].mode==='ess'&&st[0].rel===4&&st[0].ease===5&&st[0].again==='yes'&&st[0].unneeded.length===1&&st[0].list.length===2&&st[0].app==='8.1.0-beta.1'&&st[0].engine==='v8','record fields');
+ok(st.length===1&&st[0].target==='thun'&&st[0].mode==='ess'&&st[0].rel===4&&st[0].ease===5&&st[0].again==='yes'&&st[0].unneeded.length===1&&st[0].list.length===2&&st[0].app==='8.2.0'&&st[0].engine==='v8','record fields');
 ok(!('n' in st[0])&&!('name' in st[0])&&!('w' in st[0]),'no name or seen list stored');
 ok((await p.inputValue('#fb-miss'))===''&&!(await p.locator('#fb input:checked').count()),'form reset');
 await p.click('#m-full');await p.click('label:has(input[name=fb-rel][value="2"])');await p.click('#fb-send');await p.waitForTimeout(150);

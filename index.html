@@ -50,6 +50,8 @@ h2{font:400 clamp(30px,4.5vw,44px)/1.05 Anton,Impact,sans-serif;margin:0 0 6px}
 .provb{background:light-dark(#eef3fb,#17202e);border-left:4px solid light-dark(#3b6ab5,#7fa6e0);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px}.provb p{margin:4px 0}
 .bx .pv{font-size:14px;margin-top:2px}.tag.bas{background:light-dark(#efedf6,#2a2735)}
 .warn{background:light-dark(#fff4d6,#33290f);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px}
+.keynote{font-size:14px;margin:4px 0 0;flex-basis:100%}
+.kn{font-size:14px;opacity:.85}
 .warn button{background:none;border:0;color:inherit;font:700 15px Inter,sans-serif;text-decoration:underline;cursor:pointer;padding:6px 2px;min-height:44px}
 ol.road{list-style:none;margin:16px 0 0;padding:0;position:relative}
 ol.road::before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:4px;background:var(--red);border-radius:2px}
@@ -180,6 +182,7 @@ footer p{margin:0 0 8px;max-width:80ch}
     <label class="tg"><input type="checkbox" id="f-ext"> Sony, Fox and Netflix titles</label>
     <label class="tg"><input type="checkbox" id="f-seen"> Hide what I've seen</label>
     <label class="tg"><input type="checkbox" id="f-key"> Key episodes only for long shows</label>
+    <p id="keynote" class="keynote" hidden></p>
   </div>
 </div></div></section>
 
@@ -941,14 +944,17 @@ const POP=['doomsday','bnd','sw','eg','nwh','dp','vq'];
 const $=s=>document.getElementById(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const yr=d=>d.slice(0,4);
-const DEF={t:'doomsday',m:'ess',o:'rel',tv:true,ext:true,hide:false,key:true,pd:null,hpd:3,share:false,nick:'',w:{}};
+const DEF={t:'doomsday',m:'ess',o:'rel',tv:true,ext:true,hide:false,key:true,bgo:false,pd:null,hpd:3,share:false,nick:'',w:{}};
 let S={...DEF};
 try{const o=JSON.parse(localStorage.getItem('mcu-road')||'{}');if(o&&typeof o==='object'){for(const k of Object.keys(DEF))if(k in o)S[k]=o[k];if(!S.w||typeof S.w!=='object')S.w={}}}catch(e){}
 // v8 levels are crash/ess/full. v5 to v7 used ess/more/all: "more" was essentials plus a few extras, "all" the long chain.
 if(S.m==='more')S.m='ess';if(S.m==='all')S.m='full';if(!['crash','ess','full'].includes(S.m))S.m='ess';
 const save=()=>{try{localStorage.setItem('mcu-road',JSON.stringify(S))}catch(e){}};
 const shown=x=>(S.tv||x.ty==='m')&&(S.ext||x.st==='M');
-const plan=(t,o)=>E.plan(t,o||S);
+const planAll=(t,o)=>E.plan(t,o||S);
+// 8.2.0: when filters hide a title, v8 pulls in the films behind it as 'bg' items. That surprised people who turned TV off
+// and got more titles, not fewer. Background items now stay out unless the person asks for them. The engine is unchanged.
+const plan=(t,o)=>{const p=planAll(t,o);return (o||S).bgo?p:p.filter(x=>x.kind!=='bg')};
 function hiddenEss(tid){return plan(tid,{...S,m:'ess'}).filter(x=>x.kind==='ess'&&!shown(x))}
 const keyOn=x=>!!(S.key&&KE[x.id]);
 const epsOf=x=>E.epsOf(x,S.key);
@@ -978,7 +984,7 @@ function card(x,i){
   const lead=lst?`<p class="lead">${x.kind==='bg'?'Background for':'Also leads into'} ${lst}</p>`:'';
   const why=x.kind!=='bg'&&(WHY[S.t+'>'+x.id]||x.reason);
   const pv=x.prov?`<p class="pv"><b>${x.prov[0]==='confirmed'?'Confirmed':'Inferred'}:</b> ${esc(x.prov[1])}</p>`:'';
-  const ke=keyOn(x)?`<details class="ke"><summary>Key episodes</summary><ul>${KE[x.id].l.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></details>`:'';
+  const ke=keyOn(x)?`<details class="ke"><summary>Key episodes</summary><ul>${KE[x.id].l.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></details>`:S.key&&x.ty==='s'&&x.len>=20?'<p class="kn">No key-episode guide for this show yet. The time counts the full season.</p>':'';
   const fr=G.members.filter(m=>m.id!==G.uid&&m.w.has(x.id)).map(m=>m.n||'A friend');
   const sb=fr.length?`<p class="seenby">Seen by ${esc(fr.slice(0,3).join(', '))}${fr.length>3?` and ${fr.length-3} more`:''}</p>`:'';
   return `<li class="st ${x.ess?'':'help'} ${S.w[x.id]?'done':''}"><div class="dot" aria-hidden="true">${i+1}</div><div class="bx"><div><h3>${esc(x.t)}</h3><div class="meta">${tags.join('')}</div></div><label><input type="checkbox" data-w="${x.id}" ${S.w[x.id]?'checked':''}> Seen</label>${why?`<p class="why">${esc(why)}</p>`:''}${pv}<p class="nt">${esc(x.n)}</p>${lead}${watchLine(x)}${ke}${sb}</div></li>`;
@@ -1008,7 +1014,17 @@ function render(){
   const wl=[];
   if(he.length)wl.push(`Your filters hide ${he.length} essential ${he.length===1?'title':'titles'}: ${esc(he.map(x=>x.t).join(', '))}.`);
   if(hh.length)wl.push(`They also hide ${hh.length} context ${hh.length===1?'title':'titles'}, so this full context list is shorter than it would be.`);
-  $('warn').innerHTML=wl.length?`<p class="warn">${wl.join(' ')} <button type="button" id="showall">Show everything</button></p>`:'';
+  let bgb='';
+  if(!(S.tv&&S.ext)){
+    const bgx=planAll(S.t,{...S,bgo:true}).filter(x=>x.kind==='bg'&&shown(x));
+    if(bgx.length&&!S.bgo)bgb=` <button type="button" id="bgadd">Add what the hidden titles build on (${bgx.length} more, +${hrs(bgx.reduce((a,x)=>a+mins(x),0))})</button>`;
+    else if(bgx.length)bgb=` <button type="button" id="bgdrop">Remove the ${bgx.length} background ${bgx.length===1?'title':'titles'}</button>`;
+  }
+  $('warn').innerHTML=wl.length||bgb?`<p class="warn">${wl.join(' ')} ${wl.length?'<button type="button" id="showall">Show everything</button>':''}${bgb}</p>`:'';
+  // 8.2.0: say when key episodes cannot shorten a show, so the time is not a surprise
+  const ser=L.filter(x=>x.ty==='s'&&x.len>=20);
+  $('keynote').hidden=!(S.key&&ser.length&&!ser.some(x=>KE[x.id]));
+  $('keynote').textContent='None of the long shows in this list has a key-episode guide yet, so times count full seasons.';
   // with seen titles hidden, the big number is what is left; the total stays in the label
   const left=L.filter(x=>!S.w[x.id]).length;
   if(S.hide){$('n').textContent=left;$('nl').textContent=`left to watch, of ${L.length} recommended`}
@@ -1162,7 +1178,7 @@ $('p-days').onchange=e=>{const v=Math.round(+e.target.value);S.pd=v>=1&&v<=60?v:
 $('p-hpd').onchange=e=>{S.hpd=+e.target.value||3;render()};
 $('plan').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(b){S.m=b.dataset.m;render()}});
 $('p-copy').onclick=async()=>{const box=$('cpbox');if(!planText)return;if(await cp(planText)){box.hidden=true;say('Plan copied. Paste it in your group chat.')}else{box.value=planText;box.hidden=false;box.focus();box.select();say('Copying was blocked here, so the plan is below, already selected.')}};
-$('warn').addEventListener('click',e=>{if(e.target.id==='showall'){S.tv=true;S.ext=true;render()}});
+$('warn').addEventListener('click',e=>{if(e.target.id==='showall'){S.tv=true;S.ext=true;render()}else if(e.target.id==='bgadd'){S.bgo=true;render()}else if(e.target.id==='bgdrop'){S.bgo=false;render()}});
 $('road').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(b){S.m=b.dataset.m;render()}});
 $('newb').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(b){S.m=b.dataset.m;render()}});
 $('road').addEventListener('change',e=>{const id=e.target.dataset.w;if(!id)return;if(e.target.checked)S.w[id]=1;else delete S.w[id];render()});
@@ -1456,7 +1472,7 @@ window.addEventListener('hashchange',route);
 // Beta feedback. Interface only: it reads the current list from the app and never changes the engine.
 // Storage: one doc per person at feedback/{account id}, holding up to 20 submissions.
 // Rules: feedback is read:owner, feedback/{self} is read/write:interact, so only the owner reads everyone's.
-const UIV='8.1.0-beta.1';
+const UIV='8.2.0';
 const FB={un:new Set(),rows:[],docs:0,sub:false,state:'idle'};
 const FBCOLS=['respondent','submitted_at','app_version','engine_version','target_id','target_title','viewing_mode','order','tv_series','sony_fox_netflix','key_episodes','hide_seen','recommendation_list','relevance_1to5','ease_1to5','missing','unnecessary_from_list','unnecessary_other','use_again','comment'];
 const MODEN={crash:'Crash course',ess:'Essentials',full:'Full context'};

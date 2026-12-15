@@ -3,6 +3,15 @@
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
 
+## 8.2.0, December 15, 2026, two interface fixes
+
+Interface changes only. The recommendation engine is still v8. `src/engine.js` and `src/evalcases.js` are byte-identical to 8.1.0-beta.1.
+
+- **Fixed B5 (MW-70).** Turning TV series off could make the list longer. v8 replaces a hidden show with the films behind it and showed those as "Background" cards. Those cards no longer appear by default. The warning still names the hidden essential, and a new button offers "Add what the hidden titles build on" with the count and the hours. Removing them puts the list back.
+- **Fixed B6 (MW-73).** With Key Episodes on, a long show that has no key-episode guide now says so on its card, and the time counts the full season. If no long show in the list has a guide, a note under the toggle says so. Guides still exist for only four shows.
+- **Measured.** Of 2,280 engine lists, 196 lost background items and nothing else changed. With the opt-in on, all 2,280 match v8 exactly. All 285 rendered roadmaps at default settings match 8.1.0-beta.1 except for the new note on 8 of them. 1,914 app checks and 33 beta checks pass. Record in eval/output-diff-8.2.0.json.
+- **Limits.** This hides v8's replacement titles rather than improving them. Whether a TV-off viewer needs those films is still a judgment, now left to them. Benchmark scores are unaffected because the benchmarks run with default filters.
+
 ## C01 competitive baseline (15 Dec 2026), no app change
 
 - Ran a 25-case competitive benchmark of the frozen 8.1.0-beta.1 build (engine v8) against Loom Timeline, MCU Companion, Nicolfo's Marvel Watchlist and Avengers Countdown. Cases, references and method were hashed before collection. See eval/c01-competitive/C01_REPORT.md.
