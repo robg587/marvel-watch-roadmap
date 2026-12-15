@@ -3,6 +3,11 @@
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
 
+## 8.3.1, December 15, 2026, Key Episodes note for short shows
+
+- **Fixed.** The 8.2.0 note only covered shows with 20 or more episodes. R04 case MW-73 (Doctor Strange in the Multiverse of Madness) lists WandaVision, a 9-episode show, so the note still didn't show there. The note under the toggle now appears whenever Key Episodes is on and no show in the list has a guide. Cards still mark long shows only, to keep short-show cards quiet.
+- **Measured.** 1,915 app checks, 33 beta checks and 52 public-site checks pass. Lists unchanged.
+
 ## 8.3.0, December 15, 2026, shareable settings and a public site
 
 Interface and build only. The engine is still v8, byte-identical.

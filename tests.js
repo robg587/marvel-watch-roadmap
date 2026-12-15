@@ -173,7 +173,12 @@ await p.check('#f-key');await p.waitForTimeout(60);const road=await p.textConten
 ok(/No key-episode guide for this show yet/.test(road),'B6: per-card note on long shows without a guide');
 const kn=await p.evaluate(()=>{const e=document.getElementById('keynote');return e.hidden?'':e.textContent});
 const hasKE=await p.evaluate(()=>MCU.plan('def').filter(MCU.shown).some(x=>MCU.KE[x.id]));
-ok(hasKE?kn==='':/None of the long shows/.test(kn),'B6: toggle note matches guide coverage');
+ok(hasKE?kn==='':/none is in this list/.test(kn),'B6: toggle note matches guide coverage');
+// R04 MW-73: Multiverse of Madness lists WandaVision, a short show with no guide, so the toggle note must show
+await p.evaluate(()=>{location.hash='mom'});await p.waitForTimeout(120);await p.click('#m-ess');await p.waitForTimeout(60);
+{const ids=await p.evaluate(()=>MCU.plan('mom').filter(MCU.shown).map(x=>x.id));
+ const n=await p.evaluate(()=>{const e=document.getElementById('keynote');return e.hidden?'':e.textContent});
+ ok(ids.includes('wv')&&/none is in this list/.test(n),'MW-73: key-episode note for a list with only short shows, got '+n)}
 await p.evaluate(()=>{location.hash='aou'});await p.waitForTimeout(120);
 ok(!/No key-episode guide/.test(await p.textContent('.road')),'B6: no note on film-only lists');
 await p.evaluate(h=>{location.hash=h},st.t||'doomsday');await p.waitForTimeout(120)}

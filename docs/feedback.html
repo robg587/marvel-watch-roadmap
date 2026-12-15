@@ -49,7 +49,7 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding-top:12px;font-si
 <script>
 const Q=[["q1","Which movie or show were you getting ready for?"],["q2","Did the list feel like the right amount to watch?"],["q3","Compared with how you would normally prepare, did it save you time?"],["q4","If you could type \"I have 4 hours\" and get the best plan for that time, how useful would that be?"],["q5","If you could read a 3-minute catch-up instead of watching an older movie, would you?"],["q6","Do you usually see these movies with other people?"],["q7","Have you used another Marvel watch-order site or app? Which one, and was this better, worse or about the same?"],["q8","What one thing would make you use this again?"]];
 document.getElementById('go').onclick=async()=>{
-  const f=document.getElementById('f'),lines=['Marvel watch roadmap feedback (public site 8.3.0)'];
+  const f=document.getElementById('f'),lines=['Marvel watch roadmap feedback (public site 8.3.1)'];
   for(const [id,q] of Q){const el=f.elements[id];const v=(el&&el.value||'').trim();if(v)lines.push(q+'\n  '+v)}
   const t=lines.join('\n'),out=document.getElementById('out'),msg=document.getElementById('msg');
   if(lines.length===1){msg.textContent='Nothing to copy yet. Answer any question first.';return}

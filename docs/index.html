@@ -980,9 +980,9 @@ function render(){
   }
   $('warn').innerHTML=wl.length||bgb?`<p class="warn">${wl.join(' ')} ${wl.length?'<button type="button" id="showall">Show everything</button>':''}${bgb}</p>`:'';
   // 8.2.0: say when key episodes cannot shorten a show, so the time is not a surprise
-  const ser=L.filter(x=>x.ty==='s'&&x.len>=20);
+  const ser=L.filter(x=>x.ty==='s');
   $('keynote').hidden=!(S.key&&ser.length&&!ser.some(x=>KE[x.id]));
-  $('keynote').textContent='None of the long shows in this list has a key-episode guide yet, so times count full seasons.';
+  $('keynote').textContent='Key-episode guides exist for only four long shows, and none is in this list. Times count every episode.';
   // with seen titles hidden, the big number is what is left; the total stays in the label
   const left=L.filter(x=>!S.w[x.id]).length;
   if(S.hide){$('n').textContent=left;$('nl').textContent=`left to watch, of ${L.length} recommended`}
@@ -1101,7 +1101,7 @@ window.addEventListener('hashchange',()=>{const h=readHash();if(by[h.t]&&(h.t!==
 {const h0=readHash();if(by[h0.t])S.t=h0.t}
 if(!by[S.t])S.t=DEF.t;
 // public build: the assistant, eval lab and feedback modules are left out
-const UIV='8.3.0';const AI=null,askAI=null,LAB=null,scoreCase=null,totals=null,engineScores=null,agreement=null,route=()=>{},connectAI=()=>{};
+const UIV='8.3.1';const AI=null,askAI=null,LAB=null,scoreCase=null,totals=null,engineScores=null,agreement=null,route=()=>{},connectAI=()=>{};
 $('ver').textContent=`Public site ${UIV}. Recommendation engine ${E.version}, the same as the beta.`;
 window.MCU={D,by,plan:(t,o)=>plan(t,{...S,...o}),shown,buildPlan:(t,h,o)=>buildPlan(plan(t,{...S,...(o||{})}).filter(shown),h),KE,WHY,G,render,E,AI,askAI,LAB,scoreCase,totals,engineScores,agreement,route};
 {const u=until(by[S.t]);if(u>0&&u<=14)$('plan').open=true}
