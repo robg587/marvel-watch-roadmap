@@ -11,7 +11,7 @@ const pct=(a,b)=>b?Math.round(a/b*1000)/10:0;
 function roadScore(planFn){
   let need=0,needN=0,pad=0,full=0,titles=0,niceHit=0,niceN=0;
   for(const [t,r] of Object.entries(C.REF)){
-    const L=planFn(t,'default'),M=planFn(t,'more');
+    const L=planFn(t,'default'),M=planFn(t,'full');
     const n=r.need.filter(i=>L.includes(i)).length;need+=n;needN+=r.need.length;if(n===r.need.length)full++;
     pad+=L.filter(i=>!r.need.includes(i)&&!r.nice.includes(i)).length;titles+=L.length;
     if(M){niceHit+=r.nice.filter(i=>M.includes(i)).length;niceN+=r.nice.length}
@@ -48,14 +48,14 @@ out.engine.doomsday_nights={};for(const h of [2,3,4])out.engine.doomsday_nights[
 
 // 7. Earlier versions of the page, same roadmap test, default view
 (async()=>{
-  const files=['v4','v5','v6'].map(v=>[v,path.join(__dirname,'..','sim',v+'.html')]).filter(([,f])=>fs.existsSync(f));
+  const files=[['v4','v4'],['v5','v5'],['v6','v6'],['v7','v7-final']].map(([v,f])=>[v,path.join(__dirname,'..','sim',f+'.html')]).filter(([,f])=>fs.existsSync(f));
   if(files.length){const {chromium}=require('playwright');const b=await chromium.launch();
     for(const [v,f] of files){const p=await b.newPage();await p.goto('file://'+f);
       const R=await p.evaluate(ref=>{const has=!!document.getElementById('m-more');const o={}; // v4 default was a chained "ess"
         for(const t in ref){o[t]={d:MCU.plan(t,{m:'ess',o:'rel',tv:true,ext:true}).map(x=>x.id),m:MCU.plan(t,{m:has?'more':'full',o:'rel',tv:true,ext:true}).map(x=>x.id)}}return o},C.REF);
       out.versions[v]=roadScore((t,m)=>m==='default'?R[t].d:R[t].m);await p.close()}
     await b.close()}
-  out.versions.v7=out.engine.roadmap;
+  out.versions[E.version]=out.engine.roadmap;
   // history and scorecard
   const hf=path.join(__dirname,'history.json');let H=[];try{H=JSON.parse(fs.readFileSync(hf,'utf8'))}catch(e){}
   H.push(out);fs.writeFileSync(hf,JSON.stringify(H,null,1));
@@ -71,7 +71,7 @@ Generated ${out.at.slice(0,16).replace('T',' ')} UTC by \`node eval/run.js\`, en
 | Reference titles with every must-have | ${g.roadmap.titles_complete} |
 | Unneeded titles per roadmap | ${g.roadmap.avg_padding} |
 | Average roadmap size | ${g.roadmap.avg_titles} titles |
-| Helpful titles covered by More context | ${g.roadmap.nice_in_more_context}% |
+| Helpful titles covered by Full context | ${g.roadmap.nice_in_more_context}% |
 | Search top hit right (${g.search.cases} queries) | ${g.search.top_hit}% |
 | Out-of-catalog searches explained (${g.search.out_cases}) | ${g.search.out_of_catalog_explained}% |
 | Retrieval, right title first (${g.retrieval.cases} descriptions) | ${g.retrieval.top1}% |

@@ -79,7 +79,7 @@ function renderEvalRows(rows){
 }
 // human labels: which titles are really needed, and how good the assistant's answers were
 const LABEL={who:'',t:'ws',l:{},r:{}};
-function labCands(t){const m=new Map();for(const mm of ['all','more'])for(const x of E.plan(t,{m:mm}))m.set(x.id,x);return [...m.values()].sort((a,b)=>a.d.localeCompare(b.d)).slice(0,26)}
+function labCands(t){const m=new Map();for(const mm of ['full','ess'])for(const x of E.plan(t,{m:mm}))m.set(x.id,x);return [...m.values()].sort((a,b)=>a.d.localeCompare(b.d)).slice(0,26)}
 function renderLabel(){
   const T=Object.keys(EV.REF),t=LABEL.t,cur=LABEL.l[t]||{};
   $('lb-t').innerHTML=T.map(i=>`<option value="${i}" ${i===t?'selected':''}>${esc(by[i].t)}${LABEL.l[i]&&Object.keys(LABEL.l[i]).length?' ✓':''}</option>`).join('');
@@ -98,7 +98,7 @@ function agreement(){
   const L=LAB.labels.filter(x=>x.l&&typeof x.l==='object'),out={raters:L.length};
   if(!L.length)return out;
   let same=0,pairs=0,app=0,appN=0,needHit=0,needN=0;
-  for(const t of Object.keys(EV.REF)){const ess=new Set(E.plan(t,{m:'ess'}).map(x=>x.id)),more=new Set(E.plan(t,{m:'more'}).map(x=>x.id));
+  for(const t of Object.keys(EV.REF)){const ess=new Set(E.plan(t,{m:'ess'}).map(x=>x.id)),more=new Set(E.plan(t,{m:'full'}).map(x=>x.id));
     const picks=new Set(L.flatMap(x=>Object.keys(x.l[t]||{})));
     for(const p of picks){const v=L.map(x=>(x.l[t]||{})[p]).filter(Boolean);if(!v.length)continue;
       for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++){pairs++;if(v[i]===v[j])same++}

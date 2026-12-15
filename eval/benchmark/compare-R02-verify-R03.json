@@ -1,0 +1,123 @@
+{
+ "a": "R02-verify",
+ "b": "R03",
+ "newlyPassing": [
+  "MW-03",
+  "MW-15",
+  "MW-17",
+  "MW-18",
+  "MW-22",
+  "MW-23",
+  "MW-24",
+  "MW-25",
+  "MW-27",
+  "MW-28",
+  "MW-30",
+  "MW-38",
+  "MW-40",
+  "MW-43",
+  "MW-44",
+  "MW-49",
+  "MW-50"
+ ],
+ "newlyFailing": [
+  "MW-35"
+ ],
+ "unresolved": [
+  "MW-06"
+ ],
+ "stillPassing": 31,
+ "regressionRate": 0.031,
+ "rows": [
+  [
+   "Strict pass",
+   "32/50",
+   "48/50"
+  ],
+  [
+   "Strict pass rate",
+   0.64,
+   0.96
+  ],
+  [
+   "Micro precision",
+   0.984,
+   0.988
+  ],
+  [
+   "Micro recall",
+   0.698,
+   0.988
+  ],
+  [
+   "Micro F1",
+   0.816,
+   0.988
+  ],
+  [
+   "Mean F1 (44 list cases)",
+   0.879,
+   0.988
+  ],
+  [
+   "False positives",
+   1,
+   1
+  ],
+  [
+   "False negatives",
+   26,
+   1
+  ],
+  [
+   "Development pass",
+   "24/35",
+   "34/35"
+  ],
+  [
+   "Development mean F1",
+   0.899,
+   0.993
+  ],
+  [
+   "Holdout pass",
+   "8/15",
+   "14/15"
+  ],
+  [
+   "Holdout mean F1",
+   0.836,
+   0.976
+  ],
+  [
+   "Direct movie pass",
+   "15/20",
+   "19/20"
+  ],
+  [
+   "Ensemble / crossover pass",
+   "3/10",
+   "10/10"
+  ],
+  [
+   "TV / special pass",
+   "7/8",
+   "7/8"
+  ],
+  [
+   "Other universe pass",
+   "3/5",
+   "5/5"
+  ],
+  [
+   "App behavior pass",
+   "4/5",
+   "5/5"
+  ],
+  [
+   "Unreleased pass",
+   "0/2",
+   "2/2"
+  ]
+ ]
+}

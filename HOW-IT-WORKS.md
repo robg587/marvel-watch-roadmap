@@ -8,6 +8,17 @@ Some arrows are marked "you need this" and some are marked "nice to have". When 
 
 The default is strict. It shows only the titles your pick needs directly. An earlier version followed every arrow all the way back, so Doomsday asked for 25 titles, about 15 nights at 4 hours a night. Outside feedback pointed this out. The fix brought it down to 6 titles, about 4 nights, with nothing important missing.
 
+That strict version then missed too much. A 50-case benchmark showed it leaving out titles like Iron Man 2 before Iron Man 3. So version 8 adds a small cast table, saying who leads each title and who has a real story in it, and a few rules that work the same way for every title.
+
+- Keep the title's direct story links.
+- Add the lead's own earlier films. For a team film, add the team's films and the members' own films since the last one.
+- Add the lead's last two big appearances.
+- Add each co-star's last big appearance, unless a newer story already covers it.
+
+Every pick names the rule behind it, and each card shows that reason. There are three levels. Crash course keeps only the direct story links, Essentials applies the rules, and Full context adds helpful titles and one more layer back.
+
+For titles that are not out yet, the app only uses links Marvel has confirmed, and labels everything else as a guess.
+
 ## Search
 
 Search tries three things in order. The exact name, then nicknames and typos ("nwh", "tobey", "x men"), then a description.

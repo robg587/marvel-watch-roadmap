@@ -67,7 +67,7 @@ const D=[
 ['olk','The Punisher: One Last Kill','2026-05-12','p','M','main',54,['ddba'],['pun','ddba2'],'An hour-long Frank Castle special set during Born Again season 2.',null,'punisher special'],
 ['vq','VisionQuest','2026-10-14','s','M','main',55,['wv','agatha'],['aou'],'Vision searches for who he really is. Closes the story WandaVision began.',8,'vision quest'],
 ['bnd','Spider-Man: Brand New Day','2026-07-31','m','M','main',56,['nwh'],['hc','ffh','ih','olk'],'Peter, now on his own, deals with strange changes to his body. The Hulk and the Punisher appear.',null,'spiderman 4 brand new day bnd'],
-['doomsday','Avengers: Doomsday','2026-12-18','m','M','main',57,['eg','ff','thun','cabnw','dp','loki2'],['wf','sc','qm','tlt','marvels','bnd','xm','x2','xm3','dofp'],'Doctor Doom arrives, and heroes from different universes are pulled together.',null,'doomsday avengers 5 doctor doom next avengers new avengers movie latest'],
+['doomsday','Avengers: Doomsday','2026-12-18','m','M','main',57,['eg','ff','thun','cabnw','dp','loki2'],['wf','sc','qm','tlt','marvels','bnd','xm','x2','xm3','dofp'],'Announced: Robert Downey Jr. plays Doctor Doom, with heroes from several universes. Story details are not confirmed.',null,'doomsday avengers 5 doctor doom next avengers new avengers movie latest'],
 ['sw','Avengers: Secret Wars','2027-12-17','m','M','main',58,['doomsday'],['nwh','mom','loki2'],'The planned finale of the Multiverse Saga. Not out yet.',null,'secret wars avengers 6'],
 ['whatif','What If...?','2021-08-11','s','M','multi',0,['eg'],['loki'],'Animated stories that change one moment in Marvel history. Seasons 1 to 3.',26,'what if'],
 ['mz','Marvel Zombies','2025-09-24','s','M','multi',0,['whatif'],[],'Surviving heroes in a universe overrun by zombies. Animated.',4,'zombies'],
@@ -108,17 +108,125 @@ for(const r of D)by[r[0]]={id:r[0],t:r[1],d:r[2],ty:r[3],st:r[4],g:r[5],c:r[6],e
 const vis=(x,o)=>(o.tv||x.ty==='m')&&(o.ext||x.st==='M');
 const links=x=>x.e.concat(x.h);
 
+// Unreleased titles: what each link rests on. Confirmed = announced by Marvel. Inferred = our reading of it.
+const PROV={
+ 'doomsday>ff':['confirmed','The Fantastic Four are in the announced cast.'],
+ 'doomsday>thun':['confirmed','Thunderbolts cast members are in the announced cast.'],
+ 'doomsday>cabnw':['confirmed','Sam Wilson is in the announced cast.'],
+ 'doomsday>loki2':['confirmed','Loki is in the announced cast.'],
+ 'doomsday>dp':['inferred','The original Fox X-Men are in the announced cast. This film is where the Fox heroes last met the main timeline.'],
+ 'doomsday>eg':['inferred','Many announced characters were last together here.'],
+ 'sw>doomsday':['confirmed','Marvel announced Secret Wars as the Avengers film that follows Doomsday.']};
+const PROVNOTE={
+ doomsday:{conf:'Opens December 18, 2026. Announced cast includes Robert Downey Jr. as Doctor Doom, Steve Rogers, Thor, Loki, Sam Wilson, the Thunderbolts, Shuri, the Fantastic Four and the original Fox X-Men.',
+   unk:'The story. Which earlier titles matter most will only be clear after release.'},
+ sw:{conf:'Opens December 17, 2027, and follows Avengers: Doomsday.',
+   unk:'The cast and the story. Beyond the Doomsday link, anything here would be a guess, so nothing else is listed.'}};
+
+// ---- v8 recommendation rules -------------------------------------------------------------
+// Who each story is about. P = the character or team the title is about. C = co-leads: characters with a
+// real story arc in this title, not cameos or support. One pass over the whole catalog, same definitions
+// everywhere; character keys are per continuity (peter = MCU, peterT = Raimi, peterA = Webb).
+// Unreleased titles list only their announced cast, and only as co-leads.
+const CAST={
+ eow:'|',cap:'steve|bucky peggy',cm:'carol|fury',im:'tony|pepper rhodey',im2:'tony|natasha rhodey pepper',ih:'bruce|ross',
+ thor:'thor|loki jane',av:'avengers|loki fury',aos:'coulson|',im3:'tony|pepper rhodey',td:'thor|loki jane',
+ ws:'steve|natasha bucky sam fury',gotg:'guardians|',gotg2:'guardians|',aou:'avengers|wanda vision',dd:'matt|fisk',jj:'jessica|',
+ antman:'scott|hope',lc:'luke|',cw:'steve avengers|tony bucky tchalla',if:'danny|',bw:'natasha|yelena',bp:'tchalla|shuri',
+ def:'defenders|',hc:'peter|tony',pun:'frank|',ds:'strange|',rag:'thor|bruce loki valkyrie',aw:'scott hope|',
+ iw:'avengers guardians|strange tchalla peter wanda vision thanos',eg:'avengers|scott carol guardians thanos',loki:'loki|',
+ wv:'wanda vision|monica agatha',fws:'sam bucky|zemo',sc:'shang|',eter:'eternals|',ffh:'peter|fury',nwh:'peter|strange',
+ hawk:'clint|kate yelena fisk',mom:'strange|wanda',mk:'marc|',wf:'shuri|ramonda',echo:'maya|fisk',shh:'jen|bruce',msm:'kamala|',
+ tlt:'thor|jane valkyrie',wbn:'jack|',hol:'guardians|',qm:'scott hope|cassie',gotg3:'guardians|',si:'fury|talos',
+ marvels:'carol monica kamala|',loki2:'loki|',agatha:'agatha|',ddba:'matt|fisk',cabnw:'sam|ross',thun:'thunderbolts|',
+ ironheart:'riri|',wonderman:'simon|',ddba2:'matt|fisk jessica',olk:'frank|',vq:'vision|',bnd:'peter|bruce frank',
+ doomsday:'|doom thor loki sam steve thunderbolts shuri fantastic xmen',sw:'|',
+ whatif:'|',mz:'|',ff:'fantastic|',dp:'deadpool|logan',sm1:'peterT|',sm2:'peterT|',sm3:'peterT|',tasm:'peterA|',tasm2:'peterA|',
+ venom:'eddie|',venom2:'eddie|',venom3:'eddie|',blade:'blade|',xm:'xmen|',x2:'xmen|',elektra:'elektra|',ff05:'fantastic05|',
+ xm3:'xmen|',xo:'logan|',fc:'xmen|',tw:'logan|',dofp:'xmen|',dp1:'deadpool|',apo:'xmen|',logan:'logan|',dp2:'deadpool|',
+ dph:'xmen|',xtas:'xmenA|',x97:'xmenA|',x972:'xmenA|'};
+// Teams: core members whose own films count as the team's history.
+// Core team members missing from a team film (Thor and Bruce sit out Civil War).
+const ABSENT={cw:['thor','bruce']};
+const TEAM={avengers:['tony','steve','thor','bruce','natasha','clint'],xmen:[],defenders:['matt','jessica','luke','danny'],
+ thunderbolts:['yelena','bucky'],guardians:[],fantastic:[],xmenA:[],eternals:[]};
+const CHN={avengers:'The Avengers',guardians:'The Guardians',xmen:'The X-Men',xmenA:'The X-Men',defenders:'The Defenders',thunderbolts:'The Thunderbolts',
+ fantastic:'The Fantastic Four',fantastic05:'The Fantastic Four',eternals:'The Eternals',tony:'Tony Stark',steve:'Steve Rogers',thor:'Thor',
+ bruce:'Bruce Banner',natasha:'Natasha',clint:'Clint Barton',peter:'Peter Parker',peterT:'Peter Parker',peterA:'Peter Parker',
+ scott:'Scott Lang',hope:'Hope van Dyne',carol:'Carol Danvers',monica:'Monica Rambeau',kamala:'Kamala Khan',wanda:'Wanda',vision:'Vision',
+ tchalla:"T'Challa",shuri:'Shuri',strange:'Doctor Strange',loki:'Loki',sam:'Sam Wilson',bucky:'Bucky',fury:'Nick Fury',
+ jane:'Jane Foster',valkyrie:'Valkyrie',yelena:'Yelena',ross:'Thaddeus Ross',fisk:'Wilson Fisk',matt:'Matt Murdock',
+ deadpool:'Deadpool',logan:'Wolverine',agatha:'Agatha',kate:'Kate Bishop',pepper:'Pepper Potts',rhodey:'Rhodey',zemo:'Zemo',
+ thanos:'Thanos',cassie:'Cassie Lang',jessica:'Jessica Jones',frank:'Frank Castle',ramonda:'Ramonda',eddie:'Eddie Brock',talos:'Talos'};
+for(const id in by){const [p,c]=(CAST[id]||'|').split('|');by[id].P=p.split(' ').filter(Boolean);by[id].C=c.split(' ').filter(Boolean)}
+const TODAY=new Date().toISOString().slice(0,10);
+const unreleased=x=>!x.d||x.d>TODAY;
+// story order inside the main timeline, release order elsewhere
+const before=(x,t)=>x.id!==t.id&&x.d<=t.d&&(x.g==='main'&&t.g==='main'?x.c<t.c:x.d<t.d);
+const rank=x=>x.g==='main'?x.c:Date.parse(x.d)/1e12;
+const ALL=Object.values(by);
+const own=(k,t)=>ALL.filter(x=>x.P.includes(k)&&before(x,t));                 // the character's own stories
+const big=(k,t)=>ALL.filter(x=>before(x,t)&&!x.P.includes(k)&&(x.C.includes(k)||(!(ABSENT[x.id]||[]).includes(k)&&x.P.some(p=>(TEAM[p]||[]).includes(k))))); // co-lead or core team member
+const last=(xs,n)=>xs.slice().sort((a,b)=>rank(b)-rank(a)).slice(0,n);
+const fullEntry=x=>x.ty!=='p';                                                  // a special doesn't close a story chapter
+const nm=k=>CHN[k]||k;
+// Rules, in order. Each returns [id, basis, reason].
+//  E1 plot: the curated direct prerequisites (each has a written reason).
+//  E2 own: the primary lead's own earlier stories (character development). Teams: the team's films, plus core
+//     members' own films made since the team's last film (a member's older solo films are covered by the team film).
+//  E3 arc: where the primary lead has been since their own last story: the last two big appearances after it
+//     (unresolved arcs, emotional weight). No own story yet: their single latest big appearance.
+//  E4 co: each co-lead's latest big appearance (recurring characters).
+//  Redundancy: an E4 ensemble appearance older than the target's newest primary-lead story is covered by that story.
+function picks(tid,force){
+  const t=by[tid],out=new Map(),add=(id,b,r)=>{if(id!==tid&&by[id]&&!out.has(id))out.set(id,[b,r])};
+  for(const p of t.e)add(p,'plot',null);
+  if(unreleased(t)&&!force)return out;                                          // unreleased: only curated, labelled links in Essentials
+  const latestOwn=[];
+  for(const k of t.P){
+    const o=own(k,t);
+    if(TEAM[k]){
+      for(const x of o)add(x.id,'own',`An earlier ${nm(k)} story.`);
+      const since=last(o,1)[0];
+      for(const m of TEAM[k])for(const x of own(m,t))if(!since||rank(x)>rank(since))add(x.id,'own',`${nm(m)}'s own story since the last ${nm(k)} film.`);
+    }else for(const x of o)add(x.id,'own',`${nm(k)}'s own story so far.`);
+    const lo=last(o.filter(fullEntry),1)[0];if(lo)latestOwn.push(lo);
+    const b=big(k,t);
+    if(lo)for(const x of last(b.filter(x=>rank(x)>rank(lo)),2))add(x.id,'arc',`Where ${nm(k)} has been since their own last story.`);
+    else for(const x of last(b,1))add(x.id,'arc',`${nm(k)}'s last big appearance before this.`);
+  }
+  const floor=latestOwn.length?Math.min(...latestOwn.map(rank)):-Infinity;
+  // an ensemble appearance older than the lead's newest story is covered by it; a co-lead's own film is not
+  for(const k of t.C){const x=last(own(k,t).concat(big(k,t)),1)[0];if(x&&(x.P.includes(k)||rank(x)>=floor))add(x.id,'co',`Where ${nm(k)} was last seen in a big role.`)}
+  return out;
+}
+// Crash course: the curated direct prerequisites, minus any that only repeat a lead's story that another pick covers
+// better (a pick where the target's lead is the main character beats one where they are part of an ensemble).
+function crashPicks(tid){
+  const t=by[tid],e=t.e.filter(p=>by[p]);
+  return e.filter(p=>!(t.P.length&&!by[p].P.some(k=>t.P.includes(k))&&e.some(q=>q!==p&&by[q].P.some(k=>t.P.includes(k)))));
+}
+
 // Essentials: only what the target itself needs. Each title is judged against the target, not inherited
 // from the titles in between (Winter Soldier needs The First Avenger and The Avengers, not Iron Man and Thor).
 // More context: adds what directly helps the target. Full backstory: also walks down the chain of essentials.
 // A hidden essential (a series, with series off) is still walked through, so what it builds on is not lost.
 function plan(tid,o){
-  o={m:'ess',o:'rel',tv:true,ext:true,...(o||{})};const t=by[tid],kind=new Map(),deep=o.m==='all';
-  for(const p of t.e)if(by[p])kind.set(p,'ess');
-  const walk=id=>{for(const p of by[id].e){if(!by[p]||p===tid||kind.has(p))continue;kind.set(p,'bg');if(deep||!vis(by[p],o))walk(p)}};
-  for(const p of t.e)if(by[p]&&(deep||!vis(by[p],o)))walk(p);
-  if(o.m!=='ess')for(const p of t.h)if(by[p]&&p!==tid&&!kind.has(p))kind.set(p,'hlp');
-  let items=[...kind].map(([i,k])=>({...by[i],kind:k,ess:k!=='hlp'}));
+  o={m:'ess',o:'rel',tv:true,ext:true,...(o||{})};
+  const M={more:'full',all:'full'}[o.m]||(['crash','ess','full'].includes(o.m)?o.m:'ess');  // older names still work
+  const t=by[tid],kind=new Map(),basis=new Map();
+  const core=M==='crash'?new Map(crashPicks(tid).map(p=>[p,['plot',null]])):picks(tid);
+  for(const [p,[b,r]] of core){kind.set(p,'ess');basis.set(p,[b,r])}
+  // a hidden essential (a series, with series off) is walked through, so what it builds on is not lost
+  const walk=id=>{for(const p of by[id].e){if(!by[p]||p===tid||kind.has(p))continue;kind.set(p,'bg');if(!vis(by[p],o))walk(p)}};
+  for(const p of [...core.keys()])if(!vis(by[p],o))walk(p);
+  if(M==='full'){
+    const add=(p,b,r)=>{if(by[p]&&p!==tid&&!kind.has(p)){kind.set(p,'hlp');basis.set(p,[b,r])}};
+    for(const p of t.h)add(p,'help',null);
+    if(unreleased(t))for(const [p,[b,r]] of picks(tid,true))add(p,'cast',r);
+    for(const p of [...core.keys()])for(const q of by[p].e)add(q,'layer',`Sets up ${by[p].t}.`);
+  }
+  let items=[...kind].map(([i,k])=>{const [b,r]=basis.get(i)||['bg',null];return {...by[i],kind:k,ess:k!=='hlp',basis:b,reason:r,prov:unreleased(t)?(PROV[tid+'>'+i]||['inferred','Inferred from the announced cast.']):null}});
   // who each title leads into (within this roadmap)
   const pool=new Set([...kind.keys(),tid]);
   for(const x of items)x.into=[...pool].filter(y=>links(by[y]).includes(x.id)).map(y=>by[y]);
@@ -456,6 +564,6 @@ function titleRefs(text,opt){const skip=opt&&opt.skipCharacters;let s=' '+String
     if(hit&&!(skip&&CHARS.has(n)))out.push(ids)}
   return out}
 const titlesIn=text=>[...new Set(titleRefs(text).map(g=>g[0]))];
-const E={D,by,STUDIO,TYPE,GRP,KE,WHY,WATCH,NOT,VAGUE,SYN,ANIM,words,norm,score,notIn,search,vis,links,plan,epMin,epsOf,mins,where,jw,buildPlan,retrieve,retrieveTitles,chunks:CH,toks,SPOIL,titlesIn,titleRefs,version:'v7'};
+const E={D,by,CAST,TEAM,ABSENT,CHN,PROV,PROVNOTE,picks,crashPicks,unreleased,STUDIO,TYPE,GRP,KE,WHY,WATCH,NOT,VAGUE,SYN,ANIM,words,norm,score,notIn,search,vis,links,plan,epMin,epsOf,mins,where,jw,buildPlan,retrieve,retrieveTitles,chunks:CH,toks,SPOIL,titlesIn,titleRefs,version:'v8'};
 if(typeof module==='object'&&module.exports)module.exports=E;else root.MCUE=E;
 })(typeof window!=='undefined'?window:globalThis);

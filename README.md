@@ -8,7 +8,8 @@ Live app (private until shared): https://claude.ai/artifact/VnVh9XuUFehD86z611W7
 
 - Covers 95 films and shows from Marvel Studios, Sony, Fox, Netflix and Marvel Animation.
 - Type a title, a nickname ("nwh", "tobey") or a description ("the one where Peter's identity is revealed"). You get the titles you need first, each with a one-line reason.
-- Three depths. Essentials only, More context, or Everything.
+- Three levels. Crash course (the minimum), Essentials (story, characters and stakes) and Full context (wider history and crossovers). Each card says why the title is there and what the pick is based on.
+- Titles that are not out yet are marked provisional, with what is confirmed set apart from what is inferred.
 - Release order or story order. A day-by-day plan with key episodes for long shows.
 - Shared group progress and votes. Where to stream each title.
 - A watch assistant that answers plain questions ("I have 3 nights before Doomsday, what do I skip?") and sets up the plan for you.
@@ -27,6 +28,7 @@ One HTML page, no server. The source lives in `src/` and `build.js` puts it into
 | `mcp/server.js` | An MCP server so other AI tools can use the same engine. |
 | `eval/run.js` | Engine evals. Writes `eval/scorecard.md`. |
 | `sim/simulate.js` | Simulates 1,000 users with scripted personas in a real browser. |
+| `eval/benchmark/` | The frozen 50-case benchmark, the browser harness that runs it, the filled workbooks and the R03 report. |
 | `tests.js` | About 1,900 automated checks with Playwright. |
 
 ### The AI parts
@@ -71,7 +73,8 @@ Tests and the simulator need Playwright with Chromium.
 
 From `eval/scorecard.md` and the simulation reports in `sim/`.
 
-- Must-have titles found for all 15 reference titles, with no unneeded titles. The old default (v4) found 88.6% and padded each list with about 9 extra titles.
+- On the frozen 50-case benchmark, v8 passes 48 of 50 strictly (v7 passed 32). Micro recall went from 0.698 to 0.988 and precision from 0.984 to 0.988. I saw the holdout answers before writing the rules, so that split is no longer blind. Details are in `eval/benchmark/R03-REPORT.md`.
+- Against 15 reference titles from outside guides, Essentials finds every must-have title. It adds 0.2 titles per list that those guides leave out (v7 added none, and the old v4 default added about 9).
 - Search finds the right title first for 268 of 268 test queries. Description search puts the right title first for 29 of 30.
 - The spoiler filter blocks 8 of 8 known spoilers and passes 8 of 8 clean lines.
 - An A/B simulation of 1,000 users found the average default list went from 31.6 hours to 6.8 hours with no missed must-haves. Doomsday's went from 25 titles to 6.
@@ -84,13 +87,13 @@ These are honest limits.
 
 ## Built with Claude
 
-I designed and directed this project, and Claude (Anthropic's model, through Claude Code) wrote most of the code, tests and research notes. I set the requirements, reviewed the results, tested it with friends, and made the product calls, like keeping Essentials to direct prerequisites only after outside feedback. The process followed a simple cycle of build, test, simulate users, take feedback and fix.
+I designed and directed this project, and Claude (Anthropic's model, through Claude Code) wrote most of the code, tests and research notes. I set the requirements, reviewed the results, tested it with friends, and made the product calls, like keeping Essentials short after outside feedback, then adding rules for what was still missing after a formal benchmark. The process followed a simple cycle of build, test, simulate users, take feedback and fix.
 
 ## Demo
 
 A two-minute demo shows these steps.
 
 1. Search "the one where Peter's identity is revealed" and get No Way Home.
-2. Pick Avengers: Doomsday and switch between Essentials and Everything.
+2. Pick Avengers: Doomsday, note the provisional label, and switch between Crash course, Essentials and Full context.
 3. Ask the assistant "I have 3 nights before Doomsday, 2 hours a night" and watch it set the plan.
 4. Open `#eval`, press Run, and show the scorecard.

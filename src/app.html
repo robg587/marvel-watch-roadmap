@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marvel watch roadmap</title>
-<meta name="claude:search" content="A fan-made Marvel watch planner. Pick any Marvel movie or series and it lists what to watch first, in release order or story order, with a spoiler-free note on why each title matters. Covers Marvel Studios plus the Sony Spider-Man, Fox X-Men, X-Men '97 and Netflix titles that feed the main story. Search forgives typos and nicknames. Plan your viewing day by day, see key episodes of long shows, where to watch each title, and share progress with friends. Choose essentials only, more context or the full backstory, tick off what you have seen and see the time left. Like a viewing order guide or prerequisite map.">
+<meta name="claude:search" content="A fan-made Marvel watch planner. Pick any Marvel movie or series and it lists what to watch first, in release order or story order, with a spoiler-free note on why each title matters. Covers Marvel Studios plus the Sony Spider-Man, Fox X-Men, X-Men '97 and Netflix titles that feed the main story. Search forgives typos and nicknames. Plan your viewing day by day, see key episodes of long shows, where to watch each title, and share progress with friends. Choose a crash course, essentials or full context, tick off what you have seen and see the time left. Like a viewing order guide or prerequisite map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -47,6 +47,8 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:
 @media(max-width:820px){main .wrap{grid-template-columns:minmax(0,1fr)}aside{order:-1}}
 h2{font:400 clamp(30px,4.5vw,44px)/1.05 Anton,Impact,sans-serif;margin:0 0 6px}
 .sub{color:var(--mute);margin:0 0 8px}
+.provb{background:light-dark(#eef3fb,#17202e);border-left:4px solid light-dark(#3b6ab5,#7fa6e0);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px}.provb p{margin:4px 0}
+.bx .pv{font-size:14px;margin-top:2px}.tag.bas{background:light-dark(#efedf6,#2a2735)}
 .warn{background:light-dark(#fff4d6,#33290f);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px}
 .warn button{background:none;border:0;color:inherit;font:700 15px Inter,sans-serif;text-decoration:underline;cursor:pointer;padding:6px 2px;min-height:44px}
 ol.road{list-style:none;margin:16px 0 0;padding:0;position:relative}
@@ -149,7 +151,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 <section class="ctl" aria-label="Roadmap options"><div class="band"><div class="wrap">
   <div class="grp"><span>How much</span>
     <div class="seg" role="group" aria-label="How much context">
-      <button id="m-ess" type="button">Essentials</button><button id="m-more" type="button">More context</button><button id="m-all" type="button">Full backstory</button>
+      <button id="m-crash" type="button">Crash course</button><button id="m-ess" type="button">Essentials</button><button id="m-full" type="button">Full context</button>
     </div></div>
   <div class="grp"><span>Order</span>
     <div class="seg" role="group" aria-label="Watch order">
@@ -198,6 +200,7 @@ footer p{margin:0 0 8px;max-width:80ch}
     <p class="sub" id="rs"></p>
     <p class="newb" id="newb"></p>
     <div id="warn"></div>
+    <div id="prov"></div>
     <details class="plan" id="plan"><summary><b>Plan my days</b> <span id="psum"></span></summary>
       <div class="pctl">
         <label for="p-days">Days to watch</label><input id="p-days" type="number" min="1" max="60" inputmode="numeric">
@@ -246,8 +249,8 @@ const yr=d=>d.slice(0,4);
 const DEF={t:'doomsday',m:'ess',o:'rel',tv:true,ext:true,hide:false,key:true,pd:null,hpd:3,share:false,nick:'',w:{}};
 let S={...DEF};
 try{const o=JSON.parse(localStorage.getItem('mcu-road')||'{}');if(o&&typeof o==='object'){for(const k of Object.keys(DEF))if(k in o)S[k]=o[k];if(!S.w||typeof S.w!=='object')S.w={}}}catch(e){}
-// v4 and earlier used crash/ess/full. Old "ess" was the whole chain, which ran long, so everyone starts on the new direct essentials.
-if(S.m==='crash')S.m='ess';if(S.m==='full')S.m='more';if(!['ess','more','all'].includes(S.m))S.m='ess';
+// v8 levels are crash/ess/full. v5 to v7 used ess/more/all: "more" was essentials plus a few extras, "all" the long chain.
+if(S.m==='more')S.m='ess';if(S.m==='all')S.m='full';if(!['crash','ess','full'].includes(S.m))S.m='ess';
 const save=()=>{try{localStorage.setItem('mcu-road',JSON.stringify(S))}catch(e){}};
 const shown=x=>(S.tv||x.ty==='m')&&(S.ext||x.st==='M');
 const plan=(t,o)=>E.plan(t,o||S);
@@ -264,28 +267,33 @@ function timeLeft(L){
 const lenTxt=x=>x.ty==='s'?(keyOn(x)?`${KE[x.id].n} key episodes of ${x.len}`:x.len==null?'':`${x.len} episodes`):x.len==null?'':`${x.len} min`;
 const watchLine=x=>`<p class="lead">Watch: <b>${esc(where(x))}</b> · <a href="${jw(x)}" target="_blank" rel="noopener">other options</a></p>`;
 
-const KTXT={ess:'Essential',bg:'Background',hlp:'Helpful'},KCLS={ess:'ess',bg:'bgk',hlp:'hlp'};
+const KTXT={ess:'Essential',bg:'Background',hlp:'Context'},KCLS={ess:'ess',bg:'bgk',hlp:'hlp'};
+// what each recommendation is based on, in plain words
+const BASIS={plot:'Story link',own:'Lead character',arc:'Recent arc',co:'Co-star',help:'Extra context',layer:'Sets up an essential',cast:'Announced cast',bg:'Background'};
 function card(x,i){
   const tags=[`<span>${yr(x.d)}</span>`,`<span>${TYPE[x.ty]}</span>`];
   if(x.st!=='M')tags.push(`<span>${STUDIO[x.st]}</span>`);
   if(lenTxt(x))tags.push(`<span>${lenTxt(x)}</span>`);
   tags.push(`<span class="tag ${KCLS[x.kind]}">${KTXT[x.kind]}</span>`);
+  if(BASIS[x.basis]&&x.basis!=='bg')tags.push(`<span class="tag bas">${BASIS[x.basis]}</span>`);
   if(x.g!=='main')tags.push('<span class="tag oth">Other universe</span>');
+  if(E.unreleased(x))tags.push('<span class="tag oth">Not out yet</span>');
   const into=x.into.filter(y=>x.kind==='bg'||y.id!==S.t).map(y=>y.t);
   const lst=into.length?esc(into.slice(0,3).join(', '))+(into.length>3?` and ${into.length-3} more`:''):'';
   const lead=lst?`<p class="lead">${x.kind==='bg'?'Background for':'Also leads into'} ${lst}</p>`:'';
-  const why=x.kind!=='bg'&&WHY[S.t+'>'+x.id];
+  const why=x.kind!=='bg'&&(WHY[S.t+'>'+x.id]||x.reason);
+  const pv=x.prov?`<p class="pv"><b>${x.prov[0]==='confirmed'?'Confirmed':'Inferred'}:</b> ${esc(x.prov[1])}</p>`:'';
   const ke=keyOn(x)?`<details class="ke"><summary>Key episodes</summary><ul>${KE[x.id].l.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></details>`:'';
   const fr=G.members.filter(m=>m.id!==G.uid&&m.w.has(x.id)).map(m=>m.n||'A friend');
   const sb=fr.length?`<p class="seenby">Seen by ${esc(fr.slice(0,3).join(', '))}${fr.length>3?` and ${fr.length-3} more`:''}</p>`:'';
-  return `<li class="st ${x.ess?'':'help'} ${S.w[x.id]?'done':''}"><div class="dot" aria-hidden="true">${i+1}</div><div class="bx"><div><h3>${esc(x.t)}</h3><div class="meta">${tags.join('')}</div></div><label><input type="checkbox" data-w="${x.id}" ${S.w[x.id]?'checked':''}> Seen</label>${why?`<p class="why">${esc(why)}</p>`:''}<p class="nt">${esc(x.n)}</p>${lead}${watchLine(x)}${ke}${sb}</div></li>`;
+  return `<li class="st ${x.ess?'':'help'} ${S.w[x.id]?'done':''}"><div class="dot" aria-hidden="true">${i+1}</div><div class="bx"><div><h3>${esc(x.t)}</h3><div class="meta">${tags.join('')}</div></div><label><input type="checkbox" data-w="${x.id}" ${S.w[x.id]?'checked':''}> Seen</label>${why?`<p class="why">${esc(why)}</p>`:''}${pv}<p class="nt">${esc(x.n)}</p>${lead}${watchLine(x)}${ke}${sb}</div></li>`;
 }
 const goal=g=>`<li class="st goal"><div class="dot" aria-hidden="true">★</div><div class="bx"><div><h3>${esc(g.t)}</h3><div class="meta"><span>${yr(g.d)}</span><span>${TYPE[g.ty]}</span>${g.st!=='M'?`<span>${STUDIO[g.st]}</span>`:''}<span>Your goal</span></div></div><p>${esc(g.n)}</p>${watchLine(g)}</div></li>`;
 
 function render(){
   const g=by[S.t];
   const press=(id,on)=>$(id).setAttribute('aria-pressed',on);
-  press('m-ess',S.m==='ess');press('m-more',S.m==='more');press('m-all',S.m==='all');press('o-rel',S.o==='rel');press('o-story',S.o==='story');
+  press('m-crash',S.m==='crash');press('m-ess',S.m==='ess');press('m-full',S.m==='full');press('o-rel',S.o==='rel');press('o-story',S.o==='story');
   $('f-tv').checked=S.tv;$('f-ext').checked=S.ext;$('f-seen').checked=S.hide;$('f-key').checked=S.key;
   $('chips').innerHTML=POP.map(i=>`<button type="button" data-t="${i}" aria-pressed="${i===S.t}">${esc(by[i].t)}</button>`).join('');
   const P=plan(S.t),L=P.filter(shown),V=S.hide?L.filter(x=>!S.w[x.id]):L;
@@ -293,18 +301,27 @@ function render(){
   const cnt=k=>L.filter(x=>x.kind===k).length,nE=cnt('ess'),nB=cnt('bg'),nH=cnt('hlp');
   const ord=S.o==='story'?'story timeline':'release';
   const bgs=nB?` Plus ${nB} background ${nB===1?'title':'titles'} behind what your filters hide.`:'';
-  $('rs').textContent=!L.length?'':S.m==='ess'?`Only what ${g.t} needs to make sense, in ${ord} order. Each card says why.${bgs}`:S.m==='more'?`${nE} essential and ${nH} helpful for extra context, in ${ord} order.${bgs}`:`The whole backstory. ${nE} essential, ${nB} background ${nB===1?'title':'titles'} they build on${nH?`, ${nH} helpful`:''}. In ${ord} order.`;
-  // the short default can leave someone new to Marvel without enough background, so offer the whole chain
-  const nAll=S.m==='ess'&&L.length?plan(S.t,{...S,m:'all'}).filter(shown).length:0;
-  $('newb').innerHTML=nAll>L.length?`New to Marvel? <button type="button" class="lnk" data-m="all">See the full backstory (${nAll} titles)</button>`:'';
+  $('rs').textContent=!L.length?'':S.m==='crash'?`Crash course. The fewest titles you need to follow ${g.t}, in ${ord} order.${bgs}`:S.m==='ess'?`Essentials. The story, the characters and what is at stake for ${g.t}, without extra viewing. In ${ord} order. Each card says why.${bgs}`:`Full context. ${nE} essential and ${nH} for wider history, crossovers and references. In ${ord} order.${bgs}`;
+  // the short levels can leave someone new to Marvel without enough background, so offer the wider list
+  const nAll=S.m!=='full'&&L.length?plan(S.t,{...S,m:'full'}).filter(shown).length:0;
+  $('newb').innerHTML=nAll>L.length?`New to Marvel? <button type="button" class="lnk" data-m="full">See full context (${nAll} titles)</button>`:'';
+  // unreleased targets: say plainly that the list is provisional, and what is known versus guessed
+  const pn=E.PROVNOTE[g.id];
+  $('prov').innerHTML=E.unreleased(g)?`<div class="provb"><p><b>Provisional.</b> ${esc(g.t)} is not out yet, so this list is a best guess.</p>${pn?`<p><b>Confirmed:</b> ${esc(pn.conf)}</p><p><b>Not known yet:</b> ${esc(pn.unk)}</p>`:'<p><b>Not known yet:</b> The story.</p>'}<p>Each card marks its basis as confirmed or inferred. Nothing here is a known story link until the title is out.</p></div>`:'';
   const he=S.tv&&S.ext?[]:hiddenEss(S.t);
-  $('warn').innerHTML=he.length?`<p class="warn">Your filters hide ${he.length} essential ${he.length===1?'title':'titles'}: ${esc(he.map(x=>x.t).join(', '))}. <button type="button" id="showall">Show everything</button></p>`:'';
-  $('n').textContent=L.length;
-  $('nl').textContent=L.length===1?'title to watch first':'titles to watch first';
+  const hh=S.m==='full'&&!(S.tv&&S.ext)?P.filter(x=>x.kind==='hlp'&&!shown(x)):[];
+  const wl=[];
+  if(he.length)wl.push(`Your filters hide ${he.length} essential ${he.length===1?'title':'titles'}: ${esc(he.map(x=>x.t).join(', '))}.`);
+  if(hh.length)wl.push(`They also hide ${hh.length} context ${hh.length===1?'title':'titles'}, so this full context list is shorter than it would be.`);
+  $('warn').innerHTML=wl.length?`<p class="warn">${wl.join(' ')} <button type="button" id="showall">Show everything</button></p>`:'';
+  // with seen titles hidden, the big number is what is left; the total stays in the label
+  const left=L.filter(x=>!S.w[x.id]).length;
+  if(S.hide){$('n').textContent=left;$('nl').textContent=`left to watch, of ${L.length} recommended`}
+  else{$('n').textContent=L.length;$('nl').textContent=(L.length===1?'title to watch first':'titles to watch first')+(L.length&&left<L.length?`, ${left} left`:'')}
   let html='';
-  const more=S.m==='ess'&&!L.length?plan(S.t,{...S,m:'more'}).filter(shown).length:0;
-  if(!L.length)html=`<li class="empty">${esc(g.t)} works on its own${P.length?' with your filters':''}. You can go straight in.${more?` <button type="button" class="lnk" data-m="more">See ${more} helpful ${more===1?'title':'titles'} for extra context</button>`:''}</li>`;
-  else if(S.m==='all'&&L.length>15){const c=plan(S.t,{...S,m:'ess'}).filter(shown).length;if(c<L.length)html=`<li class="empty">This is the whole backstory. Short on time? Essentials cuts it to ${c} ${c===1?'title':'titles'}. <button type="button" class="lnk" data-m="ess">Switch to essentials</button></li>`}
+  const more=S.m!=='full'&&!L.length?plan(S.t,{...S,m:'full'}).filter(shown).length:0;
+  if(!L.length)html=`<li class="empty">${esc(g.t)} works on its own${P.length?' with your filters':''}. You can go straight in.${more?` <button type="button" class="lnk" data-m="full">See ${more} ${more===1?'title':'titles'} for extra context</button>`:''}</li>`;
+  else if(S.m==='full'&&L.length>15){const c=plan(S.t,{...S,m:'ess'}).filter(shown).length;if(c<L.length)html=`<li class="empty">This is the wide view. Short on time? Essentials cuts it to ${c} ${c===1?'title':'titles'}. <button type="button" class="lnk" data-m="ess">Switch to essentials</button></li>`}
   else if(!V.length)html='<li class="empty">You have seen everything on this list. Enjoy the main event.</li>';
   html+=V.map(x=>card(x,L.indexOf(x))).join('')+goal(g);
   $('road').innerHTML=html;
@@ -384,7 +401,7 @@ function renderVotes(){
   if(until(g)>0){el.innerHTML='<div class="vote"><h3>After you see it</h3><p>From December 18, come back and vote on which earlier titles mattered most. The votes will be used to update this roadmap.</p></div>';return}
   if(!G.db){el.innerHTML='<div class="vote"><h3>Seen Doomsday?</h3><p>Open this page on claude.ai while signed in to vote on which earlier titles mattered most.</p></div>';return}
   const tally={};for(const v of VOTE.list)for(const i of v.p)tally[i]=(tally[i]||0)+1;
-  const opts=plan('doomsday',{...S,m:'all',tv:true,ext:true}).sort((a,b)=>(tally[b.id]||0)-(tally[a.id]||0)||a.d.localeCompare(b.d));
+  const opts=plan('doomsday',{...S,m:'full',tv:true,ext:true}).sort((a,b)=>(tally[b.id]||0)-(tally[a.id]||0)||a.d.localeCompare(b.d));
   const cnt=i=>tally[i]?`${tally[i]} ${tally[i]===1?'vote':'votes'}`:'';
   if(el.querySelector('ul')&&el.contains(document.activeElement)){for(const s of el.querySelectorAll('small[data-c]'))s.textContent=cnt(s.dataset.c);return}
   el.innerHTML=`<div class="vote"><h3>Seen Doomsday? Vote on what mattered</h3><p>Tick up to 10 earlier titles that paid off. ${VOTE.list.length} ${VOTE.list.length===1?'person has':'people have'} voted.</p><ul>${opts.map(x=>`<li><label><input type="checkbox" data-v="${x.id}" ${VOTE.mine.has(x.id)?'checked':''}> ${esc(x.t)} <small data-c="${x.id}">${cnt(x.id)}</small></label></li>`).join('')}</ul></div>`;
@@ -440,7 +457,7 @@ let blurT;q.addEventListener('blur',()=>{blurT=setTimeout(hide,120)});
 for(const ev of ['focus','input'])q.addEventListener(ev,()=>clearTimeout(blurT));
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(b)pick(b.dataset.t)});
 const setS=(k,v)=>()=>{S[k]=v;render()};
-$('m-ess').onclick=setS('m','ess');$('m-more').onclick=setS('m','more');$('m-all').onclick=setS('m','all');
+$('m-crash').onclick=setS('m','crash');$('m-ess').onclick=setS('m','ess');$('m-full').onclick=setS('m','full');
 $('o-rel').onclick=setS('o','rel');$('o-story').onclick=setS('o','story');
 $('f-tv').onchange=e=>{S.tv=e.target.checked;render()};
 $('f-ext').onchange=e=>{S.ext=e.target.checked;render()};

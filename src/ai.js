@@ -6,12 +6,12 @@ try{const l=JSON.parse(localStorage.getItem('mcu-ai-log')||'[]');if(Array.isArra
 const HPD=[1,2,3,4,5,6,8,10];
 const okIds=a=>Array.isArray(a)?[...new Set(a.filter(i=>typeof i==='string'&&by[i]))]:[];
 const intIn=(v,a,b)=>{v=Math.round(Number(v));return Number.isFinite(v)&&v>=a&&v<=b?v:null};
-const optsOf=a=>({m:['ess','more','all'].includes(a.depth)?a.depth:'ess',o:'rel',tv:a.tv!==false,ext:a.ext!==false});
+const optsOf=a=>({m:['crash','ess','full'].includes(a.depth)?a.depth:'ess',o:'rel',tv:a.tv!==false,ext:a.ext!==false});
 function aiTools(used,src){
   const T=(name,description,properties,required,fn)=>({name,description,inputSchema:{type:'object',properties,required},
     execute:async inp=>{used.push(name);return fn(inp||{})}});
   const str={type:'string'},idList={type:'array',items:{type:'string'},description:'title ids'};
-  const common={target:{type:'string',description:'title id from find_title'},depth:{type:'string',enum:['ess','more','all']},seen:idList,tv:{type:'boolean',description:'false to hide series and specials'}};
+  const common={target:{type:'string',description:'title id from find_title'},depth:{type:'string',enum:['crash','ess','full']},seen:idList,tv:{type:'boolean',description:'false to hide series and specials'}};
   return [
     T('find_title','Turn what the user typed (a name, nickname or typo) into catalog title ids. Also says when a title is not covered by this app.',{query:str},['query'],({query})=>{
       const r=E.search(String(query||''));let hits=r.hits;if(!hits.length&&!r.why)hits=E.retrieveTitles(String(query||''),3);
@@ -19,12 +19,12 @@ function aiTools(used,src){
       return {matches:hits.slice(0,5).map(x=>({id:x.id,title:x.t,year:x.d.slice(0,4)})),not_in_catalog:r.why||null}}),
     T('lookup','Search the catalog by description or topic ("the one where...", a character, a plot idea). Returns short passages, each tagged with the title id it is about. Use it to back up any fact you state.',{query:str},['query'],({query})=>{
       const r=E.retrieve(String(query||''),6);r.forEach(c=>src.add(c.id));return {passages:r.map(c=>({id:c.id,text:c.text}))}}),
-    T('get_roadmap','What to watch before a target. depth ess = only what it needs, more = adds helpful titles, all = full backstory for newcomers. Returns each title with why it matters, and hours left after removing seen titles.',common,['target'],a=>{
+    T('get_roadmap','What to watch before a target. depth crash = the minimum, ess = story, characters and stakes (default), full = wider history and crossovers for newcomers. Returns each title with why it matters, and hours left after removing seen titles.',common,['target'],a=>{
       if(!by[a.target])return {error:'Unknown title id. Call find_title first.'};
       const o=optsOf(a),sn=new Set(okIds(a.seen)),L=E.plan(a.target,o).filter(x=>E.vis(x,o));
       src.add(a.target);L.forEach(x=>src.add(x.id));
       return {target:{id:a.target,title:by[a.target].t,release:by[a.target].d},depth:o.m,
-        titles:L.map(x=>({id:x.id,title:x.t,year:x.d.slice(0,4),kind:x.kind,why:WHY[a.target+'>'+x.id]||null,seen:sn.has(x.id)})),
+        titles:L.map(x=>({id:x.id,title:x.t,year:x.d.slice(0,4),kind:x.kind,why:WHY[a.target+'>'+x.id]||x.reason||null,basis:x.basis,provisional:x.prov?x.prov[0]:null,seen:sn.has(x.id)})),
         hours_left:Math.round(L.filter(x=>!sn.has(x.id)).reduce((s,x)=>s+E.mins(x,true),0)/6)/10}}),
     T('build_plan','Split the unseen part of a roadmap across days, using key episodes for long shows. Returns what to watch each day and whether it fits.',{...common,days:{type:'integer'},hours_per_day:{type:'number'}},['target','days','hours_per_day'],a=>{
       if(!by[a.target])return {error:'Unknown title id. Call find_title first.'};
@@ -41,8 +41,9 @@ Rules:
 - Only name titles that the tools returned. Never name a movie or show the tools did not return, except to say this app does not cover it.
 - Identify the title with find_title (or lookup for descriptions), then call get_roadmap. Call build_plan when the user mentions days, nights, hours, a weekend or a deadline.
 - No spoilers, even if asked. Never reveal deaths, twists, who a villain is, or how anything ends. Say you keep things spoiler-free.
-- Mark a title seen only if the user says they watched it. "Everything up to X" means X plus every title in X's full backstory (get_roadmap with depth all).
-- depth: "ess" by default, "more" for extra context, "all" if they are new to Marvel or want everything.
+- Mark a title seen only if the user says they watched it. "Everything up to X" means X plus every title in X's full backstory (get_roadmap with depth full).
+- depth: "ess" by default, "crash" if they want the bare minimum, "full" if they are new to Marvel or want wider context.
+- If get_roadmap marks titles provisional (the target is not out yet), say the list is provisional. Do not state an unconfirmed story link as fact.
 - order: "story" if they ask for story or chronological order, else "rel". tv: false if they only watch movies.
 - If the request is not about Marvel watch order, or the title is not in the catalog, set target to null and say so in one sentence. If it is too vague, set target to null and ask which title.
 - reply: under 70 words, plain and warm. Name at most 5 titles; the app shows the full list.
@@ -70,7 +71,7 @@ async function askAI(question,{apply=false,signal}={}){
   let o=parseOut(res&&res.text);
   if(!o){flags.push('bad_json');o={reply:String(res&&res.text||'').slice(0,500),target:null}}
   // check every field before anything touches the page
-  const out={reply:String(o.reply||'').slice(0,900),target:by[o.target]?o.target:null,depth:['ess','more','all'].includes(o.depth)?o.depth:'ess',
+  const out={reply:String(o.reply||'').slice(0,900),target:by[o.target]?o.target:null,depth:['crash','ess','full'].includes(o.depth)?o.depth:'ess',
     order:o.order==='story'?'story':'rel',tv:o.tv!==false,seen:okIds(o.seen),days:intIn(o.days,1,60),hours:intIn(o.hours_per_day,1,12)};
   if(o.target&&!out.target)flags.push('unknown_target');
   if(out.target&&!used.length)flags.push('no_tools');

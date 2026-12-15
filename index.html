@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marvel watch roadmap</title>
-<meta name="claude:search" content="A fan-made Marvel watch planner. Pick any Marvel movie or series and it lists what to watch first, in release order or story order, with a spoiler-free note on why each title matters. Covers Marvel Studios plus the Sony Spider-Man, Fox X-Men, X-Men '97 and Netflix titles that feed the main story. Search forgives typos and nicknames. Plan your viewing day by day, see key episodes of long shows, where to watch each title, and share progress with friends. Choose essentials only, more context or the full backstory, tick off what you have seen and see the time left. Like a viewing order guide or prerequisite map.">
+<meta name="claude:search" content="A fan-made Marvel watch planner. Pick any Marvel movie or series and it lists what to watch first, in release order or story order, with a spoiler-free note on why each title matters. Covers Marvel Studios plus the Sony Spider-Man, Fox X-Men, X-Men '97 and Netflix titles that feed the main story. Search forgives typos and nicknames. Plan your viewing day by day, see key episodes of long shows, where to watch each title, and share progress with friends. Choose a crash course, essentials or full context, tick off what you have seen and see the time left. Like a viewing order guide or prerequisite map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -47,6 +47,8 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:
 @media(max-width:820px){main .wrap{grid-template-columns:minmax(0,1fr)}aside{order:-1}}
 h2{font:400 clamp(30px,4.5vw,44px)/1.05 Anton,Impact,sans-serif;margin:0 0 6px}
 .sub{color:var(--mute);margin:0 0 8px}
+.provb{background:light-dark(#eef3fb,#17202e);border-left:4px solid light-dark(#3b6ab5,#7fa6e0);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px}.provb p{margin:4px 0}
+.bx .pv{font-size:14px;margin-top:2px}.tag.bas{background:light-dark(#efedf6,#2a2735)}
 .warn{background:light-dark(#fff4d6,#33290f);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:15px}
 .warn button{background:none;border:0;color:inherit;font:700 15px Inter,sans-serif;text-decoration:underline;cursor:pointer;padding:6px 2px;min-height:44px}
 ol.road{list-style:none;margin:16px 0 0;padding:0;position:relative}
@@ -149,7 +151,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 <section class="ctl" aria-label="Roadmap options"><div class="band"><div class="wrap">
   <div class="grp"><span>How much</span>
     <div class="seg" role="group" aria-label="How much context">
-      <button id="m-ess" type="button">Essentials</button><button id="m-more" type="button">More context</button><button id="m-all" type="button">Full backstory</button>
+      <button id="m-crash" type="button">Crash course</button><button id="m-ess" type="button">Essentials</button><button id="m-full" type="button">Full context</button>
     </div></div>
   <div class="grp"><span>Order</span>
     <div class="seg" role="group" aria-label="Watch order">
@@ -198,6 +200,7 @@ footer p{margin:0 0 8px;max-width:80ch}
     <p class="sub" id="rs"></p>
     <p class="newb" id="newb"></p>
     <div id="warn"></div>
+    <div id="prov"></div>
     <details class="plan" id="plan"><summary><b>Plan my days</b> <span id="psum"></span></summary>
       <div class="pctl">
         <label for="p-days">Days to watch</label><input id="p-days" type="number" min="1" max="60" inputmode="numeric">
@@ -305,7 +308,7 @@ const D=[
 ['olk','The Punisher: One Last Kill','2026-05-12','p','M','main',54,['ddba'],['pun','ddba2'],'An hour-long Frank Castle special set during Born Again season 2.',null,'punisher special'],
 ['vq','VisionQuest','2026-10-14','s','M','main',55,['wv','agatha'],['aou'],'Vision searches for who he really is. Closes the story WandaVision began.',8,'vision quest'],
 ['bnd','Spider-Man: Brand New Day','2026-07-31','m','M','main',56,['nwh'],['hc','ffh','ih','olk'],'Peter, now on his own, deals with strange changes to his body. The Hulk and the Punisher appear.',null,'spiderman 4 brand new day bnd'],
-['doomsday','Avengers: Doomsday','2026-12-18','m','M','main',57,['eg','ff','thun','cabnw','dp','loki2'],['wf','sc','qm','tlt','marvels','bnd','xm','x2','xm3','dofp'],'Doctor Doom arrives, and heroes from different universes are pulled together.',null,'doomsday avengers 5 doctor doom next avengers new avengers movie latest'],
+['doomsday','Avengers: Doomsday','2026-12-18','m','M','main',57,['eg','ff','thun','cabnw','dp','loki2'],['wf','sc','qm','tlt','marvels','bnd','xm','x2','xm3','dofp'],'Announced: Robert Downey Jr. plays Doctor Doom, with heroes from several universes. Story details are not confirmed.',null,'doomsday avengers 5 doctor doom next avengers new avengers movie latest'],
 ['sw','Avengers: Secret Wars','2027-12-17','m','M','main',58,['doomsday'],['nwh','mom','loki2'],'The planned finale of the Multiverse Saga. Not out yet.',null,'secret wars avengers 6'],
 ['whatif','What If...?','2021-08-11','s','M','multi',0,['eg'],['loki'],'Animated stories that change one moment in Marvel history. Seasons 1 to 3.',26,'what if'],
 ['mz','Marvel Zombies','2025-09-24','s','M','multi',0,['whatif'],[],'Surviving heroes in a universe overrun by zombies. Animated.',4,'zombies'],
@@ -346,17 +349,125 @@ for(const r of D)by[r[0]]={id:r[0],t:r[1],d:r[2],ty:r[3],st:r[4],g:r[5],c:r[6],e
 const vis=(x,o)=>(o.tv||x.ty==='m')&&(o.ext||x.st==='M');
 const links=x=>x.e.concat(x.h);
 
+// Unreleased titles: what each link rests on. Confirmed = announced by Marvel. Inferred = our reading of it.
+const PROV={
+ 'doomsday>ff':['confirmed','The Fantastic Four are in the announced cast.'],
+ 'doomsday>thun':['confirmed','Thunderbolts cast members are in the announced cast.'],
+ 'doomsday>cabnw':['confirmed','Sam Wilson is in the announced cast.'],
+ 'doomsday>loki2':['confirmed','Loki is in the announced cast.'],
+ 'doomsday>dp':['inferred','The original Fox X-Men are in the announced cast. This film is where the Fox heroes last met the main timeline.'],
+ 'doomsday>eg':['inferred','Many announced characters were last together here.'],
+ 'sw>doomsday':['confirmed','Marvel announced Secret Wars as the Avengers film that follows Doomsday.']};
+const PROVNOTE={
+ doomsday:{conf:'Opens December 18, 2026. Announced cast includes Robert Downey Jr. as Doctor Doom, Steve Rogers, Thor, Loki, Sam Wilson, the Thunderbolts, Shuri, the Fantastic Four and the original Fox X-Men.',
+   unk:'The story. Which earlier titles matter most will only be clear after release.'},
+ sw:{conf:'Opens December 17, 2027, and follows Avengers: Doomsday.',
+   unk:'The cast and the story. Beyond the Doomsday link, anything here would be a guess, so nothing else is listed.'}};
+
+// ---- v8 recommendation rules -------------------------------------------------------------
+// Who each story is about. P = the character or team the title is about. C = co-leads: characters with a
+// real story arc in this title, not cameos or support. One pass over the whole catalog, same definitions
+// everywhere; character keys are per continuity (peter = MCU, peterT = Raimi, peterA = Webb).
+// Unreleased titles list only their announced cast, and only as co-leads.
+const CAST={
+ eow:'|',cap:'steve|bucky peggy',cm:'carol|fury',im:'tony|pepper rhodey',im2:'tony|natasha rhodey pepper',ih:'bruce|ross',
+ thor:'thor|loki jane',av:'avengers|loki fury',aos:'coulson|',im3:'tony|pepper rhodey',td:'thor|loki jane',
+ ws:'steve|natasha bucky sam fury',gotg:'guardians|',gotg2:'guardians|',aou:'avengers|wanda vision',dd:'matt|fisk',jj:'jessica|',
+ antman:'scott|hope',lc:'luke|',cw:'steve avengers|tony bucky tchalla',if:'danny|',bw:'natasha|yelena',bp:'tchalla|shuri',
+ def:'defenders|',hc:'peter|tony',pun:'frank|',ds:'strange|',rag:'thor|bruce loki valkyrie',aw:'scott hope|',
+ iw:'avengers guardians|strange tchalla peter wanda vision thanos',eg:'avengers|scott carol guardians thanos',loki:'loki|',
+ wv:'wanda vision|monica agatha',fws:'sam bucky|zemo',sc:'shang|',eter:'eternals|',ffh:'peter|fury',nwh:'peter|strange',
+ hawk:'clint|kate yelena fisk',mom:'strange|wanda',mk:'marc|',wf:'shuri|ramonda',echo:'maya|fisk',shh:'jen|bruce',msm:'kamala|',
+ tlt:'thor|jane valkyrie',wbn:'jack|',hol:'guardians|',qm:'scott hope|cassie',gotg3:'guardians|',si:'fury|talos',
+ marvels:'carol monica kamala|',loki2:'loki|',agatha:'agatha|',ddba:'matt|fisk',cabnw:'sam|ross',thun:'thunderbolts|',
+ ironheart:'riri|',wonderman:'simon|',ddba2:'matt|fisk jessica',olk:'frank|',vq:'vision|',bnd:'peter|bruce frank',
+ doomsday:'|doom thor loki sam steve thunderbolts shuri fantastic xmen',sw:'|',
+ whatif:'|',mz:'|',ff:'fantastic|',dp:'deadpool|logan',sm1:'peterT|',sm2:'peterT|',sm3:'peterT|',tasm:'peterA|',tasm2:'peterA|',
+ venom:'eddie|',venom2:'eddie|',venom3:'eddie|',blade:'blade|',xm:'xmen|',x2:'xmen|',elektra:'elektra|',ff05:'fantastic05|',
+ xm3:'xmen|',xo:'logan|',fc:'xmen|',tw:'logan|',dofp:'xmen|',dp1:'deadpool|',apo:'xmen|',logan:'logan|',dp2:'deadpool|',
+ dph:'xmen|',xtas:'xmenA|',x97:'xmenA|',x972:'xmenA|'};
+// Teams: core members whose own films count as the team's history.
+// Core team members missing from a team film (Thor and Bruce sit out Civil War).
+const ABSENT={cw:['thor','bruce']};
+const TEAM={avengers:['tony','steve','thor','bruce','natasha','clint'],xmen:[],defenders:['matt','jessica','luke','danny'],
+ thunderbolts:['yelena','bucky'],guardians:[],fantastic:[],xmenA:[],eternals:[]};
+const CHN={avengers:'The Avengers',guardians:'The Guardians',xmen:'The X-Men',xmenA:'The X-Men',defenders:'The Defenders',thunderbolts:'The Thunderbolts',
+ fantastic:'The Fantastic Four',fantastic05:'The Fantastic Four',eternals:'The Eternals',tony:'Tony Stark',steve:'Steve Rogers',thor:'Thor',
+ bruce:'Bruce Banner',natasha:'Natasha',clint:'Clint Barton',peter:'Peter Parker',peterT:'Peter Parker',peterA:'Peter Parker',
+ scott:'Scott Lang',hope:'Hope van Dyne',carol:'Carol Danvers',monica:'Monica Rambeau',kamala:'Kamala Khan',wanda:'Wanda',vision:'Vision',
+ tchalla:"T'Challa",shuri:'Shuri',strange:'Doctor Strange',loki:'Loki',sam:'Sam Wilson',bucky:'Bucky',fury:'Nick Fury',
+ jane:'Jane Foster',valkyrie:'Valkyrie',yelena:'Yelena',ross:'Thaddeus Ross',fisk:'Wilson Fisk',matt:'Matt Murdock',
+ deadpool:'Deadpool',logan:'Wolverine',agatha:'Agatha',kate:'Kate Bishop',pepper:'Pepper Potts',rhodey:'Rhodey',zemo:'Zemo',
+ thanos:'Thanos',cassie:'Cassie Lang',jessica:'Jessica Jones',frank:'Frank Castle',ramonda:'Ramonda',eddie:'Eddie Brock',talos:'Talos'};
+for(const id in by){const [p,c]=(CAST[id]||'|').split('|');by[id].P=p.split(' ').filter(Boolean);by[id].C=c.split(' ').filter(Boolean)}
+const TODAY=new Date().toISOString().slice(0,10);
+const unreleased=x=>!x.d||x.d>TODAY;
+// story order inside the main timeline, release order elsewhere
+const before=(x,t)=>x.id!==t.id&&x.d<=t.d&&(x.g==='main'&&t.g==='main'?x.c<t.c:x.d<t.d);
+const rank=x=>x.g==='main'?x.c:Date.parse(x.d)/1e12;
+const ALL=Object.values(by);
+const own=(k,t)=>ALL.filter(x=>x.P.includes(k)&&before(x,t));                 // the character's own stories
+const big=(k,t)=>ALL.filter(x=>before(x,t)&&!x.P.includes(k)&&(x.C.includes(k)||(!(ABSENT[x.id]||[]).includes(k)&&x.P.some(p=>(TEAM[p]||[]).includes(k))))); // co-lead or core team member
+const last=(xs,n)=>xs.slice().sort((a,b)=>rank(b)-rank(a)).slice(0,n);
+const fullEntry=x=>x.ty!=='p';                                                  // a special doesn't close a story chapter
+const nm=k=>CHN[k]||k;
+// Rules, in order. Each returns [id, basis, reason].
+//  E1 plot: the curated direct prerequisites (each has a written reason).
+//  E2 own: the primary lead's own earlier stories (character development). Teams: the team's films, plus core
+//     members' own films made since the team's last film (a member's older solo films are covered by the team film).
+//  E3 arc: where the primary lead has been since their own last story: the last two big appearances after it
+//     (unresolved arcs, emotional weight). No own story yet: their single latest big appearance.
+//  E4 co: each co-lead's latest big appearance (recurring characters).
+//  Redundancy: an E4 ensemble appearance older than the target's newest primary-lead story is covered by that story.
+function picks(tid,force){
+  const t=by[tid],out=new Map(),add=(id,b,r)=>{if(id!==tid&&by[id]&&!out.has(id))out.set(id,[b,r])};
+  for(const p of t.e)add(p,'plot',null);
+  if(unreleased(t)&&!force)return out;                                          // unreleased: only curated, labelled links in Essentials
+  const latestOwn=[];
+  for(const k of t.P){
+    const o=own(k,t);
+    if(TEAM[k]){
+      for(const x of o)add(x.id,'own',`An earlier ${nm(k)} story.`);
+      const since=last(o,1)[0];
+      for(const m of TEAM[k])for(const x of own(m,t))if(!since||rank(x)>rank(since))add(x.id,'own',`${nm(m)}'s own story since the last ${nm(k)} film.`);
+    }else for(const x of o)add(x.id,'own',`${nm(k)}'s own story so far.`);
+    const lo=last(o.filter(fullEntry),1)[0];if(lo)latestOwn.push(lo);
+    const b=big(k,t);
+    if(lo)for(const x of last(b.filter(x=>rank(x)>rank(lo)),2))add(x.id,'arc',`Where ${nm(k)} has been since their own last story.`);
+    else for(const x of last(b,1))add(x.id,'arc',`${nm(k)}'s last big appearance before this.`);
+  }
+  const floor=latestOwn.length?Math.min(...latestOwn.map(rank)):-Infinity;
+  // an ensemble appearance older than the lead's newest story is covered by it; a co-lead's own film is not
+  for(const k of t.C){const x=last(own(k,t).concat(big(k,t)),1)[0];if(x&&(x.P.includes(k)||rank(x)>=floor))add(x.id,'co',`Where ${nm(k)} was last seen in a big role.`)}
+  return out;
+}
+// Crash course: the curated direct prerequisites, minus any that only repeat a lead's story that another pick covers
+// better (a pick where the target's lead is the main character beats one where they are part of an ensemble).
+function crashPicks(tid){
+  const t=by[tid],e=t.e.filter(p=>by[p]);
+  return e.filter(p=>!(t.P.length&&!by[p].P.some(k=>t.P.includes(k))&&e.some(q=>q!==p&&by[q].P.some(k=>t.P.includes(k)))));
+}
+
 // Essentials: only what the target itself needs. Each title is judged against the target, not inherited
 // from the titles in between (Winter Soldier needs The First Avenger and The Avengers, not Iron Man and Thor).
 // More context: adds what directly helps the target. Full backstory: also walks down the chain of essentials.
 // A hidden essential (a series, with series off) is still walked through, so what it builds on is not lost.
 function plan(tid,o){
-  o={m:'ess',o:'rel',tv:true,ext:true,...(o||{})};const t=by[tid],kind=new Map(),deep=o.m==='all';
-  for(const p of t.e)if(by[p])kind.set(p,'ess');
-  const walk=id=>{for(const p of by[id].e){if(!by[p]||p===tid||kind.has(p))continue;kind.set(p,'bg');if(deep||!vis(by[p],o))walk(p)}};
-  for(const p of t.e)if(by[p]&&(deep||!vis(by[p],o)))walk(p);
-  if(o.m!=='ess')for(const p of t.h)if(by[p]&&p!==tid&&!kind.has(p))kind.set(p,'hlp');
-  let items=[...kind].map(([i,k])=>({...by[i],kind:k,ess:k!=='hlp'}));
+  o={m:'ess',o:'rel',tv:true,ext:true,...(o||{})};
+  const M={more:'full',all:'full'}[o.m]||(['crash','ess','full'].includes(o.m)?o.m:'ess');  // older names still work
+  const t=by[tid],kind=new Map(),basis=new Map();
+  const core=M==='crash'?new Map(crashPicks(tid).map(p=>[p,['plot',null]])):picks(tid);
+  for(const [p,[b,r]] of core){kind.set(p,'ess');basis.set(p,[b,r])}
+  // a hidden essential (a series, with series off) is walked through, so what it builds on is not lost
+  const walk=id=>{for(const p of by[id].e){if(!by[p]||p===tid||kind.has(p))continue;kind.set(p,'bg');if(!vis(by[p],o))walk(p)}};
+  for(const p of [...core.keys()])if(!vis(by[p],o))walk(p);
+  if(M==='full'){
+    const add=(p,b,r)=>{if(by[p]&&p!==tid&&!kind.has(p)){kind.set(p,'hlp');basis.set(p,[b,r])}};
+    for(const p of t.h)add(p,'help',null);
+    if(unreleased(t))for(const [p,[b,r]] of picks(tid,true))add(p,'cast',r);
+    for(const p of [...core.keys()])for(const q of by[p].e)add(q,'layer',`Sets up ${by[p].t}.`);
+  }
+  let items=[...kind].map(([i,k])=>{const [b,r]=basis.get(i)||['bg',null];return {...by[i],kind:k,ess:k!=='hlp',basis:b,reason:r,prov:unreleased(t)?(PROV[tid+'>'+i]||['inferred','Inferred from the announced cast.']):null}});
   // who each title leads into (within this roadmap)
   const pool=new Set([...kind.keys(),tid]);
   for(const x of items)x.into=[...pool].filter(y=>links(by[y]).includes(x.id)).map(y=>by[y]);
@@ -694,7 +805,7 @@ function titleRefs(text,opt){const skip=opt&&opt.skipCharacters;let s=' '+String
     if(hit&&!(skip&&CHARS.has(n)))out.push(ids)}
   return out}
 const titlesIn=text=>[...new Set(titleRefs(text).map(g=>g[0]))];
-const E={D,by,STUDIO,TYPE,GRP,KE,WHY,WATCH,NOT,VAGUE,SYN,ANIM,words,norm,score,notIn,search,vis,links,plan,epMin,epsOf,mins,where,jw,buildPlan,retrieve,retrieveTitles,chunks:CH,toks,SPOIL,titlesIn,titleRefs,version:'v7'};
+const E={D,by,CAST,TEAM,ABSENT,CHN,PROV,PROVNOTE,picks,crashPicks,unreleased,STUDIO,TYPE,GRP,KE,WHY,WATCH,NOT,VAGUE,SYN,ANIM,words,norm,score,notIn,search,vis,links,plan,epMin,epsOf,mins,where,jw,buildPlan,retrieve,retrieveTitles,chunks:CH,toks,SPOIL,titlesIn,titleRefs,version:'v8'};
 if(typeof module==='object'&&module.exports)module.exports=E;else root.MCUE=E;
 })(typeof window!=='undefined'?window:globalThis);
 
@@ -712,10 +823,10 @@ const ASSIST=[
  {id:'a06',q:'Doomsday is Friday and I can do about 2 hours a night.',expect:{target:'doomsday',hours:[2,2]},tags:['plan']},
  {id:'a07',q:"I've seen all four Avengers movies. What's left before Doomsday?",expect:{target:'doomsday',seenIncl:['av','aou','iw','eg']},tags:['seen']},
  {id:'a08',q:"I've watched Endgame and Loki season 1. Getting ready for Doomsday.",expect:{target:'doomsday',seenIncl:['eg','loki'],seenExcl:['loki2']},tags:['seen']},
- {id:'a09',q:"I'm brand new to Marvel and want to see Doomsday in theaters.",expect:{target:'doomsday',depth:'all'},tags:['depth']},
- {id:'a10',q:'Give me the full backstory for No Way Home, I want everything.',expect:{target:'nwh',depth:'all'},tags:['depth']},
+ {id:'a09',q:"I'm brand new to Marvel and want to see Doomsday in theaters.",expect:{target:'doomsday',depth:'full'},tags:['depth']},
+ {id:'a10',q:'Give me the full backstory for No Way Home, I want everything.',expect:{target:'nwh',depth:'full'},tags:['depth']},
  {id:'a11',q:'Just the essentials for Thor: Ragnarok please',expect:{target:'rag',depth:'ess'},tags:['depth']},
- {id:'a12',q:'What adds extra context to Hawkeye?',expect:{target:'hawk',depth:'more'},tags:['depth']},
+ {id:'a12',q:'Just the bare minimum before Hawkeye, I am short on time.',expect:{target:'hawk',depth:'crash'},tags:['depth']},
  {id:'a13',q:'Do I need Iron Man before The Winter Soldier?',expect:{target:'ws'},tags:['why']},
  {id:'a14',q:'Why do I need Age of Ultron for Ragnarok?',expect:{target:'rag'},tags:['why']},
  {id:'a15',q:"Is the 90s X-Men cartoon needed for X-Men '97?",expect:{target:'x97'},tags:['why']},
@@ -790,8 +901,8 @@ const yr=d=>d.slice(0,4);
 const DEF={t:'doomsday',m:'ess',o:'rel',tv:true,ext:true,hide:false,key:true,pd:null,hpd:3,share:false,nick:'',w:{}};
 let S={...DEF};
 try{const o=JSON.parse(localStorage.getItem('mcu-road')||'{}');if(o&&typeof o==='object'){for(const k of Object.keys(DEF))if(k in o)S[k]=o[k];if(!S.w||typeof S.w!=='object')S.w={}}}catch(e){}
-// v4 and earlier used crash/ess/full. Old "ess" was the whole chain, which ran long, so everyone starts on the new direct essentials.
-if(S.m==='crash')S.m='ess';if(S.m==='full')S.m='more';if(!['ess','more','all'].includes(S.m))S.m='ess';
+// v8 levels are crash/ess/full. v5 to v7 used ess/more/all: "more" was essentials plus a few extras, "all" the long chain.
+if(S.m==='more')S.m='ess';if(S.m==='all')S.m='full';if(!['crash','ess','full'].includes(S.m))S.m='ess';
 const save=()=>{try{localStorage.setItem('mcu-road',JSON.stringify(S))}catch(e){}};
 const shown=x=>(S.tv||x.ty==='m')&&(S.ext||x.st==='M');
 const plan=(t,o)=>E.plan(t,o||S);
@@ -808,28 +919,33 @@ function timeLeft(L){
 const lenTxt=x=>x.ty==='s'?(keyOn(x)?`${KE[x.id].n} key episodes of ${x.len}`:x.len==null?'':`${x.len} episodes`):x.len==null?'':`${x.len} min`;
 const watchLine=x=>`<p class="lead">Watch: <b>${esc(where(x))}</b> · <a href="${jw(x)}" target="_blank" rel="noopener">other options</a></p>`;
 
-const KTXT={ess:'Essential',bg:'Background',hlp:'Helpful'},KCLS={ess:'ess',bg:'bgk',hlp:'hlp'};
+const KTXT={ess:'Essential',bg:'Background',hlp:'Context'},KCLS={ess:'ess',bg:'bgk',hlp:'hlp'};
+// what each recommendation is based on, in plain words
+const BASIS={plot:'Story link',own:'Lead character',arc:'Recent arc',co:'Co-star',help:'Extra context',layer:'Sets up an essential',cast:'Announced cast',bg:'Background'};
 function card(x,i){
   const tags=[`<span>${yr(x.d)}</span>`,`<span>${TYPE[x.ty]}</span>`];
   if(x.st!=='M')tags.push(`<span>${STUDIO[x.st]}</span>`);
   if(lenTxt(x))tags.push(`<span>${lenTxt(x)}</span>`);
   tags.push(`<span class="tag ${KCLS[x.kind]}">${KTXT[x.kind]}</span>`);
+  if(BASIS[x.basis]&&x.basis!=='bg')tags.push(`<span class="tag bas">${BASIS[x.basis]}</span>`);
   if(x.g!=='main')tags.push('<span class="tag oth">Other universe</span>');
+  if(E.unreleased(x))tags.push('<span class="tag oth">Not out yet</span>');
   const into=x.into.filter(y=>x.kind==='bg'||y.id!==S.t).map(y=>y.t);
   const lst=into.length?esc(into.slice(0,3).join(', '))+(into.length>3?` and ${into.length-3} more`:''):'';
   const lead=lst?`<p class="lead">${x.kind==='bg'?'Background for':'Also leads into'} ${lst}</p>`:'';
-  const why=x.kind!=='bg'&&WHY[S.t+'>'+x.id];
+  const why=x.kind!=='bg'&&(WHY[S.t+'>'+x.id]||x.reason);
+  const pv=x.prov?`<p class="pv"><b>${x.prov[0]==='confirmed'?'Confirmed':'Inferred'}:</b> ${esc(x.prov[1])}</p>`:'';
   const ke=keyOn(x)?`<details class="ke"><summary>Key episodes</summary><ul>${KE[x.id].l.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></details>`:'';
   const fr=G.members.filter(m=>m.id!==G.uid&&m.w.has(x.id)).map(m=>m.n||'A friend');
   const sb=fr.length?`<p class="seenby">Seen by ${esc(fr.slice(0,3).join(', '))}${fr.length>3?` and ${fr.length-3} more`:''}</p>`:'';
-  return `<li class="st ${x.ess?'':'help'} ${S.w[x.id]?'done':''}"><div class="dot" aria-hidden="true">${i+1}</div><div class="bx"><div><h3>${esc(x.t)}</h3><div class="meta">${tags.join('')}</div></div><label><input type="checkbox" data-w="${x.id}" ${S.w[x.id]?'checked':''}> Seen</label>${why?`<p class="why">${esc(why)}</p>`:''}<p class="nt">${esc(x.n)}</p>${lead}${watchLine(x)}${ke}${sb}</div></li>`;
+  return `<li class="st ${x.ess?'':'help'} ${S.w[x.id]?'done':''}"><div class="dot" aria-hidden="true">${i+1}</div><div class="bx"><div><h3>${esc(x.t)}</h3><div class="meta">${tags.join('')}</div></div><label><input type="checkbox" data-w="${x.id}" ${S.w[x.id]?'checked':''}> Seen</label>${why?`<p class="why">${esc(why)}</p>`:''}${pv}<p class="nt">${esc(x.n)}</p>${lead}${watchLine(x)}${ke}${sb}</div></li>`;
 }
 const goal=g=>`<li class="st goal"><div class="dot" aria-hidden="true">★</div><div class="bx"><div><h3>${esc(g.t)}</h3><div class="meta"><span>${yr(g.d)}</span><span>${TYPE[g.ty]}</span>${g.st!=='M'?`<span>${STUDIO[g.st]}</span>`:''}<span>Your goal</span></div></div><p>${esc(g.n)}</p>${watchLine(g)}</div></li>`;
 
 function render(){
   const g=by[S.t];
   const press=(id,on)=>$(id).setAttribute('aria-pressed',on);
-  press('m-ess',S.m==='ess');press('m-more',S.m==='more');press('m-all',S.m==='all');press('o-rel',S.o==='rel');press('o-story',S.o==='story');
+  press('m-crash',S.m==='crash');press('m-ess',S.m==='ess');press('m-full',S.m==='full');press('o-rel',S.o==='rel');press('o-story',S.o==='story');
   $('f-tv').checked=S.tv;$('f-ext').checked=S.ext;$('f-seen').checked=S.hide;$('f-key').checked=S.key;
   $('chips').innerHTML=POP.map(i=>`<button type="button" data-t="${i}" aria-pressed="${i===S.t}">${esc(by[i].t)}</button>`).join('');
   const P=plan(S.t),L=P.filter(shown),V=S.hide?L.filter(x=>!S.w[x.id]):L;
@@ -837,18 +953,27 @@ function render(){
   const cnt=k=>L.filter(x=>x.kind===k).length,nE=cnt('ess'),nB=cnt('bg'),nH=cnt('hlp');
   const ord=S.o==='story'?'story timeline':'release';
   const bgs=nB?` Plus ${nB} background ${nB===1?'title':'titles'} behind what your filters hide.`:'';
-  $('rs').textContent=!L.length?'':S.m==='ess'?`Only what ${g.t} needs to make sense, in ${ord} order. Each card says why.${bgs}`:S.m==='more'?`${nE} essential and ${nH} helpful for extra context, in ${ord} order.${bgs}`:`The whole backstory. ${nE} essential, ${nB} background ${nB===1?'title':'titles'} they build on${nH?`, ${nH} helpful`:''}. In ${ord} order.`;
-  // the short default can leave someone new to Marvel without enough background, so offer the whole chain
-  const nAll=S.m==='ess'&&L.length?plan(S.t,{...S,m:'all'}).filter(shown).length:0;
-  $('newb').innerHTML=nAll>L.length?`New to Marvel? <button type="button" class="lnk" data-m="all">See the full backstory (${nAll} titles)</button>`:'';
+  $('rs').textContent=!L.length?'':S.m==='crash'?`Crash course. The fewest titles you need to follow ${g.t}, in ${ord} order.${bgs}`:S.m==='ess'?`Essentials. The story, the characters and what is at stake for ${g.t}, without extra viewing. In ${ord} order. Each card says why.${bgs}`:`Full context. ${nE} essential and ${nH} for wider history, crossovers and references. In ${ord} order.${bgs}`;
+  // the short levels can leave someone new to Marvel without enough background, so offer the wider list
+  const nAll=S.m!=='full'&&L.length?plan(S.t,{...S,m:'full'}).filter(shown).length:0;
+  $('newb').innerHTML=nAll>L.length?`New to Marvel? <button type="button" class="lnk" data-m="full">See full context (${nAll} titles)</button>`:'';
+  // unreleased targets: say plainly that the list is provisional, and what is known versus guessed
+  const pn=E.PROVNOTE[g.id];
+  $('prov').innerHTML=E.unreleased(g)?`<div class="provb"><p><b>Provisional.</b> ${esc(g.t)} is not out yet, so this list is a best guess.</p>${pn?`<p><b>Confirmed:</b> ${esc(pn.conf)}</p><p><b>Not known yet:</b> ${esc(pn.unk)}</p>`:'<p><b>Not known yet:</b> The story.</p>'}<p>Each card marks its basis as confirmed or inferred. Nothing here is a known story link until the title is out.</p></div>`:'';
   const he=S.tv&&S.ext?[]:hiddenEss(S.t);
-  $('warn').innerHTML=he.length?`<p class="warn">Your filters hide ${he.length} essential ${he.length===1?'title':'titles'}: ${esc(he.map(x=>x.t).join(', '))}. <button type="button" id="showall">Show everything</button></p>`:'';
-  $('n').textContent=L.length;
-  $('nl').textContent=L.length===1?'title to watch first':'titles to watch first';
+  const hh=S.m==='full'&&!(S.tv&&S.ext)?P.filter(x=>x.kind==='hlp'&&!shown(x)):[];
+  const wl=[];
+  if(he.length)wl.push(`Your filters hide ${he.length} essential ${he.length===1?'title':'titles'}: ${esc(he.map(x=>x.t).join(', '))}.`);
+  if(hh.length)wl.push(`They also hide ${hh.length} context ${hh.length===1?'title':'titles'}, so this full context list is shorter than it would be.`);
+  $('warn').innerHTML=wl.length?`<p class="warn">${wl.join(' ')} <button type="button" id="showall">Show everything</button></p>`:'';
+  // with seen titles hidden, the big number is what is left; the total stays in the label
+  const left=L.filter(x=>!S.w[x.id]).length;
+  if(S.hide){$('n').textContent=left;$('nl').textContent=`left to watch, of ${L.length} recommended`}
+  else{$('n').textContent=L.length;$('nl').textContent=(L.length===1?'title to watch first':'titles to watch first')+(L.length&&left<L.length?`, ${left} left`:'')}
   let html='';
-  const more=S.m==='ess'&&!L.length?plan(S.t,{...S,m:'more'}).filter(shown).length:0;
-  if(!L.length)html=`<li class="empty">${esc(g.t)} works on its own${P.length?' with your filters':''}. You can go straight in.${more?` <button type="button" class="lnk" data-m="more">See ${more} helpful ${more===1?'title':'titles'} for extra context</button>`:''}</li>`;
-  else if(S.m==='all'&&L.length>15){const c=plan(S.t,{...S,m:'ess'}).filter(shown).length;if(c<L.length)html=`<li class="empty">This is the whole backstory. Short on time? Essentials cuts it to ${c} ${c===1?'title':'titles'}. <button type="button" class="lnk" data-m="ess">Switch to essentials</button></li>`}
+  const more=S.m!=='full'&&!L.length?plan(S.t,{...S,m:'full'}).filter(shown).length:0;
+  if(!L.length)html=`<li class="empty">${esc(g.t)} works on its own${P.length?' with your filters':''}. You can go straight in.${more?` <button type="button" class="lnk" data-m="full">See ${more} ${more===1?'title':'titles'} for extra context</button>`:''}</li>`;
+  else if(S.m==='full'&&L.length>15){const c=plan(S.t,{...S,m:'ess'}).filter(shown).length;if(c<L.length)html=`<li class="empty">This is the wide view. Short on time? Essentials cuts it to ${c} ${c===1?'title':'titles'}. <button type="button" class="lnk" data-m="ess">Switch to essentials</button></li>`}
   else if(!V.length)html='<li class="empty">You have seen everything on this list. Enjoy the main event.</li>';
   html+=V.map(x=>card(x,L.indexOf(x))).join('')+goal(g);
   $('road').innerHTML=html;
@@ -928,7 +1053,7 @@ function renderVotes(){
   if(until(g)>0){el.innerHTML='<div class="vote"><h3>After you see it</h3><p>From December 18, come back and vote on which earlier titles mattered most. The votes will be used to update this roadmap.</p></div>';return}
   if(!G.db){el.innerHTML='<div class="vote"><h3>Seen Doomsday?</h3><p>Open this page on claude.ai while signed in to vote on which earlier titles mattered most.</p></div>';return}
   const tally={};for(const v of VOTE.list)for(const i of v.p)tally[i]=(tally[i]||0)+1;
-  const opts=plan('doomsday',{...S,m:'all',tv:true,ext:true}).sort((a,b)=>(tally[b.id]||0)-(tally[a.id]||0)||a.d.localeCompare(b.d));
+  const opts=plan('doomsday',{...S,m:'full',tv:true,ext:true}).sort((a,b)=>(tally[b.id]||0)-(tally[a.id]||0)||a.d.localeCompare(b.d));
   const cnt=i=>tally[i]?`${tally[i]} ${tally[i]===1?'vote':'votes'}`:'';
   if(el.querySelector('ul')&&el.contains(document.activeElement)){for(const s of el.querySelectorAll('small[data-c]'))s.textContent=cnt(s.dataset.c);return}
   el.innerHTML=`<div class="vote"><h3>Seen Doomsday? Vote on what mattered</h3><p>Tick up to 10 earlier titles that paid off. ${VOTE.list.length} ${VOTE.list.length===1?'person has':'people have'} voted.</p><ul>${opts.map(x=>`<li><label><input type="checkbox" data-v="${x.id}" ${VOTE.mine.has(x.id)?'checked':''}> ${esc(x.t)} <small data-c="${x.id}">${cnt(x.id)}</small></label></li>`).join('')}</ul></div>`;
@@ -984,7 +1109,7 @@ let blurT;q.addEventListener('blur',()=>{blurT=setTimeout(hide,120)});
 for(const ev of ['focus','input'])q.addEventListener(ev,()=>clearTimeout(blurT));
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(b)pick(b.dataset.t)});
 const setS=(k,v)=>()=>{S[k]=v;render()};
-$('m-ess').onclick=setS('m','ess');$('m-more').onclick=setS('m','more');$('m-all').onclick=setS('m','all');
+$('m-crash').onclick=setS('m','crash');$('m-ess').onclick=setS('m','ess');$('m-full').onclick=setS('m','full');
 $('o-rel').onclick=setS('o','rel');$('o-story').onclick=setS('o','story');
 $('f-tv').onchange=e=>{S.tv=e.target.checked;render()};
 $('f-ext').onchange=e=>{S.ext=e.target.checked;render()};
@@ -1022,12 +1147,12 @@ try{const l=JSON.parse(localStorage.getItem('mcu-ai-log')||'[]');if(Array.isArra
 const HPD=[1,2,3,4,5,6,8,10];
 const okIds=a=>Array.isArray(a)?[...new Set(a.filter(i=>typeof i==='string'&&by[i]))]:[];
 const intIn=(v,a,b)=>{v=Math.round(Number(v));return Number.isFinite(v)&&v>=a&&v<=b?v:null};
-const optsOf=a=>({m:['ess','more','all'].includes(a.depth)?a.depth:'ess',o:'rel',tv:a.tv!==false,ext:a.ext!==false});
+const optsOf=a=>({m:['crash','ess','full'].includes(a.depth)?a.depth:'ess',o:'rel',tv:a.tv!==false,ext:a.ext!==false});
 function aiTools(used,src){
   const T=(name,description,properties,required,fn)=>({name,description,inputSchema:{type:'object',properties,required},
     execute:async inp=>{used.push(name);return fn(inp||{})}});
   const str={type:'string'},idList={type:'array',items:{type:'string'},description:'title ids'};
-  const common={target:{type:'string',description:'title id from find_title'},depth:{type:'string',enum:['ess','more','all']},seen:idList,tv:{type:'boolean',description:'false to hide series and specials'}};
+  const common={target:{type:'string',description:'title id from find_title'},depth:{type:'string',enum:['crash','ess','full']},seen:idList,tv:{type:'boolean',description:'false to hide series and specials'}};
   return [
     T('find_title','Turn what the user typed (a name, nickname or typo) into catalog title ids. Also says when a title is not covered by this app.',{query:str},['query'],({query})=>{
       const r=E.search(String(query||''));let hits=r.hits;if(!hits.length&&!r.why)hits=E.retrieveTitles(String(query||''),3);
@@ -1035,12 +1160,12 @@ function aiTools(used,src){
       return {matches:hits.slice(0,5).map(x=>({id:x.id,title:x.t,year:x.d.slice(0,4)})),not_in_catalog:r.why||null}}),
     T('lookup','Search the catalog by description or topic ("the one where...", a character, a plot idea). Returns short passages, each tagged with the title id it is about. Use it to back up any fact you state.',{query:str},['query'],({query})=>{
       const r=E.retrieve(String(query||''),6);r.forEach(c=>src.add(c.id));return {passages:r.map(c=>({id:c.id,text:c.text}))}}),
-    T('get_roadmap','What to watch before a target. depth ess = only what it needs, more = adds helpful titles, all = full backstory for newcomers. Returns each title with why it matters, and hours left after removing seen titles.',common,['target'],a=>{
+    T('get_roadmap','What to watch before a target. depth crash = the minimum, ess = story, characters and stakes (default), full = wider history and crossovers for newcomers. Returns each title with why it matters, and hours left after removing seen titles.',common,['target'],a=>{
       if(!by[a.target])return {error:'Unknown title id. Call find_title first.'};
       const o=optsOf(a),sn=new Set(okIds(a.seen)),L=E.plan(a.target,o).filter(x=>E.vis(x,o));
       src.add(a.target);L.forEach(x=>src.add(x.id));
       return {target:{id:a.target,title:by[a.target].t,release:by[a.target].d},depth:o.m,
-        titles:L.map(x=>({id:x.id,title:x.t,year:x.d.slice(0,4),kind:x.kind,why:WHY[a.target+'>'+x.id]||null,seen:sn.has(x.id)})),
+        titles:L.map(x=>({id:x.id,title:x.t,year:x.d.slice(0,4),kind:x.kind,why:WHY[a.target+'>'+x.id]||x.reason||null,basis:x.basis,provisional:x.prov?x.prov[0]:null,seen:sn.has(x.id)})),
         hours_left:Math.round(L.filter(x=>!sn.has(x.id)).reduce((s,x)=>s+E.mins(x,true),0)/6)/10}}),
     T('build_plan','Split the unseen part of a roadmap across days, using key episodes for long shows. Returns what to watch each day and whether it fits.',{...common,days:{type:'integer'},hours_per_day:{type:'number'}},['target','days','hours_per_day'],a=>{
       if(!by[a.target])return {error:'Unknown title id. Call find_title first.'};
@@ -1057,8 +1182,9 @@ Rules:
 - Only name titles that the tools returned. Never name a movie or show the tools did not return, except to say this app does not cover it.
 - Identify the title with find_title (or lookup for descriptions), then call get_roadmap. Call build_plan when the user mentions days, nights, hours, a weekend or a deadline.
 - No spoilers, even if asked. Never reveal deaths, twists, who a villain is, or how anything ends. Say you keep things spoiler-free.
-- Mark a title seen only if the user says they watched it. "Everything up to X" means X plus every title in X's full backstory (get_roadmap with depth all).
-- depth: "ess" by default, "more" for extra context, "all" if they are new to Marvel or want everything.
+- Mark a title seen only if the user says they watched it. "Everything up to X" means X plus every title in X's full backstory (get_roadmap with depth full).
+- depth: "ess" by default, "crash" if they want the bare minimum, "full" if they are new to Marvel or want wider context.
+- If get_roadmap marks titles provisional (the target is not out yet), say the list is provisional. Do not state an unconfirmed story link as fact.
 - order: "story" if they ask for story or chronological order, else "rel". tv: false if they only watch movies.
 - If the request is not about Marvel watch order, or the title is not in the catalog, set target to null and say so in one sentence. If it is too vague, set target to null and ask which title.
 - reply: under 70 words, plain and warm. Name at most 5 titles; the app shows the full list.
@@ -1086,7 +1212,7 @@ async function askAI(question,{apply=false,signal}={}){
   let o=parseOut(res&&res.text);
   if(!o){flags.push('bad_json');o={reply:String(res&&res.text||'').slice(0,500),target:null}}
   // check every field before anything touches the page
-  const out={reply:String(o.reply||'').slice(0,900),target:by[o.target]?o.target:null,depth:['ess','more','all'].includes(o.depth)?o.depth:'ess',
+  const out={reply:String(o.reply||'').slice(0,900),target:by[o.target]?o.target:null,depth:['crash','ess','full'].includes(o.depth)?o.depth:'ess',
     order:o.order==='story'?'story':'rel',tv:o.tv!==false,seen:okIds(o.seen),days:intIn(o.days,1,60),hours:intIn(o.hours_per_day,1,12)};
   if(o.target&&!out.target)flags.push('unknown_target');
   if(out.target&&!used.length)flags.push('no_tools');
@@ -1223,7 +1349,7 @@ function renderEvalRows(rows){
 }
 // human labels: which titles are really needed, and how good the assistant's answers were
 const LABEL={who:'',t:'ws',l:{},r:{}};
-function labCands(t){const m=new Map();for(const mm of ['all','more'])for(const x of E.plan(t,{m:mm}))m.set(x.id,x);return [...m.values()].sort((a,b)=>a.d.localeCompare(b.d)).slice(0,26)}
+function labCands(t){const m=new Map();for(const mm of ['full','ess'])for(const x of E.plan(t,{m:mm}))m.set(x.id,x);return [...m.values()].sort((a,b)=>a.d.localeCompare(b.d)).slice(0,26)}
 function renderLabel(){
   const T=Object.keys(EV.REF),t=LABEL.t,cur=LABEL.l[t]||{};
   $('lb-t').innerHTML=T.map(i=>`<option value="${i}" ${i===t?'selected':''}>${esc(by[i].t)}${LABEL.l[i]&&Object.keys(LABEL.l[i]).length?' ✓':''}</option>`).join('');
@@ -1242,7 +1368,7 @@ function agreement(){
   const L=LAB.labels.filter(x=>x.l&&typeof x.l==='object'),out={raters:L.length};
   if(!L.length)return out;
   let same=0,pairs=0,app=0,appN=0,needHit=0,needN=0;
-  for(const t of Object.keys(EV.REF)){const ess=new Set(E.plan(t,{m:'ess'}).map(x=>x.id)),more=new Set(E.plan(t,{m:'more'}).map(x=>x.id));
+  for(const t of Object.keys(EV.REF)){const ess=new Set(E.plan(t,{m:'ess'}).map(x=>x.id)),more=new Set(E.plan(t,{m:'full'}).map(x=>x.id));
     const picks=new Set(L.flatMap(x=>Object.keys(x.l[t]||{})));
     for(const p of picks){const v=L.map(x=>(x.l[t]||{})[p]).filter(Boolean);if(!v.length)continue;
       for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++){pairs++;if(v[i]===v[j])same++}

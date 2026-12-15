@@ -14,7 +14,7 @@ let pass=0,fail=0;const ok=(c,m)=>{if(c)pass++;else{fail++;console.log('FAIL',m)
   r=await call('find_title',{query:'thor and hulk on a junk planet'});ok(r.v.matched_by==='description'&&r.v.matches[0].id==='rag','find_title falls back to description');
   r=await call('lookup',{query:'wanda sitcom',k:3});ok(r.v.passages.length===3&&r.v.passages[0].id==='wv','lookup retrieves passages');
   r=await call('get_roadmap',{target:'ws'});ok(r.v.titles.map(x=>x.id).sort().join()==='av,cap'&&r.v.titles.every(x=>x.why),'get_roadmap essentials with reasons');
-  r=await call('get_roadmap',{target:'ws',depth:'all',order:'story'});ok(r.v.titles.length===5&&r.v.titles[0].id==='cap','full backstory in story order');
+  r=await call('get_roadmap',{target:'ws',depth:'full',order:'story'});ok(r.v.titles.length===5&&r.v.titles[0].id==='cap','full backstory in story order');
   r=await call('get_roadmap',{target:'doomsday',seen:['eg','dp'],movies_only:true});ok(!r.v.titles.some(x=>x.id==='loki2')&&r.v.titles.find(x=>x.id==='eg').seen,'seen and movies only');
   r=await call('get_roadmap',{target:'nope'});ok(r.err,'unknown id is an error, not a guess');
   r=await call('build_plan',{target:'doomsday',days:4,hours_per_day:4});ok(r.v.days_needed===4&&r.v.fits,'Doomsday essentials fit in 4 nights at 4 hours');

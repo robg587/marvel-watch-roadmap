@@ -24,7 +24,7 @@ for(const k in ctxs){await ctxs[k].addInitScript(()=>{window.__SEED={progress:{f
 const pages={};
 for(const k in ctxs){ctxs[k].setDefaultTimeout(2500);const p=await ctxs[k].newPage();p.on('pageerror',e=>log.errors.push(e.message));pages[k]=p;await p.goto(URL);}
 const V5=!!(await pages.desk.$('#m-more'));MODES=V5?['ess','more','all']:['crash','ess','full'];SHORT=V5?'ess':'crash';DEFM='ess';
-const V7=!!(await pages.desk.$('#ask'));console.log('version',V7?'v7 (assistant, retrieval, evals)':V5?'v5/v6 (direct essentials)':'v4 (chained essentials)');
+const V7=!!(await pages.desk.$('#ask'));console.log('version',!V5&&V7?'v8 (three levels: crash, ess, full)':V7?'v7 (assistant, retrieval, evals)':V5?'v5/v6 (direct essentials)':'v4 (chained essentials)');
 
 async function check(p,dev,tag){
   const r=await p.evaluate(()=>{
@@ -39,15 +39,16 @@ async function check(p,dev,tag){
     const hashOk=location.hash.slice(1)===S.t;
     const over=document.documentElement.scrollWidth>innerWidth+1;
     const prog=document.getElementById('pl').textContent;
+    const leftMode=!!S.hide&&/left to watch/.test(document.getElementById('nl').textContent); // v8: with seen hidden, the big number is what is left
     const done=L.filter(x=>S.w[x.id]).length;
     const mins=L.reduce((a,x)=>a+(x.ty==='s'?(x.len||6)*45:(x.len||130)),0);
-    return {n,len:L.length,shownCards,visible,sorted,hashOk,over,progOk:prog===`Watched ${done} of ${L.length}`,t:S.t,m:S.m,ess:L.filter(x=>x.ess).length,ids:L.map(x=>x.id),mins,full:S.tv&&S.ext};
+    return {n,leftMode,len:L.length,shownCards,visible,sorted,hashOk,over,progOk:prog===`Watched ${done} of ${L.length}`,t:S.t,m:S.m,ess:L.filter(x=>x.ess).length,ids:L.map(x=>x.id),mins,full:S.tv&&S.ext};
   });
   if(!r)return {len:0};
   const G=GOLD[r.t];
   if(G&&r.full){const got=new Set(r.ids);const need=G.need.filter(i=>got.has(i)).length;const pad=r.ids.filter(i=>!G.need.includes(i)&&!G.nice.includes(i)).length;
     judged.push({t:r.t,m:r.m,def:r.m===DEFM,recall:need/G.need.length,pad,n:r.len,h:r.mins/60})}
-  if(r.n!==r.len)log.invariant.push(`${tag}: count ${r.n} vs list ${r.len}`);
+  if(r.n!==(r.leftMode?r.visible:r.len))log.invariant.push(`${tag}: count ${r.n} vs list ${r.len}`);
   if(r.shownCards!==r.visible)log.invariant.push(`${tag}: cards ${r.shownCards} vs expected ${r.visible}`);
   if(!r.sorted)log.invariant.push(`${tag}: release order not sorted`);
   if(!r.hashOk)log.invariant.push(`${tag}: link out of sync`);

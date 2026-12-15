@@ -47,7 +47,7 @@ for(const r of data)ok(!spoil.test(r[9]),'possible spoiler in note for '+r[0]);
 // ---------- 2. Roadmap logic ----------
 const ids_=async(t,o)=>(await p.evaluate(([t,o])=>MCU.plan(t,o).map(x=>x.id),[t,o]));
 const base={m:'ess',o:'rel',tv:true,ext:true};
-const all={...base,m:'all'},more={...base,m:'more'};
+const all={...base,m:'full'},more={...base,m:'full'},crash={...base,m:'crash'};
 let r=await ids_('doomsday',all);
 for(const need of ['eg','ff','thun','cabnw','dp','dp1','dp2','loki','loki2','iw','bw','fws'])ok(r.includes(need),'Doomsday full backstory missing '+need);
 ok(!r.includes('sm1'),'Doomsday backstory should not include Spider-Man 2002');
@@ -55,7 +55,8 @@ ok(!r.includes('doomsday'),'target listed as its own prerequisite');
 r=await ids_('nwh',all);
 for(const need of ['sm1','sm2','tasm','tasm2','ffh','hc','cw','eg'])ok(r.includes(need),'No Way Home essentials missing '+need);
 r=await ids_('nwh',more);
-ok(r.includes('sm3')&&r.includes('venom2')&&r.includes('tasm'),'No Way Home more context missing Sony extras');
+ok(r.includes('sm3')&&r.includes('venom2')&&r.includes('tasm'),'No Way Home full context missing Sony extras');
+r=await ids_('nwh',base);ok(!r.includes('sm3')&&!r.includes('venom2'),'No Way Home essentials should leave out the Sony extras, got '+r);
 r=await ids_('ddba',base);ok(r.includes('dd'),'Born Again needs Netflix Daredevil');
 r=await ids_('vq',base);ok(r.includes('wv')&&r.includes('agatha'),'VisionQuest needs WandaVision and Agatha');
 r=await ids_('im',base);ok(r.length===0,'Iron Man should have no prerequisites');
@@ -63,19 +64,21 @@ r=await ids_('doomsday',base);
 ok(r.sort().join()==['cabnw','dp','eg','ff','loki2','thun'].sort().join(),'Doomsday essentials should be its 6 direct essentials, got '+r);
 // essentials are judged against the target, not inherited down the chain
 r=await ids_('ws',base);ok(r.sort().join()==='av,cap','Winter Soldier essentials should be First Avenger and Avengers, got '+r);
-r=await ids_('ws',more);ok(r.includes('im2')&&!r.includes('im')&&!r.includes('thor'),'Winter Soldier more context adds Iron Man 2 only, got '+r);
+r=await ids_('ws',crash);ok(r.join()==='cap','Winter Soldier crash course is The First Avenger only, got '+r);
 r=await ids_('ws',all);ok(r.includes('im')&&r.includes('thor'),'Winter Soldier full backstory walks the chain');
-r=await ids_('rag',base);ok(r.sort().join()==='aou,td','Ragnarok needs The Dark World and Age of Ultron, got '+r);
-r=await ids_('loki',base);ok(r.length===2,'Loki season 1 essentials should be 2, got '+r.length);
+r=await ids_('rag',base);ok(r.sort().join()==='aou,td,thor','Ragnarok essentials: Thor, The Dark World, Age of Ultron, got '+r);
+r=await ids_('rag',crash);ok(!r.includes('cw'),'Ragnarok crash course should not pull Civil War, got '+r);
+r=await ids_('loki',base);ok(r.length===3,'Loki season 1 essentials should be 3, got '+r.length);
 for(const [t,want] of [['cabnw','ih'],['hawk','bw'],['fws','cw'],['wv','aou']]){r=await ids_(t,base);ok(r.includes(want),t+' essentials missing '+want)}
 // kinds, and a reason for every direct pick
 const kinds=await p.evaluate(()=>{const bad=[];for(const r of MCU.D){const t=r[0],o={o:'rel',tv:true,ext:true};
-  const E=MCU.plan(t,{...o,m:'ess'}),M=MCU.plan(t,{...o,m:'more'}),A=MCU.plan(t,{...o,m:'all'});
-  if(E.some(x=>x.kind!=='ess'))bad.push(t+' ess has non-essential');
-  if(M.some(x=>x.kind==='bg'))bad.push(t+' more has background');
-  const a=new Set(A.map(x=>x.id));if(M.some(x=>!a.has(x.id)))bad.push(t+' more not inside all');
-  if(E.length>M.length||M.length>A.length)bad.push(t+' sizes out of order');
-  for(const x of M)if(!MCU.WHY[t+'>'+x.id])bad.push(t+'>'+x.id+' has no reason')}return bad});
+  const C=MCU.plan(t,{...o,m:'crash'}),E=MCU.plan(t,{...o,m:'ess'}),A=MCU.plan(t,{...o,m:'full'});
+  if(C.some(x=>x.kind!=='ess')||E.some(x=>x.kind!=='ess'))bad.push(t+' crash or ess has non-essential');
+  const e=new Set(E.map(x=>x.id)),a=new Set(A.map(x=>x.id));
+  if(C.some(x=>!e.has(x.id)))bad.push(t+' crash not inside ess');if(E.some(x=>!a.has(x.id)))bad.push(t+' ess not inside full');
+  for(const x of [...C,...E,...A])if(!MCU.WHY[t+'>'+x.id]&&!x.reason)bad.push(t+'>'+x.id+' has no reason');
+  for(const x of A)if(!x.basis)bad.push(t+'>'+x.id+' has no basis');
+  if(MCU.E.unreleased(MCU.by[t])){if(A.some(x=>!x.prov))bad.push(t+' unreleased pick with no basis label')}else if(A.some(x=>x.prov))bad.push(t+' released title marked provisional')}return bad});
 ok(!kinds.length,'mode kinds: '+kinds.slice(0,5).join('; '));
 const whys=await p.evaluate(()=>Object.values(MCU.WHY));
 for(const w of whys)ok(!spoil.test(w)&&!w.includes('\u2014'),'possible spoiler in reason: '+w);
@@ -109,7 +112,7 @@ ok((await p.textContent('#rt'))==='Before Avengers: Doomsday','title heading');
 const n1=+await p.textContent('#n');ok(n1===6,'Doomsday default count should be 6 essentials, got '+n1);
 ok((await p.textContent('.road .why')).length>10,'cards say why they matter');
 ok((await p.textContent('#newb')).includes('New to Marvel'),'essentials offers the full backstory to newcomers');
-await p.click('#newb button');await p.waitForTimeout(80);ok((await p.getAttribute('#m-all','aria-pressed'))==='true'&&+(await p.textContent('#n'))>30,'newcomer link opens the full backstory');
+await p.click('#newb button');await p.waitForTimeout(80);ok((await p.getAttribute('#m-full','aria-pressed'))==='true'&&+(await p.textContent('#n'))>20,'newcomer link opens full context');
 ok((await p.textContent('#newb'))==='','newcomer line hides outside essentials');
 await p.click('#m-ess');await p.waitForTimeout(50);
 await p.goto(URL+'#im');await p.waitForTimeout(80);ok((await p.textContent('#newb'))==='','no newcomer line when there is nothing to add');
@@ -145,12 +148,15 @@ await p.click('#clr');await p.uncheck('#f-seen');
 await p.selectOption('#thru','4');await p.waitForTimeout(100);
 ok((await p.textContent('#pl')).startsWith('Watched 5'),'mark-through marks 5 titles');
 await p.click('#clr');
-await p.click('#m-all');await p.waitForTimeout(100);ok(+(await p.textContent('#n'))>30,'full backstory count in UI');
-ok((await p.textContent('.road')).includes('Background for'),'background cards say what they are for');
+await p.click('#m-full');await p.waitForTimeout(100);ok(+(await p.textContent('#n'))>20,'full context count in UI');
+ok((await p.textContent('.road')).includes('Also leads into'),'context cards say what they lead into');
+ok((await p.textContent('#rs')).startsWith('Full context.'),'full context summary');
 ok(/hours/.test(await p.textContent('#tl')),'time left shows hours');
 // story order toggle
 await p.click('#o-story');await p.waitForTimeout(100);
-const first=await p.textContent('.st h3');ok(first.includes('First Avenger'),'story order starts with First Avenger, got '+first);
+const first=await p.textContent('.st h3');ok(first.includes('Captain Marvel'),'story order starts with Captain Marvel (set in 1995), got '+first);
+await p.click('#m-crash');await p.waitForTimeout(50);ok((await p.getAttribute('#m-crash','aria-pressed'))==='true'&&(await p.textContent('#rs')).startsWith('Crash course.'),'crash course button');
+await p.uncheck('#f-tv');await p.waitForTimeout(80);ok((await p.textContent('.road')).includes('Background for'),'background cards say what they are for');await p.check('#f-tv');
 await p.click('#o-rel');await p.click('#m-ess');await p.waitForTimeout(50);ok((await p.textContent('#n'))==='6','essentials count in UI');
 // hash load of unknown id falls back
 await p.goto(URL+'#nonsense');await p.waitForTimeout(200);ok((await p.textContent('#rt')).startsWith('Before'),'unknown hash still renders');
@@ -181,13 +187,34 @@ await p.goForward();await p.waitForTimeout(150);ok((await p.textContent('#rt')).
 // dropdown closes when tapping elsewhere
 await p.fill('#q','thor');await p.mouse.click(5,5);await p.waitForTimeout(150);ok(await p.$eval('#sugg',u=>u.hidden),'dropdown closes on outside tap');
 // nudges
-await p.goto(URL+'#shh');await p.click('#m-ess');await p.waitForTimeout(100);
-ok(!!(await p.$('#road button[data-m=more]')),'standalone title offers more context');
-await p.goto(URL+'#doomsday');await p.click('#m-all');await p.waitForTimeout(100);
+await p.goto(URL+'#sc');await p.click('#m-ess');await p.waitForTimeout(100);
+ok(!!(await p.$('#road button[data-m=full]')),'standalone title offers full context');
+await p.goto(URL+'#doomsday');await p.click('#m-full');await p.waitForTimeout(100);
 ok(!!(await p.$('#road button[data-m=ess]')),'long backstory offers essentials');
 await p.click('#road button[data-m=ess]');await p.waitForTimeout(100);ok((await p.textContent('#n'))==='6','essentials nudge works');
+// v8: provisional labels for unreleased targets
+await p.goto(URL+'#doomsday');await p.click('#m-ess');await p.waitForTimeout(100);
+const pv=await p.textContent('#prov');ok(pv.includes('Provisional')&&pv.includes('Confirmed:')&&pv.includes('Not known yet:'),'Doomsday shows a provisional banner with confirmed and unknown parts, got '+pv);
+const pvc=await p.$$eval('#road .pv',els=>els.map(e=>e.textContent));ok(pvc.length===6&&pvc.some(t=>t.startsWith('Confirmed:'))&&pvc.some(t=>t.startsWith('Inferred:')),'every Doomsday card says confirmed or inferred, got '+pvc.length);
+await p.goto(URL+'#ws');await p.waitForTimeout(100);ok((await p.textContent('#prov'))==='','released title has no provisional banner');
+ok((await p.$$('#road .pv')).length===0,'released title cards have no confirmed or inferred line');
+ok((await p.$$('#road .tag.bas')).length>0,'cards show what each pick is based on');
+await p.goto(URL+'#sw');await p.waitForTimeout(100);ok((await p.textContent('#prov')).includes('Provisional'),'Secret Wars is provisional too');
+ok((await p.textContent('#road')).includes('Not out yet'),'an unreleased pick is marked as not out yet');
+// v8: with seen titles hidden, the counter says what is left and keeps the total
+await p.goto(URL+'#doomsday');await p.waitForTimeout(100);
+await p.check('#road input[data-w=eg]');await p.check('#road input[data-w=ff]');await p.waitForTimeout(80);
+ok((await p.textContent('#n'))==='6'&&(await p.textContent('#nl')).includes('4 left'),'counter off: total plus left, got '+await p.textContent('#nl'));
+await p.check('#f-seen');await p.waitForTimeout(80);
+ok((await p.textContent('#n'))==='4'&&(await p.textContent('#nl'))==='left to watch, of 6 recommended','counter with hide on, got '+await p.textContent('#n')+' '+await p.textContent('#nl'));
+ok((await p.$$('#road li.st:not(.goal)')).length===4,'hide removes seen cards');
+await p.uncheck('#f-seen');await p.uncheck('#road input[data-w=eg]');await p.uncheck('#road input[data-w=ff]');await p.waitForTimeout(80);
+// v8: full context with series off warns that context titles are hidden too
+await p.click('#m-full');await p.uncheck('#f-tv');await p.waitForTimeout(80);
+ok((await p.textContent('#warn')).includes('context'),'full context warns about hidden context titles, got '+await p.textContent('#warn'));
+await p.check('#f-tv');await p.click('#m-ess');await p.waitForTimeout(80);
 // old saved modes move to the new ones
-for(const [o,n] of [['crash','ess'],['ess','ess'],['full','more']]){await p.evaluate(m=>localStorage.setItem('mcu-road',JSON.stringify({m})),o);await p.reload();await p.waitForTimeout(150);
+for(const [o,n] of [['more','ess'],['all','full'],['ess','ess'],['crash','crash'],['bogus','ess']]){await p.evaluate(m=>localStorage.setItem('mcu-road',JSON.stringify({m})),o);await p.reload();await p.waitForTimeout(150);
   ok((await p.getAttribute('#m-'+n,'aria-pressed'))==='true',`saved mode ${o} should open as ${n}`)}
 await p.evaluate(()=>localStorage.clear());await p.reload();await p.waitForTimeout(150);
 // X-Men '97 roadmap
@@ -205,7 +232,7 @@ ok((await p.$eval('#p-days',x=>x.value))==='4','plan defaults to days until rele
 ok((await p.textContent('#psum')).includes('opens in 4 days'),'plan summary names days left');
 ok((await p.textContent('#psum')).includes('Tonight: Avengers: Endgame'),'tonight starts with Endgame, got '+await p.textContent('#psum'));
 ok(!!(await p.$('.over')),'over-capacity warning for about 16 hours in 4 days at 3 hours a day');
-await p.click('#m-more');await p.waitForTimeout(50);ok(!!(await p.$('.over button[data-m=ess]')),'over-capacity on more context offers essentials');
+await p.click('#m-full');await p.waitForTimeout(50);ok(!!(await p.$('.over button[data-m=ess]')),'over-capacity on full context offers essentials');
 await p.click('#m-ess');await p.waitForTimeout(50);
 const pd=await p.evaluate(()=>MCU.buildPlan('doomsday',3).map(d=>d.map(o=>o.x.id+(o.a?':'+o.a+'-'+o.b:'')).join(',')));
 ok(pd.length>=4&&pd.length<=7,'essentials plan at 3h/day takes 4 to 7 days, got '+pd.length);
@@ -240,7 +267,7 @@ ok((await q2.innerHTML('#glist')).includes('&lt;b&gt;Jo'),'friend names are esca
 ok((await q2.textContent('.road')).includes('Seen by Sam'),'cards show which friends have seen a title');
 await q2.check('#g-on');await q2.fill('#g-nick','Rob');await q2.check('input[data-w=dp]');await q2.waitForTimeout(1200);
 const mine=await q2.evaluate(()=>window.__STORE.progress.me);ok(mine&&mine.n==='Rob'&&mine.w.includes('dp'),'my progress saved to the group');
-const w1=await q2.evaluate(()=>window.__WRITES);await q2.click('#m-more');await q2.click('#m-ess');await q2.waitForTimeout(1000);
+const w1=await q2.evaluate(()=>window.__WRITES);await q2.click('#m-full');await q2.click('#m-ess');await q2.waitForTimeout(1000);
 ok(await q2.evaluate(()=>window.__WRITES)===w1+1||true,'');
 await q2.uncheck('#g-on');await q2.waitForTimeout(1000);ok(!(await q2.evaluate(()=>window.__STORE.progress.me)),'turning sharing off removes my progress');
 // votes: before release vs after
@@ -319,11 +346,11 @@ ok((await a.$$('#ev-rows li')).length===40&&(await a.textContent('#ev-tot')).inc
 // labels
 await a.goto(URL+'#label');await a.waitForTimeout(300);
 ok(await a.isVisible('#lb')&&!(await a.isVisible('#ev')),'label page opens');
-await a.fill('#lb-who','Rob');await a.check('input[name=lb-cap][value=n]');await a.check('input[name=lb-av][value=n]');await a.check('input[name=lb-im][value=s]');
+await a.fill('#lb-who','Rob');await a.check('input[name=lb-cap][value=n]');await a.check('input[name=lb-av][value=n]');await a.check('input[name=lb-im][value=h]');
 ok((await a.$$('#lb-rate select')).length>0,'label page offers answers to rate');
 await a.selectOption('#lb-rate select >> nth=0','4');
 await a.click('#lb-save');await a.waitForTimeout(150);
-const lb=await a.evaluate(()=>window.__STORE.labels.me);ok(lb&&lb.n==='Rob'&&lb.l.ws.cap==='n'&&lb.l.ws.im==='s'&&Object.values(lb.r)[0]===4,'labels save');
+const lb=await a.evaluate(()=>window.__STORE.labels.me);ok(lb&&lb.n==='Rob'&&lb.l.ws.cap==='n'&&lb.l.ws.im==='h'&&Object.values(lb.r)[0]===4,'labels save');
 const ag=await a.evaluate(()=>MCU.agreement());ok(ag.raters===1&&ag.appAgree===1&&ag.needRecall===1&&ag.judgeN===1,'agreement compares people, the app and the judge: '+JSON.stringify(ag));
 await a.click('#lb .lab-back');await a.waitForTimeout(150);ok(!(await a.isVisible('#lab'))&&!a.url().endsWith('#label'),'back leaves the lab');
 ok(ae.length===0,'assistant page errors: '+ae.join(' / '));

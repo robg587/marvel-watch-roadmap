@@ -39,14 +39,14 @@ window.claude={use:async name=>{
       if(!target&&!why&&/\b(the one|the movie|the show)\b/.test(ql)){const r=await call('lookup',{query:q});if(r&&r.passages[0])target=r.passages[0].id}
       if(!target&&!why){const r=await call('find_title',{query:q.replace(/prep|before|what|to watch|please/gi,'')});if(r&&r.not_in_catalog)why=r.not_in_catalog;else if(r&&r.matches&&r.matches[0]&&q.split(' ').length<=4)target=r.matches[0].id}
       if(/pizza|weather|recipe/.test(ql)){target=null;why='off topic'}
-      const depth=/brand new|new to marvel|everything|full backstory/.test(ql)?'all':/extra context|more context/.test(ql)?'more':'ess';
+      const depth=/brand new|new to marvel|everything|full backstory/.test(ql)?'full':/bare minimum|short on time|crash course/.test(ql)?'crash':'ess';
       const order=/story order|chronolog/.test(ql)?'story':'rel',tv=!/only movies|movies only|don't watch tv|dont watch tv/.test(ql);
       let days=num((ql.match(/(\d+|one|two|three|four|five|six|seven)\s+(?:nights|days|night|day)/)||[])[1]);
       if(/a week/.test(ql))days=7;if(/weekend/.test(ql))days=2;if(/friday/.test(ql))days=4;
       let hours=num((ql.match(/(\d+|one|two|three|four|five|six|a)\s+hours?(?! total)/)||[])[1]);
       if(/(\d+) hours total/.test(ql)&&days)hours=Math.round(+ql.match(/(\d+) hours total/)[1]/days);
       let seen=[];
-      if(seenPart){const up=seenPart.match(/everything up to (.+)/);if(up){const id=await tryFind(up[1]);if(id){const r=await call('get_roadmap',{target:id,depth:'all'});seen=[id,...r.titles.map(x=>x.id)]}}
+      if(seenPart){const up=seenPart.match(/everything up to (.+)/);if(up){const id=await tryFind(up[1]);if(id){const r=await call('get_roadmap',{target:id,depth:'full'});seen=[id,...r.titles.map(x=>x.id)]}}
         else if(/all four avengers|avengers movies/.test(seenPart))seen=['av','aou','iw','eg'];
         else seen=E.titlesIn(seenPart.replace(/season 1/,'(season 1)'))}
       let reply;

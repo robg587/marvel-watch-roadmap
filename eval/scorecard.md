@@ -1,15 +1,15 @@
 # Eval scorecard
 
-Generated 2026-12-14 23:17 UTC by `node eval/run.js`, engine v7.
+Generated 2026-12-15 00:35 UTC by `node eval/run.js`, engine v8.
 
 ## Engine checks (deterministic, run here)
 | Check | Result |
 |---|---|
 | Must-have titles found (15 reference titles) | 100% |
 | Reference titles with every must-have | 15/15 |
-| Unneeded titles per roadmap | 0 |
-| Average roadmap size | 2.3 titles |
-| Helpful titles covered by More context | 78% |
+| Unneeded titles per roadmap | 0.2 |
+| Average roadmap size | 3.7 titles |
+| Helpful titles covered by Full context | 93.2% |
 | Search top hit right (268 queries) | 100% |
 | Out-of-catalog searches explained (32) | 100% |
 | Retrieval, right title first (30 descriptions) | 96.7% |
@@ -29,6 +29,7 @@ Generated 2026-12-14 23:17 UTC by `node eval/run.js`, engine v7.
 | v5 | 100% | 15/15 | 0 | 2.3 |
 | v6 | 100% | 15/15 | 0 | 2.3 |
 | v7 | 100% | 15/15 | 0 | 2.3 |
+| v8 | 100% | 15/15 | 0.2 | 3.7 |
 
 ## Live model (run in the app)
 Open the page with `#eval` at the end of the link and press Run. It sends the 40 assistant test questions

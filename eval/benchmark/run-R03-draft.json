@@ -1,0 +1,983 @@
+{
+ "label": "R03-draft",
+ "engine": "v8",
+ "date": "2026-12-15",
+ "all": {
+  "n": 44,
+  "pass": 42,
+  "meanF1": 0.988,
+  "fp": 1,
+  "fn": 1
+ },
+ "dev": {
+  "n": 30,
+  "pass": 29,
+  "meanF1": 0.993,
+  "fp": 1,
+  "fn": 0
+ },
+ "holdout": {
+  "n": 14,
+  "pass": 13,
+  "meanF1": 0.976,
+  "fp": 0,
+  "fn": 1
+ },
+ "cases": [
+  {
+   "id": "MW-01",
+   "split": "Development",
+   "type": "List",
+   "target": "Captain America: The Winter Soldier",
+   "settings": "Essentials",
+   "got": [
+    "Captain America: The First Avenger",
+    "The Avengers"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-02",
+   "split": "Development",
+   "type": "List",
+   "target": "Iron Man 2",
+   "settings": "Essentials",
+   "got": [
+    "Iron Man"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-03",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Iron Man 3",
+   "settings": "Essentials",
+   "got": [
+    "Iron Man",
+    "Iron Man 2",
+    "The Avengers"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-04",
+   "split": "Development",
+   "type": "List",
+   "target": "Thor: The Dark World",
+   "settings": "Essentials",
+   "got": [
+    "Thor",
+    "The Avengers"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-05",
+   "split": "Development",
+   "type": "List",
+   "target": "Guardians of the Galaxy Vol. 2",
+   "settings": "Essentials",
+   "got": [
+    "Guardians of the Galaxy"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-06",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Ant-Man and the Wasp",
+   "settings": "Essentials",
+   "got": [
+    "Ant-Man"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "fpTitles": [],
+   "fnTitles": [
+    "Captain America: Civil War"
+   ],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-07",
+   "split": "Development",
+   "type": "List",
+   "target": "Black Panther",
+   "settings": "Essentials",
+   "got": [
+    "Captain America: Civil War"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-08",
+   "split": "Development",
+   "type": "List",
+   "target": "Doctor Strange",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-09",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Ant-Man",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-10",
+   "split": "Development",
+   "type": "List",
+   "target": "Guardians of the Galaxy",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-11",
+   "split": "Development",
+   "type": "List",
+   "target": "Captain Marvel",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-12",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Shang-Chi and the Legend of the Ten Rings",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-13",
+   "split": "Development",
+   "type": "List",
+   "target": "Eternals",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-14",
+   "split": "Development",
+   "type": "List",
+   "target": "Black Widow",
+   "settings": "Essentials",
+   "got": [
+    "Captain America: Civil War"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-15",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Thor: Love and Thunder",
+   "settings": "Essentials",
+   "got": [
+    "Thor",
+    "Thor: The Dark World",
+    "Thor: Ragnarok",
+    "Avengers: Infinity War",
+    "Avengers: Endgame"
+   ],
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-16",
+   "split": "Development",
+   "type": "List",
+   "target": "Black Panther: Wakanda Forever",
+   "settings": "Essentials",
+   "got": [
+    "Black Panther"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-17",
+   "split": "Development",
+   "type": "List",
+   "target": "Ant-Man and the Wasp: Quantumania",
+   "settings": "Essentials",
+   "got": [
+    "Ant-Man",
+    "Ant-Man and the Wasp",
+    "Avengers: Endgame"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-18",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Guardians of the Galaxy Vol. 3",
+   "settings": "Essentials",
+   "got": [
+    "Guardians of the Galaxy",
+    "Guardians of the Galaxy Vol. 2",
+    "Avengers: Infinity War",
+    "Avengers: Endgame",
+    "The Guardians of the Galaxy Holiday Special"
+   ],
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-19",
+   "split": "Development",
+   "type": "List",
+   "target": "Captain America: Brave New World",
+   "settings": "Essentials",
+   "got": [
+    "The Incredible Hulk",
+    "The Falcon and the Winter Soldier"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-20",
+   "split": "Development",
+   "type": "List",
+   "target": "The Fantastic Four: First Steps",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-21",
+   "split": "Holdout",
+   "type": "List",
+   "target": "The Avengers",
+   "settings": "Essentials",
+   "got": [
+    "Iron Man",
+    "The Incredible Hulk",
+    "Iron Man 2",
+    "Thor",
+    "Captain America: The First Avenger"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "The Incredible Hulk",
+    "Iron Man 2"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-22",
+   "split": "Development",
+   "type": "List",
+   "target": "Avengers: Age of Ultron",
+   "settings": "Essentials",
+   "got": [
+    "The Avengers",
+    "Iron Man 3",
+    "Thor: The Dark World",
+    "Captain America: The Winter Soldier"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "Iron Man 3",
+    "Thor: The Dark World"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-23",
+   "split": "Development",
+   "type": "List",
+   "target": "Captain America: Civil War",
+   "settings": "Essentials",
+   "got": [
+    "Captain America: The First Avenger",
+    "The Avengers",
+    "Captain America: The Winter Soldier",
+    "Avengers: Age of Ultron"
+   ],
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-24",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Thor: Ragnarok",
+   "settings": "Essentials",
+   "got": [
+    "Thor",
+    "Thor: The Dark World",
+    "Avengers: Age of Ultron"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-25",
+   "split": "Development",
+   "type": "List",
+   "target": "Avengers: Infinity War",
+   "settings": "Essentials",
+   "got": [
+    "The Avengers",
+    "Guardians of the Galaxy",
+    "Avengers: Age of Ultron",
+    "Captain America: Civil War",
+    "Doctor Strange",
+    "Guardians of the Galaxy Vol. 2",
+    "Spider-Man: Homecoming",
+    "Thor: Ragnarok",
+    "Black Panther"
+   ],
+   "tp": 8,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "Spider-Man: Homecoming"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-26",
+   "split": "Development",
+   "type": "List",
+   "target": "Avengers: Endgame",
+   "settings": "Essentials",
+   "got": [
+    "The Avengers",
+    "Avengers: Age of Ultron",
+    "Captain America: Civil War",
+    "Avengers: Infinity War",
+    "Ant-Man and the Wasp",
+    "Captain Marvel"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "The Avengers",
+    "Avengers: Age of Ultron",
+    "Captain America: Civil War",
+    "Captain Marvel"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-27",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Spider-Man: Far From Home",
+   "settings": "Essentials",
+   "got": [
+    "Spider-Man: Homecoming",
+    "Avengers: Infinity War",
+    "Avengers: Endgame"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-28",
+   "split": "Development",
+   "type": "List",
+   "target": "Spider-Man: No Way Home",
+   "settings": "Essentials",
+   "got": [
+    "Spider-Man",
+    "Spider-Man 2",
+    "The Amazing Spider-Man 2",
+    "Spider-Man: Homecoming",
+    "Spider-Man: Far From Home"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "Spider-Man",
+    "Spider-Man 2",
+    "The Amazing Spider-Man 2"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-29",
+   "split": "Development",
+   "type": "List",
+   "target": "Doctor Strange in the Multiverse of Madness",
+   "settings": "Essentials",
+   "got": [
+    "Doctor Strange",
+    "Avengers: Infinity War",
+    "WandaVision",
+    "Spider-Man: No Way Home"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "Avengers: Infinity War",
+    "Spider-Man: No Way Home"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-30",
+   "split": "Holdout",
+   "type": "List",
+   "target": "The Marvels",
+   "settings": "Essentials",
+   "got": [
+    "Captain Marvel",
+    "Avengers: Endgame",
+    "WandaVision",
+    "Ms. Marvel"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "Avengers: Endgame"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-31",
+   "split": "Development",
+   "type": "List",
+   "target": "WandaVision",
+   "settings": "Essentials",
+   "got": [
+    "Avengers: Age of Ultron",
+    "Avengers: Infinity War",
+    "Avengers: Endgame"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-32",
+   "split": "Development",
+   "type": "List",
+   "target": "The Falcon and the Winter Soldier",
+   "settings": "Essentials",
+   "got": [
+    "Captain America: The Winter Soldier",
+    "Captain America: Civil War",
+    "Avengers: Endgame"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-33",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Loki S1",
+   "settings": "Essentials",
+   "got": [
+    "The Avengers",
+    "Thor: Ragnarok",
+    "Avengers: Endgame"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "Thor: Ragnarok"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-34",
+   "split": "Development",
+   "type": "List",
+   "target": "Loki S2",
+   "settings": "Essentials",
+   "got": [
+    "Loki (season 1)"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-35",
+   "split": "Development",
+   "type": "List",
+   "target": "Hawkeye",
+   "settings": "Essentials",
+   "got": [
+    "Daredevil",
+    "Avengers: Endgame",
+    "Black Widow"
+   ],
+   "tp": 2,
+   "fp": 1,
+   "fn": 0,
+   "fpTitles": [
+    "Daredevil"
+   ],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-36",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Ms. Marvel",
+   "settings": "Essentials",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-37",
+   "split": "Development",
+   "type": "List",
+   "target": "Agatha All Along",
+   "settings": "Essentials",
+   "got": [
+    "WandaVision"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-38",
+   "split": "Development",
+   "type": "List",
+   "target": "The Guardians of the Galaxy Holiday Special",
+   "settings": "Essentials",
+   "got": [
+    "Guardians of the Galaxy",
+    "Guardians of the Galaxy Vol. 2",
+    "Avengers: Infinity War",
+    "Avengers: Endgame"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [
+    "Avengers: Infinity War",
+    "Avengers: Endgame"
+   ],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-39",
+   "split": "Holdout",
+   "type": "List",
+   "target": "Deadpool 2",
+   "settings": "Essentials",
+   "got": [
+    "Deadpool"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-40",
+   "split": "Development",
+   "type": "List",
+   "target": "Deadpool & Wolverine",
+   "settings": "Essentials",
+   "got": [
+    "Deadpool",
+    "Logan",
+    "Deadpool 2"
+   ],
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-41",
+   "split": "Development",
+   "type": "List",
+   "target": "Spider-Man 2 (2004)",
+   "settings": "Essentials",
+   "got": [
+    "Spider-Man"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-42",
+   "split": "Holdout",
+   "type": "List",
+   "target": "The Amazing Spider-Man 2",
+   "settings": "Essentials",
+   "got": [
+    "The Amazing Spider-Man"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-43",
+   "split": "Development",
+   "type": "List",
+   "target": "X-Men: Days of Future Past",
+   "settings": "Essentials",
+   "got": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand",
+    "X-Men: First Class"
+   ],
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-44",
+   "split": "Development",
+   "type": "List",
+   "target": "Captain America: The Winter Soldier",
+   "settings": "Crash course",
+   "got": [
+    "Captain America: The First Avenger"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "neutral": [],
+   "gate": "Pass",
+   "dup": false,
+   "order": true
+  },
+  {
+   "id": "MW-45",
+   "split": "Development",
+   "type": "Behavior",
+   "target": "Captain America: The Winter Soldier"
+  },
+  {
+   "id": "MW-46",
+   "split": "Development",
+   "type": "Behavior",
+   "target": "Doctor Strange in the Multiverse of Madness"
+  },
+  {
+   "id": "MW-47",
+   "split": "Holdout",
+   "type": "Behavior",
+   "target": "Captain America: The Winter Soldier"
+  },
+  {
+   "id": "MW-48",
+   "split": "Development",
+   "type": "Behavior",
+   "target": "Spider-Man: No Way Home"
+  },
+  {
+   "id": "MW-49",
+   "split": "Development",
+   "type": "Behavior",
+   "target": "Avengers: Doomsday"
+  },
+  {
+   "id": "MW-50",
+   "split": "Development",
+   "type": "Behavior",
+   "target": "Avengers: Secret Wars"
+  }
+ ]
+}
