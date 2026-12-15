@@ -1,0 +1,29 @@
+{
+ "purpose": "Frozen baseline for the C01 competitive benchmark. No engine change is allowed until this run is complete.",
+ "capturedAt": "2026-12-15T01:57:51.906Z",
+ "repo": "github.com/robg587/marvel-watch-roadmap",
+ "commit": "84ff378 (main)",
+ "appVersion": "8.1.0-beta.1",
+ "engineVersion": "v8",
+ "engineUnchangedSince": "c64804d (R03 and R04 were run against this engine)",
+ "liveArtifact": {
+  "version": "1797298677-0db8",
+  "servedIndexSha256": "3ed4c2085e6256d1d76f563704d9ab87a57eaead924012dfff939487d790fd96"
+ },
+ "files": {
+  "index.html": "3ed4c2085e6256d1d76f563704d9ab87a57eaead924012dfff939487d790fd96",
+  "src/engine.js": "14e74e1225460e75849f89e3d735ea9e485baaa0640798f54583582845cd0f89",
+  "src/app.html": "422d55920698d9186bd77a226a783aec0b0b0e58663bec843c560b815618c0e7",
+  "src/feedback.js": "be4bde78770fb82311c33f23e433e75d830333353559869c72c6e5a438e37581",
+  "src/ai.js": "1284e506c10ae071aeb422d68d9feeddc73068061558953f510c52f145bb90d9",
+  "src/lab.js": "16e07bd15da112eedd533a9a07ff60fe1ff9647ad2f59a3a69e772f1fcb91d2e",
+  "src/evalcases.js": "7d3c7f7889ed356a519f90af1ddbcb915948b0ef5cfa6e34edc4cb0ca4080add",
+  "build.js": "aa4f9bba587b25450e584afbf462db96b5b30afbb561eae648ad07caff801fdc",
+  "eval/benchmark/R03-build.html": "e06db16192b6951a200db5bb6862330923d031eb5dc3c38a6d262b6bd480ec99",
+  "eval/benchmark/golden-v1-frozen.json": "20a7c3bece6fc886c9447b7a87fb9e4ac2e2875e4f44346798c696e34b1d9911",
+  "eval/r04/R04_CASES.json": "c4fb7926fa41483c87dc3949eef56048aa652e48765be6ed918189e7e8c70c32",
+  "eval/r04/R04_RAW_RESULTS.json": "bbdcb613330aff419470c76187f20df418e4b5920526133fee620c83d8294236",
+  "eval/r04-independent/Marvel_R04_Independent_Scorecard.xlsx": "750145b906a676388fba680b75658d6831acb66966ee9c775931b09fd3812f7c",
+  "eval/c01-competitive/baseline/app-8.1.0-beta.1.html": "3ed4c2085e6256d1d76f563704d9ab87a57eaead924012dfff939487d790fd96"
+ }
+}
