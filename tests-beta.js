@@ -21,7 +21,9 @@ const A=await dump(OLD),B=await dump(NEW,false),C=await dump(NEW,true);
 // 8.2.0 change B5: background items stay out unless asked for. So the new default list is the old list minus 'bg' items,
 // and with the opt-in it is the old list exactly. Card HTML differs only by the B6 key-episode note.
 const noBg=v=>v.startsWith('ERR:')?v:v.split(',').filter(e=>e&&e.split(':')[1]!=='bg').join(',');
-const noKn=v=>v.replace(/<p class="kn">[^<]*<\/p>/g,'');
+const noKn=v=>v.replace(/<p class="kn">[^<]*<\/p>/g,'')
+  // B11 (engine/v9): a reviewed rewording of one spoiler-prone reason
+  .replace(/Steve(&#39;|')s origin, plus Peggy Carter and Hydra from his war years\./g,"Steve's past with Bucky, Peggy and Hydra comes back in a big way.");
 const ka=Object.keys(A.out);ok(ka.length===Object.keys(B.out).length&&ka.length>2000,'same list keys '+ka.length);
 // engine v9: lists may change only for targets whose change was reviewed title by title (eval/v9/V9-REPORT.md)
 const V9=new Set(['fc','apo','dph']);let v9n=0;
