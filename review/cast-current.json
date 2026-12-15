@@ -1,0 +1,2217 @@
+{
+ "note": "Current cast table from engine v8, the key for scoring. Do not send to reviewers.",
+ "rows": [
+  {
+   "id": "cap",
+   "t": "Captain America: The First Avenger",
+   "y": "2011",
+   "ty": "Movie",
+   "ch": "steve",
+   "name": "Steve Rogers",
+   "cur": "Lead"
+  },
+  {
+   "id": "cap",
+   "t": "Captain America: The First Avenger",
+   "y": "2011",
+   "ty": "Movie",
+   "ch": "bucky",
+   "name": "Bucky",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "cap",
+   "t": "Captain America: The First Avenger",
+   "y": "2011",
+   "ty": "Movie",
+   "ch": "peggy",
+   "name": "peggy",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "cm",
+   "t": "Captain Marvel",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "carol",
+   "name": "Carol Danvers",
+   "cur": "Lead"
+  },
+  {
+   "id": "cm",
+   "t": "Captain Marvel",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "fury",
+   "name": "Nick Fury",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "im",
+   "t": "Iron Man",
+   "y": "2008",
+   "ty": "Movie",
+   "ch": "tony",
+   "name": "Tony Stark",
+   "cur": "Lead"
+  },
+  {
+   "id": "im",
+   "t": "Iron Man",
+   "y": "2008",
+   "ty": "Movie",
+   "ch": "pepper",
+   "name": "Pepper Potts",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "im",
+   "t": "Iron Man",
+   "y": "2008",
+   "ty": "Movie",
+   "ch": "rhodey",
+   "name": "Rhodey",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "im2",
+   "t": "Iron Man 2",
+   "y": "2010",
+   "ty": "Movie",
+   "ch": "tony",
+   "name": "Tony Stark",
+   "cur": "Lead"
+  },
+  {
+   "id": "im2",
+   "t": "Iron Man 2",
+   "y": "2010",
+   "ty": "Movie",
+   "ch": "natasha",
+   "name": "Natasha",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "im2",
+   "t": "Iron Man 2",
+   "y": "2010",
+   "ty": "Movie",
+   "ch": "rhodey",
+   "name": "Rhodey",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "im2",
+   "t": "Iron Man 2",
+   "y": "2010",
+   "ty": "Movie",
+   "ch": "pepper",
+   "name": "Pepper Potts",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "ih",
+   "t": "The Incredible Hulk",
+   "y": "2008",
+   "ty": "Movie",
+   "ch": "bruce",
+   "name": "Bruce Banner",
+   "cur": "Lead"
+  },
+  {
+   "id": "ih",
+   "t": "The Incredible Hulk",
+   "y": "2008",
+   "ty": "Movie",
+   "ch": "ross",
+   "name": "Thaddeus Ross",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "thor",
+   "t": "Thor",
+   "y": "2011",
+   "ty": "Movie",
+   "ch": "thor",
+   "name": "Thor",
+   "cur": "Lead"
+  },
+  {
+   "id": "thor",
+   "t": "Thor",
+   "y": "2011",
+   "ty": "Movie",
+   "ch": "loki",
+   "name": "Loki",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "thor",
+   "t": "Thor",
+   "y": "2011",
+   "ty": "Movie",
+   "ch": "jane",
+   "name": "Jane Foster",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "av",
+   "t": "The Avengers",
+   "y": "2012",
+   "ty": "Movie",
+   "ch": "avengers",
+   "name": "The Avengers",
+   "cur": "Lead"
+  },
+  {
+   "id": "av",
+   "t": "The Avengers",
+   "y": "2012",
+   "ty": "Movie",
+   "ch": "loki",
+   "name": "Loki",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "av",
+   "t": "The Avengers",
+   "y": "2012",
+   "ty": "Movie",
+   "ch": "fury",
+   "name": "Nick Fury",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "aos",
+   "t": "Agents of S.H.I.E.L.D.",
+   "y": "2013",
+   "ty": "Series",
+   "ch": "coulson",
+   "name": "coulson",
+   "cur": "Lead"
+  },
+  {
+   "id": "im3",
+   "t": "Iron Man 3",
+   "y": "2013",
+   "ty": "Movie",
+   "ch": "tony",
+   "name": "Tony Stark",
+   "cur": "Lead"
+  },
+  {
+   "id": "im3",
+   "t": "Iron Man 3",
+   "y": "2013",
+   "ty": "Movie",
+   "ch": "pepper",
+   "name": "Pepper Potts",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "im3",
+   "t": "Iron Man 3",
+   "y": "2013",
+   "ty": "Movie",
+   "ch": "rhodey",
+   "name": "Rhodey",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "td",
+   "t": "Thor: The Dark World",
+   "y": "2013",
+   "ty": "Movie",
+   "ch": "thor",
+   "name": "Thor",
+   "cur": "Lead"
+  },
+  {
+   "id": "td",
+   "t": "Thor: The Dark World",
+   "y": "2013",
+   "ty": "Movie",
+   "ch": "loki",
+   "name": "Loki",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "td",
+   "t": "Thor: The Dark World",
+   "y": "2013",
+   "ty": "Movie",
+   "ch": "jane",
+   "name": "Jane Foster",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "ws",
+   "t": "Captain America: The Winter Soldier",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "steve",
+   "name": "Steve Rogers",
+   "cur": "Lead"
+  },
+  {
+   "id": "ws",
+   "t": "Captain America: The Winter Soldier",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "natasha",
+   "name": "Natasha",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "ws",
+   "t": "Captain America: The Winter Soldier",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "bucky",
+   "name": "Bucky",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "ws",
+   "t": "Captain America: The Winter Soldier",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "sam",
+   "name": "Sam Wilson",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "ws",
+   "t": "Captain America: The Winter Soldier",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "fury",
+   "name": "Nick Fury",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "gotg",
+   "t": "Guardians of the Galaxy",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "guardians",
+   "name": "The Guardians",
+   "cur": "Lead"
+  },
+  {
+   "id": "gotg2",
+   "t": "Guardians of the Galaxy Vol. 2",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "guardians",
+   "name": "The Guardians",
+   "cur": "Lead"
+  },
+  {
+   "id": "aou",
+   "t": "Avengers: Age of Ultron",
+   "y": "2015",
+   "ty": "Movie",
+   "ch": "avengers",
+   "name": "The Avengers",
+   "cur": "Lead"
+  },
+  {
+   "id": "aou",
+   "t": "Avengers: Age of Ultron",
+   "y": "2015",
+   "ty": "Movie",
+   "ch": "wanda",
+   "name": "Wanda",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "aou",
+   "t": "Avengers: Age of Ultron",
+   "y": "2015",
+   "ty": "Movie",
+   "ch": "vision",
+   "name": "Vision",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "dd",
+   "t": "Daredevil",
+   "y": "2015",
+   "ty": "Series",
+   "ch": "matt",
+   "name": "Matt Murdock",
+   "cur": "Lead"
+  },
+  {
+   "id": "dd",
+   "t": "Daredevil",
+   "y": "2015",
+   "ty": "Series",
+   "ch": "fisk",
+   "name": "Wilson Fisk",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "jj",
+   "t": "Jessica Jones",
+   "y": "2015",
+   "ty": "Series",
+   "ch": "jessica",
+   "name": "Jessica Jones",
+   "cur": "Lead"
+  },
+  {
+   "id": "antman",
+   "t": "Ant-Man",
+   "y": "2015",
+   "ty": "Movie",
+   "ch": "scott",
+   "name": "Scott Lang",
+   "cur": "Lead"
+  },
+  {
+   "id": "antman",
+   "t": "Ant-Man",
+   "y": "2015",
+   "ty": "Movie",
+   "ch": "hope",
+   "name": "Hope van Dyne",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "lc",
+   "t": "Luke Cage",
+   "y": "2016",
+   "ty": "Series",
+   "ch": "luke",
+   "name": "luke",
+   "cur": "Lead"
+  },
+  {
+   "id": "cw",
+   "t": "Captain America: Civil War",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "steve",
+   "name": "Steve Rogers",
+   "cur": "Lead"
+  },
+  {
+   "id": "cw",
+   "t": "Captain America: Civil War",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "avengers",
+   "name": "The Avengers",
+   "cur": "Lead"
+  },
+  {
+   "id": "cw",
+   "t": "Captain America: Civil War",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "tony",
+   "name": "Tony Stark",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "cw",
+   "t": "Captain America: Civil War",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "bucky",
+   "name": "Bucky",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "cw",
+   "t": "Captain America: Civil War",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "tchalla",
+   "name": "T'Challa",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "if",
+   "t": "Iron Fist",
+   "y": "2017",
+   "ty": "Series",
+   "ch": "danny",
+   "name": "danny",
+   "cur": "Lead"
+  },
+  {
+   "id": "bw",
+   "t": "Black Widow",
+   "y": "2021",
+   "ty": "Movie",
+   "ch": "natasha",
+   "name": "Natasha",
+   "cur": "Lead"
+  },
+  {
+   "id": "bw",
+   "t": "Black Widow",
+   "y": "2021",
+   "ty": "Movie",
+   "ch": "yelena",
+   "name": "Yelena",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "bp",
+   "t": "Black Panther",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "tchalla",
+   "name": "T'Challa",
+   "cur": "Lead"
+  },
+  {
+   "id": "bp",
+   "t": "Black Panther",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "shuri",
+   "name": "Shuri",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "def",
+   "t": "The Defenders",
+   "y": "2017",
+   "ty": "Series",
+   "ch": "defenders",
+   "name": "The Defenders",
+   "cur": "Lead"
+  },
+  {
+   "id": "hc",
+   "t": "Spider-Man: Homecoming",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "peter",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "hc",
+   "t": "Spider-Man: Homecoming",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "tony",
+   "name": "Tony Stark",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "pun",
+   "t": "The Punisher",
+   "y": "2017",
+   "ty": "Series",
+   "ch": "frank",
+   "name": "Frank Castle",
+   "cur": "Lead"
+  },
+  {
+   "id": "ds",
+   "t": "Doctor Strange",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "strange",
+   "name": "Doctor Strange",
+   "cur": "Lead"
+  },
+  {
+   "id": "rag",
+   "t": "Thor: Ragnarok",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "thor",
+   "name": "Thor",
+   "cur": "Lead"
+  },
+  {
+   "id": "rag",
+   "t": "Thor: Ragnarok",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "bruce",
+   "name": "Bruce Banner",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "rag",
+   "t": "Thor: Ragnarok",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "loki",
+   "name": "Loki",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "rag",
+   "t": "Thor: Ragnarok",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "valkyrie",
+   "name": "Valkyrie",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "aw",
+   "t": "Ant-Man and the Wasp",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "scott",
+   "name": "Scott Lang",
+   "cur": "Lead"
+  },
+  {
+   "id": "aw",
+   "t": "Ant-Man and the Wasp",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "hope",
+   "name": "Hope van Dyne",
+   "cur": "Lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "avengers",
+   "name": "The Avengers",
+   "cur": "Lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "guardians",
+   "name": "The Guardians",
+   "cur": "Lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "strange",
+   "name": "Doctor Strange",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "tchalla",
+   "name": "T'Challa",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "peter",
+   "name": "Peter Parker",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "wanda",
+   "name": "Wanda",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "vision",
+   "name": "Vision",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "thanos",
+   "name": "Thanos",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "eg",
+   "t": "Avengers: Endgame",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "avengers",
+   "name": "The Avengers",
+   "cur": "Lead"
+  },
+  {
+   "id": "eg",
+   "t": "Avengers: Endgame",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "scott",
+   "name": "Scott Lang",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "eg",
+   "t": "Avengers: Endgame",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "carol",
+   "name": "Carol Danvers",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "eg",
+   "t": "Avengers: Endgame",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "guardians",
+   "name": "The Guardians",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "eg",
+   "t": "Avengers: Endgame",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "thanos",
+   "name": "Thanos",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "loki",
+   "t": "Loki (season 1)",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "loki",
+   "name": "Loki",
+   "cur": "Lead"
+  },
+  {
+   "id": "wv",
+   "t": "WandaVision",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "wanda",
+   "name": "Wanda",
+   "cur": "Lead"
+  },
+  {
+   "id": "wv",
+   "t": "WandaVision",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "vision",
+   "name": "Vision",
+   "cur": "Lead"
+  },
+  {
+   "id": "wv",
+   "t": "WandaVision",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "monica",
+   "name": "Monica Rambeau",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "wv",
+   "t": "WandaVision",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "agatha",
+   "name": "Agatha",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "fws",
+   "t": "The Falcon and the Winter Soldier",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "sam",
+   "name": "Sam Wilson",
+   "cur": "Lead"
+  },
+  {
+   "id": "fws",
+   "t": "The Falcon and the Winter Soldier",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "bucky",
+   "name": "Bucky",
+   "cur": "Lead"
+  },
+  {
+   "id": "fws",
+   "t": "The Falcon and the Winter Soldier",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "zemo",
+   "name": "Zemo",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "sc",
+   "t": "Shang-Chi and the Legend of the Ten Rings",
+   "y": "2021",
+   "ty": "Movie",
+   "ch": "shang",
+   "name": "shang",
+   "cur": "Lead"
+  },
+  {
+   "id": "eter",
+   "t": "Eternals",
+   "y": "2021",
+   "ty": "Movie",
+   "ch": "eternals",
+   "name": "The Eternals",
+   "cur": "Lead"
+  },
+  {
+   "id": "ffh",
+   "t": "Spider-Man: Far From Home",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "peter",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "ffh",
+   "t": "Spider-Man: Far From Home",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "fury",
+   "name": "Nick Fury",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "nwh",
+   "t": "Spider-Man: No Way Home",
+   "y": "2021",
+   "ty": "Movie",
+   "ch": "peter",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "nwh",
+   "t": "Spider-Man: No Way Home",
+   "y": "2021",
+   "ty": "Movie",
+   "ch": "strange",
+   "name": "Doctor Strange",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "hawk",
+   "t": "Hawkeye",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "clint",
+   "name": "Clint Barton",
+   "cur": "Lead"
+  },
+  {
+   "id": "hawk",
+   "t": "Hawkeye",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "kate",
+   "name": "Kate Bishop",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "hawk",
+   "t": "Hawkeye",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "yelena",
+   "name": "Yelena",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "hawk",
+   "t": "Hawkeye",
+   "y": "2021",
+   "ty": "Series",
+   "ch": "fisk",
+   "name": "Wilson Fisk",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "mom",
+   "t": "Doctor Strange in the Multiverse of Madness",
+   "y": "2022",
+   "ty": "Movie",
+   "ch": "strange",
+   "name": "Doctor Strange",
+   "cur": "Lead"
+  },
+  {
+   "id": "mom",
+   "t": "Doctor Strange in the Multiverse of Madness",
+   "y": "2022",
+   "ty": "Movie",
+   "ch": "wanda",
+   "name": "Wanda",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "mk",
+   "t": "Moon Knight",
+   "y": "2022",
+   "ty": "Series",
+   "ch": "marc",
+   "name": "marc",
+   "cur": "Lead"
+  },
+  {
+   "id": "wf",
+   "t": "Black Panther: Wakanda Forever",
+   "y": "2022",
+   "ty": "Movie",
+   "ch": "shuri",
+   "name": "Shuri",
+   "cur": "Lead"
+  },
+  {
+   "id": "wf",
+   "t": "Black Panther: Wakanda Forever",
+   "y": "2022",
+   "ty": "Movie",
+   "ch": "ramonda",
+   "name": "Ramonda",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "echo",
+   "t": "Echo",
+   "y": "2024",
+   "ty": "Series",
+   "ch": "maya",
+   "name": "maya",
+   "cur": "Lead"
+  },
+  {
+   "id": "echo",
+   "t": "Echo",
+   "y": "2024",
+   "ty": "Series",
+   "ch": "fisk",
+   "name": "Wilson Fisk",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "shh",
+   "t": "She-Hulk: Attorney at Law",
+   "y": "2022",
+   "ty": "Series",
+   "ch": "jen",
+   "name": "jen",
+   "cur": "Lead"
+  },
+  {
+   "id": "shh",
+   "t": "She-Hulk: Attorney at Law",
+   "y": "2022",
+   "ty": "Series",
+   "ch": "bruce",
+   "name": "Bruce Banner",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "msm",
+   "t": "Ms. Marvel",
+   "y": "2022",
+   "ty": "Series",
+   "ch": "kamala",
+   "name": "Kamala Khan",
+   "cur": "Lead"
+  },
+  {
+   "id": "tlt",
+   "t": "Thor: Love and Thunder",
+   "y": "2022",
+   "ty": "Movie",
+   "ch": "thor",
+   "name": "Thor",
+   "cur": "Lead"
+  },
+  {
+   "id": "tlt",
+   "t": "Thor: Love and Thunder",
+   "y": "2022",
+   "ty": "Movie",
+   "ch": "jane",
+   "name": "Jane Foster",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "tlt",
+   "t": "Thor: Love and Thunder",
+   "y": "2022",
+   "ty": "Movie",
+   "ch": "valkyrie",
+   "name": "Valkyrie",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "wbn",
+   "t": "Werewolf by Night",
+   "y": "2022",
+   "ty": "Special",
+   "ch": "jack",
+   "name": "jack",
+   "cur": "Lead"
+  },
+  {
+   "id": "hol",
+   "t": "The Guardians of the Galaxy Holiday Special",
+   "y": "2022",
+   "ty": "Special",
+   "ch": "guardians",
+   "name": "The Guardians",
+   "cur": "Lead"
+  },
+  {
+   "id": "qm",
+   "t": "Ant-Man and the Wasp: Quantumania",
+   "y": "2023",
+   "ty": "Movie",
+   "ch": "scott",
+   "name": "Scott Lang",
+   "cur": "Lead"
+  },
+  {
+   "id": "qm",
+   "t": "Ant-Man and the Wasp: Quantumania",
+   "y": "2023",
+   "ty": "Movie",
+   "ch": "hope",
+   "name": "Hope van Dyne",
+   "cur": "Lead"
+  },
+  {
+   "id": "qm",
+   "t": "Ant-Man and the Wasp: Quantumania",
+   "y": "2023",
+   "ty": "Movie",
+   "ch": "cassie",
+   "name": "Cassie Lang",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "gotg3",
+   "t": "Guardians of the Galaxy Vol. 3",
+   "y": "2023",
+   "ty": "Movie",
+   "ch": "guardians",
+   "name": "The Guardians",
+   "cur": "Lead"
+  },
+  {
+   "id": "si",
+   "t": "Secret Invasion",
+   "y": "2023",
+   "ty": "Series",
+   "ch": "fury",
+   "name": "Nick Fury",
+   "cur": "Lead"
+  },
+  {
+   "id": "si",
+   "t": "Secret Invasion",
+   "y": "2023",
+   "ty": "Series",
+   "ch": "talos",
+   "name": "Talos",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "marvels",
+   "t": "The Marvels",
+   "y": "2023",
+   "ty": "Movie",
+   "ch": "carol",
+   "name": "Carol Danvers",
+   "cur": "Lead"
+  },
+  {
+   "id": "marvels",
+   "t": "The Marvels",
+   "y": "2023",
+   "ty": "Movie",
+   "ch": "monica",
+   "name": "Monica Rambeau",
+   "cur": "Lead"
+  },
+  {
+   "id": "marvels",
+   "t": "The Marvels",
+   "y": "2023",
+   "ty": "Movie",
+   "ch": "kamala",
+   "name": "Kamala Khan",
+   "cur": "Lead"
+  },
+  {
+   "id": "loki2",
+   "t": "Loki (season 2)",
+   "y": "2023",
+   "ty": "Series",
+   "ch": "loki",
+   "name": "Loki",
+   "cur": "Lead"
+  },
+  {
+   "id": "agatha",
+   "t": "Agatha All Along",
+   "y": "2024",
+   "ty": "Series",
+   "ch": "agatha",
+   "name": "Agatha",
+   "cur": "Lead"
+  },
+  {
+   "id": "ddba",
+   "t": "Daredevil: Born Again (season 1)",
+   "y": "2025",
+   "ty": "Series",
+   "ch": "matt",
+   "name": "Matt Murdock",
+   "cur": "Lead"
+  },
+  {
+   "id": "ddba",
+   "t": "Daredevil: Born Again (season 1)",
+   "y": "2025",
+   "ty": "Series",
+   "ch": "fisk",
+   "name": "Wilson Fisk",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "cabnw",
+   "t": "Captain America: Brave New World",
+   "y": "2025",
+   "ty": "Movie",
+   "ch": "sam",
+   "name": "Sam Wilson",
+   "cur": "Lead"
+  },
+  {
+   "id": "cabnw",
+   "t": "Captain America: Brave New World",
+   "y": "2025",
+   "ty": "Movie",
+   "ch": "ross",
+   "name": "Thaddeus Ross",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "thun",
+   "t": "Thunderbolts*",
+   "y": "2025",
+   "ty": "Movie",
+   "ch": "thunderbolts",
+   "name": "The Thunderbolts",
+   "cur": "Lead"
+  },
+  {
+   "id": "ironheart",
+   "t": "Ironheart",
+   "y": "2025",
+   "ty": "Series",
+   "ch": "riri",
+   "name": "riri",
+   "cur": "Lead"
+  },
+  {
+   "id": "wonderman",
+   "t": "Wonder Man",
+   "y": "2026",
+   "ty": "Series",
+   "ch": "simon",
+   "name": "simon",
+   "cur": "Lead"
+  },
+  {
+   "id": "ddba2",
+   "t": "Daredevil: Born Again (season 2)",
+   "y": "2026",
+   "ty": "Series",
+   "ch": "matt",
+   "name": "Matt Murdock",
+   "cur": "Lead"
+  },
+  {
+   "id": "ddba2",
+   "t": "Daredevil: Born Again (season 2)",
+   "y": "2026",
+   "ty": "Series",
+   "ch": "fisk",
+   "name": "Wilson Fisk",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "ddba2",
+   "t": "Daredevil: Born Again (season 2)",
+   "y": "2026",
+   "ty": "Series",
+   "ch": "jessica",
+   "name": "Jessica Jones",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "olk",
+   "t": "The Punisher: One Last Kill",
+   "y": "2026",
+   "ty": "Special",
+   "ch": "frank",
+   "name": "Frank Castle",
+   "cur": "Lead"
+  },
+  {
+   "id": "vq",
+   "t": "VisionQuest",
+   "y": "2026",
+   "ty": "Series",
+   "ch": "vision",
+   "name": "Vision",
+   "cur": "Lead"
+  },
+  {
+   "id": "bnd",
+   "t": "Spider-Man: Brand New Day",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "peter",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "bnd",
+   "t": "Spider-Man: Brand New Day",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "bruce",
+   "name": "Bruce Banner",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "bnd",
+   "t": "Spider-Man: Brand New Day",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "frank",
+   "name": "Frank Castle",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "doom",
+   "name": "doom",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "thor",
+   "name": "Thor",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "loki",
+   "name": "Loki",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "sam",
+   "name": "Sam Wilson",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "steve",
+   "name": "Steve Rogers",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "thunderbolts",
+   "name": "The Thunderbolts",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "shuri",
+   "name": "Shuri",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "fantastic",
+   "name": "The Fantastic Four",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "ff",
+   "t": "The Fantastic Four: First Steps",
+   "y": "2025",
+   "ty": "Movie",
+   "ch": "fantastic",
+   "name": "The Fantastic Four",
+   "cur": "Lead"
+  },
+  {
+   "id": "dp",
+   "t": "Deadpool & Wolverine",
+   "y": "2024",
+   "ty": "Movie",
+   "ch": "deadpool",
+   "name": "Deadpool",
+   "cur": "Lead"
+  },
+  {
+   "id": "dp",
+   "t": "Deadpool & Wolverine",
+   "y": "2024",
+   "ty": "Movie",
+   "ch": "logan",
+   "name": "Wolverine",
+   "cur": "Co-lead"
+  },
+  {
+   "id": "sm1",
+   "t": "Spider-Man",
+   "y": "2002",
+   "ty": "Movie",
+   "ch": "peterT",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "sm2",
+   "t": "Spider-Man 2",
+   "y": "2004",
+   "ty": "Movie",
+   "ch": "peterT",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "sm3",
+   "t": "Spider-Man 3",
+   "y": "2007",
+   "ty": "Movie",
+   "ch": "peterT",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "tasm",
+   "t": "The Amazing Spider-Man",
+   "y": "2012",
+   "ty": "Movie",
+   "ch": "peterA",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "tasm2",
+   "t": "The Amazing Spider-Man 2",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "peterA",
+   "name": "Peter Parker",
+   "cur": "Lead"
+  },
+  {
+   "id": "venom",
+   "t": "Venom",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "eddie",
+   "name": "Eddie Brock",
+   "cur": "Lead"
+  },
+  {
+   "id": "venom2",
+   "t": "Venom: Let There Be Carnage",
+   "y": "2021",
+   "ty": "Movie",
+   "ch": "eddie",
+   "name": "Eddie Brock",
+   "cur": "Lead"
+  },
+  {
+   "id": "venom3",
+   "t": "Venom: The Last Dance",
+   "y": "2024",
+   "ty": "Movie",
+   "ch": "eddie",
+   "name": "Eddie Brock",
+   "cur": "Lead"
+  },
+  {
+   "id": "blade",
+   "t": "Blade",
+   "y": "1998",
+   "ty": "Movie",
+   "ch": "blade",
+   "name": "blade",
+   "cur": "Lead"
+  },
+  {
+   "id": "xm",
+   "t": "X-Men",
+   "y": "2000",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "x2",
+   "t": "X2: X-Men United",
+   "y": "2003",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "elektra",
+   "t": "Elektra",
+   "y": "2005",
+   "ty": "Movie",
+   "ch": "elektra",
+   "name": "elektra",
+   "cur": "Lead"
+  },
+  {
+   "id": "ff05",
+   "t": "Fantastic Four",
+   "y": "2005",
+   "ty": "Movie",
+   "ch": "fantastic05",
+   "name": "The Fantastic Four",
+   "cur": "Lead"
+  },
+  {
+   "id": "xm3",
+   "t": "X-Men: The Last Stand",
+   "y": "2006",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "xo",
+   "t": "X-Men Origins: Wolverine",
+   "y": "2009",
+   "ty": "Movie",
+   "ch": "logan",
+   "name": "Wolverine",
+   "cur": "Lead"
+  },
+  {
+   "id": "fc",
+   "t": "X-Men: First Class",
+   "y": "2011",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "tw",
+   "t": "The Wolverine",
+   "y": "2013",
+   "ty": "Movie",
+   "ch": "logan",
+   "name": "Wolverine",
+   "cur": "Lead"
+  },
+  {
+   "id": "dofp",
+   "t": "X-Men: Days of Future Past",
+   "y": "2014",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "dp1",
+   "t": "Deadpool",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "deadpool",
+   "name": "Deadpool",
+   "cur": "Lead"
+  },
+  {
+   "id": "apo",
+   "t": "X-Men: Apocalypse",
+   "y": "2016",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "logan",
+   "t": "Logan",
+   "y": "2017",
+   "ty": "Movie",
+   "ch": "logan",
+   "name": "Wolverine",
+   "cur": "Lead"
+  },
+  {
+   "id": "dp2",
+   "t": "Deadpool 2",
+   "y": "2018",
+   "ty": "Movie",
+   "ch": "deadpool",
+   "name": "Deadpool",
+   "cur": "Lead"
+  },
+  {
+   "id": "dph",
+   "t": "Dark Phoenix",
+   "y": "2019",
+   "ty": "Movie",
+   "ch": "xmen",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "xtas",
+   "t": "X-Men: The Animated Series",
+   "y": "1992",
+   "ty": "Series",
+   "ch": "xmenA",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "x97",
+   "t": "X-Men '97 (season 1)",
+   "y": "2024",
+   "ty": "Series",
+   "ch": "xmenA",
+   "name": "The X-Men",
+   "cur": "Lead"
+  },
+  {
+   "id": "x972",
+   "t": "X-Men '97 (season 2)",
+   "y": "2026",
+   "ty": "Series",
+   "ch": "xmenA",
+   "name": "The X-Men",
+   "cur": "Lead"
+  }
+ ],
+ "teams": [
+  {
+   "team": "The Avengers",
+   "tk": "avengers",
+   "m": "tony",
+   "name": "Tony Stark"
+  },
+  {
+   "team": "The Avengers",
+   "tk": "avengers",
+   "m": "steve",
+   "name": "Steve Rogers"
+  },
+  {
+   "team": "The Avengers",
+   "tk": "avengers",
+   "m": "thor",
+   "name": "Thor"
+  },
+  {
+   "team": "The Avengers",
+   "tk": "avengers",
+   "m": "bruce",
+   "name": "Bruce Banner"
+  },
+  {
+   "team": "The Avengers",
+   "tk": "avengers",
+   "m": "natasha",
+   "name": "Natasha"
+  },
+  {
+   "team": "The Avengers",
+   "tk": "avengers",
+   "m": "clint",
+   "name": "Clint Barton"
+  },
+  {
+   "team": "The Defenders",
+   "tk": "defenders",
+   "m": "matt",
+   "name": "Matt Murdock"
+  },
+  {
+   "team": "The Defenders",
+   "tk": "defenders",
+   "m": "jessica",
+   "name": "Jessica Jones"
+  },
+  {
+   "team": "The Defenders",
+   "tk": "defenders",
+   "m": "luke",
+   "name": "luke"
+  },
+  {
+   "team": "The Defenders",
+   "tk": "defenders",
+   "m": "danny",
+   "name": "danny"
+  },
+  {
+   "team": "The Thunderbolts",
+   "tk": "thunderbolts",
+   "m": "yelena",
+   "name": "Yelena"
+  },
+  {
+   "team": "The Thunderbolts",
+   "tk": "thunderbolts",
+   "m": "bucky",
+   "name": "Bucky"
+  }
+ ],
+ "titles": [
+  {
+   "id": "eow",
+   "t": "Eyes of Wakanda",
+   "y": "2025",
+   "ty": "Series"
+  },
+  {
+   "id": "cap",
+   "t": "Captain America: The First Avenger",
+   "y": "2011",
+   "ty": "Movie"
+  },
+  {
+   "id": "cm",
+   "t": "Captain Marvel",
+   "y": "2019",
+   "ty": "Movie"
+  },
+  {
+   "id": "im",
+   "t": "Iron Man",
+   "y": "2008",
+   "ty": "Movie"
+  },
+  {
+   "id": "im2",
+   "t": "Iron Man 2",
+   "y": "2010",
+   "ty": "Movie"
+  },
+  {
+   "id": "ih",
+   "t": "The Incredible Hulk",
+   "y": "2008",
+   "ty": "Movie"
+  },
+  {
+   "id": "thor",
+   "t": "Thor",
+   "y": "2011",
+   "ty": "Movie"
+  },
+  {
+   "id": "av",
+   "t": "The Avengers",
+   "y": "2012",
+   "ty": "Movie"
+  },
+  {
+   "id": "aos",
+   "t": "Agents of S.H.I.E.L.D.",
+   "y": "2013",
+   "ty": "Series"
+  },
+  {
+   "id": "im3",
+   "t": "Iron Man 3",
+   "y": "2013",
+   "ty": "Movie"
+  },
+  {
+   "id": "td",
+   "t": "Thor: The Dark World",
+   "y": "2013",
+   "ty": "Movie"
+  },
+  {
+   "id": "ws",
+   "t": "Captain America: The Winter Soldier",
+   "y": "2014",
+   "ty": "Movie"
+  },
+  {
+   "id": "gotg",
+   "t": "Guardians of the Galaxy",
+   "y": "2014",
+   "ty": "Movie"
+  },
+  {
+   "id": "gotg2",
+   "t": "Guardians of the Galaxy Vol. 2",
+   "y": "2017",
+   "ty": "Movie"
+  },
+  {
+   "id": "aou",
+   "t": "Avengers: Age of Ultron",
+   "y": "2015",
+   "ty": "Movie"
+  },
+  {
+   "id": "dd",
+   "t": "Daredevil",
+   "y": "2015",
+   "ty": "Series"
+  },
+  {
+   "id": "jj",
+   "t": "Jessica Jones",
+   "y": "2015",
+   "ty": "Series"
+  },
+  {
+   "id": "antman",
+   "t": "Ant-Man",
+   "y": "2015",
+   "ty": "Movie"
+  },
+  {
+   "id": "lc",
+   "t": "Luke Cage",
+   "y": "2016",
+   "ty": "Series"
+  },
+  {
+   "id": "cw",
+   "t": "Captain America: Civil War",
+   "y": "2016",
+   "ty": "Movie"
+  },
+  {
+   "id": "if",
+   "t": "Iron Fist",
+   "y": "2017",
+   "ty": "Series"
+  },
+  {
+   "id": "bw",
+   "t": "Black Widow",
+   "y": "2021",
+   "ty": "Movie"
+  },
+  {
+   "id": "bp",
+   "t": "Black Panther",
+   "y": "2018",
+   "ty": "Movie"
+  },
+  {
+   "id": "def",
+   "t": "The Defenders",
+   "y": "2017",
+   "ty": "Series"
+  },
+  {
+   "id": "hc",
+   "t": "Spider-Man: Homecoming",
+   "y": "2017",
+   "ty": "Movie"
+  },
+  {
+   "id": "pun",
+   "t": "The Punisher",
+   "y": "2017",
+   "ty": "Series"
+  },
+  {
+   "id": "ds",
+   "t": "Doctor Strange",
+   "y": "2016",
+   "ty": "Movie"
+  },
+  {
+   "id": "rag",
+   "t": "Thor: Ragnarok",
+   "y": "2017",
+   "ty": "Movie"
+  },
+  {
+   "id": "aw",
+   "t": "Ant-Man and the Wasp",
+   "y": "2018",
+   "ty": "Movie"
+  },
+  {
+   "id": "iw",
+   "t": "Avengers: Infinity War",
+   "y": "2018",
+   "ty": "Movie"
+  },
+  {
+   "id": "eg",
+   "t": "Avengers: Endgame",
+   "y": "2019",
+   "ty": "Movie"
+  },
+  {
+   "id": "loki",
+   "t": "Loki (season 1)",
+   "y": "2021",
+   "ty": "Series"
+  },
+  {
+   "id": "wv",
+   "t": "WandaVision",
+   "y": "2021",
+   "ty": "Series"
+  },
+  {
+   "id": "fws",
+   "t": "The Falcon and the Winter Soldier",
+   "y": "2021",
+   "ty": "Series"
+  },
+  {
+   "id": "sc",
+   "t": "Shang-Chi and the Legend of the Ten Rings",
+   "y": "2021",
+   "ty": "Movie"
+  },
+  {
+   "id": "eter",
+   "t": "Eternals",
+   "y": "2021",
+   "ty": "Movie"
+  },
+  {
+   "id": "ffh",
+   "t": "Spider-Man: Far From Home",
+   "y": "2019",
+   "ty": "Movie"
+  },
+  {
+   "id": "nwh",
+   "t": "Spider-Man: No Way Home",
+   "y": "2021",
+   "ty": "Movie"
+  },
+  {
+   "id": "hawk",
+   "t": "Hawkeye",
+   "y": "2021",
+   "ty": "Series"
+  },
+  {
+   "id": "mom",
+   "t": "Doctor Strange in the Multiverse of Madness",
+   "y": "2022",
+   "ty": "Movie"
+  },
+  {
+   "id": "mk",
+   "t": "Moon Knight",
+   "y": "2022",
+   "ty": "Series"
+  },
+  {
+   "id": "wf",
+   "t": "Black Panther: Wakanda Forever",
+   "y": "2022",
+   "ty": "Movie"
+  },
+  {
+   "id": "echo",
+   "t": "Echo",
+   "y": "2024",
+   "ty": "Series"
+  },
+  {
+   "id": "shh",
+   "t": "She-Hulk: Attorney at Law",
+   "y": "2022",
+   "ty": "Series"
+  },
+  {
+   "id": "msm",
+   "t": "Ms. Marvel",
+   "y": "2022",
+   "ty": "Series"
+  },
+  {
+   "id": "tlt",
+   "t": "Thor: Love and Thunder",
+   "y": "2022",
+   "ty": "Movie"
+  },
+  {
+   "id": "wbn",
+   "t": "Werewolf by Night",
+   "y": "2022",
+   "ty": "Special"
+  },
+  {
+   "id": "hol",
+   "t": "The Guardians of the Galaxy Holiday Special",
+   "y": "2022",
+   "ty": "Special"
+  },
+  {
+   "id": "qm",
+   "t": "Ant-Man and the Wasp: Quantumania",
+   "y": "2023",
+   "ty": "Movie"
+  },
+  {
+   "id": "gotg3",
+   "t": "Guardians of the Galaxy Vol. 3",
+   "y": "2023",
+   "ty": "Movie"
+  },
+  {
+   "id": "si",
+   "t": "Secret Invasion",
+   "y": "2023",
+   "ty": "Series"
+  },
+  {
+   "id": "marvels",
+   "t": "The Marvels",
+   "y": "2023",
+   "ty": "Movie"
+  },
+  {
+   "id": "loki2",
+   "t": "Loki (season 2)",
+   "y": "2023",
+   "ty": "Series"
+  },
+  {
+   "id": "agatha",
+   "t": "Agatha All Along",
+   "y": "2024",
+   "ty": "Series"
+  },
+  {
+   "id": "ddba",
+   "t": "Daredevil: Born Again (season 1)",
+   "y": "2025",
+   "ty": "Series"
+  },
+  {
+   "id": "cabnw",
+   "t": "Captain America: Brave New World",
+   "y": "2025",
+   "ty": "Movie"
+  },
+  {
+   "id": "thun",
+   "t": "Thunderbolts*",
+   "y": "2025",
+   "ty": "Movie"
+  },
+  {
+   "id": "ironheart",
+   "t": "Ironheart",
+   "y": "2025",
+   "ty": "Series"
+  },
+  {
+   "id": "wonderman",
+   "t": "Wonder Man",
+   "y": "2026",
+   "ty": "Series"
+  },
+  {
+   "id": "ddba2",
+   "t": "Daredevil: Born Again (season 2)",
+   "y": "2026",
+   "ty": "Series"
+  },
+  {
+   "id": "olk",
+   "t": "The Punisher: One Last Kill",
+   "y": "2026",
+   "ty": "Special"
+  },
+  {
+   "id": "vq",
+   "t": "VisionQuest",
+   "y": "2026",
+   "ty": "Series"
+  },
+  {
+   "id": "bnd",
+   "t": "Spider-Man: Brand New Day",
+   "y": "2026",
+   "ty": "Movie"
+  },
+  {
+   "id": "doomsday",
+   "t": "Avengers: Doomsday",
+   "y": "2026",
+   "ty": "Movie"
+  },
+  {
+   "id": "sw",
+   "t": "Avengers: Secret Wars",
+   "y": "2027",
+   "ty": "Movie"
+  },
+  {
+   "id": "whatif",
+   "t": "What If...?",
+   "y": "2021",
+   "ty": "Series"
+  },
+  {
+   "id": "mz",
+   "t": "Marvel Zombies",
+   "y": "2025",
+   "ty": "Series"
+  },
+  {
+   "id": "ff",
+   "t": "The Fantastic Four: First Steps",
+   "y": "2025",
+   "ty": "Movie"
+  },
+  {
+   "id": "dp",
+   "t": "Deadpool & Wolverine",
+   "y": "2024",
+   "ty": "Movie"
+  },
+  {
+   "id": "sm1",
+   "t": "Spider-Man",
+   "y": "2002",
+   "ty": "Movie"
+  },
+  {
+   "id": "sm2",
+   "t": "Spider-Man 2",
+   "y": "2004",
+   "ty": "Movie"
+  },
+  {
+   "id": "sm3",
+   "t": "Spider-Man 3",
+   "y": "2007",
+   "ty": "Movie"
+  },
+  {
+   "id": "tasm",
+   "t": "The Amazing Spider-Man",
+   "y": "2012",
+   "ty": "Movie"
+  },
+  {
+   "id": "tasm2",
+   "t": "The Amazing Spider-Man 2",
+   "y": "2014",
+   "ty": "Movie"
+  },
+  {
+   "id": "venom",
+   "t": "Venom",
+   "y": "2018",
+   "ty": "Movie"
+  },
+  {
+   "id": "venom2",
+   "t": "Venom: Let There Be Carnage",
+   "y": "2021",
+   "ty": "Movie"
+  },
+  {
+   "id": "venom3",
+   "t": "Venom: The Last Dance",
+   "y": "2024",
+   "ty": "Movie"
+  },
+  {
+   "id": "blade",
+   "t": "Blade",
+   "y": "1998",
+   "ty": "Movie"
+  },
+  {
+   "id": "xm",
+   "t": "X-Men",
+   "y": "2000",
+   "ty": "Movie"
+  },
+  {
+   "id": "x2",
+   "t": "X2: X-Men United",
+   "y": "2003",
+   "ty": "Movie"
+  },
+  {
+   "id": "elektra",
+   "t": "Elektra",
+   "y": "2005",
+   "ty": "Movie"
+  },
+  {
+   "id": "ff05",
+   "t": "Fantastic Four",
+   "y": "2005",
+   "ty": "Movie"
+  },
+  {
+   "id": "xm3",
+   "t": "X-Men: The Last Stand",
+   "y": "2006",
+   "ty": "Movie"
+  },
+  {
+   "id": "xo",
+   "t": "X-Men Origins: Wolverine",
+   "y": "2009",
+   "ty": "Movie"
+  },
+  {
+   "id": "fc",
+   "t": "X-Men: First Class",
+   "y": "2011",
+   "ty": "Movie"
+  },
+  {
+   "id": "tw",
+   "t": "The Wolverine",
+   "y": "2013",
+   "ty": "Movie"
+  },
+  {
+   "id": "dofp",
+   "t": "X-Men: Days of Future Past",
+   "y": "2014",
+   "ty": "Movie"
+  },
+  {
+   "id": "dp1",
+   "t": "Deadpool",
+   "y": "2016",
+   "ty": "Movie"
+  },
+  {
+   "id": "apo",
+   "t": "X-Men: Apocalypse",
+   "y": "2016",
+   "ty": "Movie"
+  },
+  {
+   "id": "logan",
+   "t": "Logan",
+   "y": "2017",
+   "ty": "Movie"
+  },
+  {
+   "id": "dp2",
+   "t": "Deadpool 2",
+   "y": "2018",
+   "ty": "Movie"
+  },
+  {
+   "id": "dph",
+   "t": "Dark Phoenix",
+   "y": "2019",
+   "ty": "Movie"
+  },
+  {
+   "id": "xtas",
+   "t": "X-Men: The Animated Series",
+   "y": "1992",
+   "ty": "Series"
+  },
+  {
+   "id": "x97",
+   "t": "X-Men '97 (season 1)",
+   "y": "2024",
+   "ty": "Series"
+  },
+  {
+   "id": "x972",
+   "t": "X-Men '97 (season 2)",
+   "y": "2026",
+   "ty": "Series"
+  }
+ ]
+}
