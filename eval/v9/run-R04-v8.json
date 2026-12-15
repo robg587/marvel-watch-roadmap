@@ -1,0 +1,257 @@
+{
+ "label": "v8",
+ "engine": "v8",
+ "note": "Regression score. R04 is no longer blind.",
+ "pass": 13,
+ "n": 16,
+ "tp": 20,
+ "fp": 6,
+ "fn": 1,
+ "microP": 0.769,
+ "microR": 0.952,
+ "cases": [
+  {
+   "id": "MW-51",
+   "target": "Spider-Man: Homecoming",
+   "got": [
+    "Captain America: Civil War"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-52",
+   "target": "The Incredible Hulk",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-53",
+   "target": "Moon Knight",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-54",
+   "target": "Werewolf by Night",
+   "got": [],
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-55",
+   "target": "Secret Invasion",
+   "got": [
+    "Captain Marvel",
+    "Spider-Man: Far From Home"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-56",
+   "target": "Echo",
+   "got": [
+    "Hawkeye"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-57",
+   "target": "Ironheart",
+   "got": [
+    "Black Panther: Wakanda Forever"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-58",
+   "target": "Thunderbolts*",
+   "got": [
+    "The Falcon and the Winter Soldier",
+    "Black Widow"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 1,
+   "fpTitles": [],
+   "fnTitles": [
+    "Ant-Man and the Wasp"
+   ],
+   "pass": false,
+   "v8": "Fail"
+  },
+  {
+   "id": "MW-59",
+   "target": "Spider-Man 3",
+   "got": [
+    "Spider-Man",
+    "Spider-Man 2"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-60",
+   "target": "Venom: Let There Be Carnage",
+   "got": [
+    "Venom"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-61",
+   "target": "Venom: The Last Dance",
+   "got": [
+    "Venom",
+    "Venom: Let There Be Carnage"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-62",
+   "target": "X2: X-Men United",
+   "got": [
+    "X-Men"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-63",
+   "target": "X-Men: The Last Stand",
+   "got": [
+    "X-Men",
+    "X2: X-Men United"
+   ],
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  },
+  {
+   "id": "MW-64",
+   "target": "X-Men: Apocalypse",
+   "got": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand",
+    "X-Men: First Class",
+    "X-Men: Days of Future Past"
+   ],
+   "tp": 2,
+   "fp": 3,
+   "fn": 0,
+   "fpTitles": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand"
+   ],
+   "fnTitles": [],
+   "pass": false,
+   "v8": "Fail"
+  },
+  {
+   "id": "MW-65",
+   "target": "Dark Phoenix",
+   "got": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand",
+    "X-Men: First Class",
+    "X-Men: Days of Future Past",
+    "X-Men: Apocalypse"
+   ],
+   "tp": 3,
+   "fp": 3,
+   "fn": 0,
+   "fpTitles": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand"
+   ],
+   "fnTitles": [],
+   "pass": false,
+   "v8": "Fail"
+  },
+  {
+   "id": "MW-66",
+   "target": "The Wolverine",
+   "got": [
+    "X-Men: The Last Stand",
+    "X-Men Origins: Wolverine"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "fpTitles": [],
+   "fnTitles": [],
+   "pass": true,
+   "v8": "Pass"
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "meta": {
+  "site": "comp",
+  "executedAt": "2026-12-15T02:03:01.106Z",
+  "browser": "Chromium 158.0.8127.88",
+  "viewport": "1280x1000"
+ },
+ "results": [
+  {
+   "id": "C01",
+   "target": "Captain America: The Winter Soldier",
+   "site": "comp",
+   "msToListText": 1075,
+   "url": "https://marvel.martinkova.dev/en/titles/captain-america-the-winter-soldier",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "The Avengers",
+      "tier": "required"
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C02",
+   "target": "Spider-Man: Homecoming",
+   "site": "comp",
+   "msToListText": 622,
+   "url": "https://marvel.martinkova.dev/en/titles/spider-man-homecoming",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain America: Civil War",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C03",
+   "target": "Thunderbolts*",
+   "site": "comp",
+   "msToListText": 606,
+   "url": "https://marvel.martinkova.dev/en/titles/thunderbolts",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Black Widow",
+      "tier": "required"
+     },
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "recommended"
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "helpful"
+     },
+     {
+      "title": "Hawkeye",
+      "tier": "helpful"
+     },
+     {
+      "title": "Captain America: Brave New World",
+      "tier": "helpful"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C04",
+   "target": "Captain America: Brave New World",
+   "site": "comp",
+   "msToListText": 525,
+   "url": "https://marvel.martinkova.dev/en/titles/captain-america-brave-new-world",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "required"
+     },
+     {
+      "title": "The Incredible Hulk",
+      "tier": "recommended"
+     },
+     {
+      "title": "Eternals",
+      "tier": "helpful"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C05",
+   "target": "The Incredible Hulk",
+   "site": "comp",
+   "msToListText": 20511,
+   "url": "https://marvel.martinkova.dev/en/titles/the-incredible-hulk",
+   "primary": {
+    "found": false,
+    "items": []
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C06",
+   "target": "Avengers: Infinity War",
+   "site": "comp",
+   "msToListText": 1221,
+   "url": "https://marvel.martinkova.dev/en/titles/avengers-infinity-war",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "required"
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "required"
+     },
+     {
+      "title": "Thor: Ragnarok",
+      "tier": "required"
+     },
+     {
+      "title": "Black Panther",
+      "tier": "recommended"
+     },
+     {
+      "title": "Doctor Strange",
+      "tier": "recommended"
+     },
+     {
+      "title": "Spider-Man: Homecoming",
+      "tier": "helpful"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C07",
+   "target": "Avengers: Endgame",
+   "site": "comp",
+   "msToListText": 520,
+   "url": "https://marvel.martinkova.dev/en/titles/avengers-endgame",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "required"
+     },
+     {
+      "title": "Captain Marvel",
+      "tier": "recommended"
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C08",
+   "target": "Guardians of the Galaxy Vol. 3",
+   "site": "comp",
+   "msToListText": 539,
+   "url": "https://marvel.martinkova.dev/en/titles/guardians-of-the-galaxy-vol-3",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "required"
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "required"
+     },
+     {
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C09",
+   "target": "Thor: Love and Thunder",
+   "site": "comp",
+   "msToListText": 554,
+   "url": "https://marvel.martinkova.dev/en/titles/thor-love-and-thunder",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Avengers: Endgame",
+      "tier": "required"
+     },
+     {
+      "title": "Thor: Ragnarok",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C10",
+   "target": "The Marvels",
+   "site": "comp",
+   "msToListText": 613,
+   "url": "https://marvel.martinkova.dev/en/titles/the-marvels",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain Marvel",
+      "tier": "required"
+     },
+     {
+      "title": "Ms. Marvel",
+      "tier": "required"
+     },
+     {
+      "title": "WandaVision",
+      "tier": "recommended"
+     },
+     {
+      "title": "Secret Invasion",
+      "tier": "helpful"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C11",
+   "target": "Spider-Man: No Way Home",
+   "site": "comp",
+   "msToListText": 609,
+   "url": "https://marvel.martinkova.dev/en/titles/spider-man-no-way-home",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Spider-Man: Far From Home",
+      "tier": "required"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C12",
+   "target": "Deadpool & Wolverine",
+   "site": "comp",
+   "msToListText": 626,
+   "url": "https://marvel.martinkova.dev/en/titles/deadpool-and-wolverine",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Loki (Season 1)",
+      "tier": "recommended"
+     },
+     {
+      "title": "Loki (Season 2)",
+      "tier": "helpful"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C13",
+   "target": "Venom: The Last Dance",
+   "site": "comp",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C14",
+   "target": "The Amazing Spider-Man 2",
+   "site": "comp",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C15",
+   "target": "X-Men: Apocalypse",
+   "site": "comp",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C16",
+   "target": "The Wolverine",
+   "site": "comp",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C17",
+   "target": "Doctor Strange in the Multiverse of Madness",
+   "site": "comp",
+   "msToListText": 623,
+   "url": "https://marvel.martinkova.dev/en/titles/doctor-strange-in-the-multiverse-of-madness",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "WandaVision",
+      "tier": "required"
+     },
+     {
+      "title": "Doctor Strange",
+      "tier": "recommended"
+     },
+     {
+      "title": "Spider-Man: No Way Home",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C18",
+   "target": "Echo",
+   "site": "comp",
+   "msToListText": 596,
+   "url": "https://marvel.martinkova.dev/en/titles/echo",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Hawkeye",
+      "tier": "required"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C19",
+   "target": "Secret Invasion",
+   "site": "comp",
+   "msToListText": 629,
+   "url": "https://marvel.martinkova.dev/en/titles/secret-invasion",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain Marvel",
+      "tier": "required"
+     },
+     {
+      "title": "Spider-Man: Far From Home",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C20",
+   "target": "Avengers: Infinity War",
+   "site": "comp",
+   "status": "pending-seen"
+  },
+  {
+   "id": "C23",
+   "target": "Avengers: Doomsday",
+   "site": "comp",
+   "msToListText": 771,
+   "url": "https://marvel.martinkova.dev/en/titles/avengers-doomsday",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Thunderbolts*",
+      "tier": "required"
+     },
+     {
+      "title": "The Fantastic Four: First Steps",
+      "tier": "required"
+     },
+     {
+      "title": "Black Panther: Wakanda Forever",
+      "tier": "recommended"
+     },
+     {
+      "title": "Loki (Season 2)",
+      "tier": "recommended"
+     },
+     {
+      "title": "Captain America: Brave New World",
+      "tier": "recommended"
+     },
+     {
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "tier": "helpful"
+     },
+     {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "tier": "helpful"
+     },
+     {
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "tier": "helpful"
+     },
+     {
+      "title": "The Marvels",
+      "tier": "helpful"
+     },
+     {
+      "title": "Deadpool & Wolverine",
+      "tier": "helpful"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C24",
+   "target": "Captain America: The Winter Soldier",
+   "site": "comp",
+   "msToListText": 546,
+   "url": "https://marvel.martinkova.dev/en/titles/captain-america-the-winter-soldier",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "The Avengers",
+      "tier": "required"
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "recommended"
+     }
+    ]
+   },
+   "status": "collected"
+  }
+ ]
+}

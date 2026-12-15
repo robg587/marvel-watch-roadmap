@@ -17,7 +17,7 @@ cx.on('request',r=>{if(!r.url().startsWith(U))outside.push(r.url())});
 await p.goto(U+'#thun');await p.waitForTimeout(400);
 ok((await p.textContent('h1'))==='Marvel watch roadmap','planner loads');
 for(const id of ['lab','ask','votes','group','fb'])ok(await p.locator('#'+id).count()===0,'removed: #'+id);
-ok(/Public site \d+\.\d+\.\d+.*engine v8/.test(await p.textContent('#ver')),'version line');
+ok(/Public site [0-9.a-z-]+.*engine v9/.test(await p.textContent('#ver')),'version line');
 ok(await p.evaluate(()=>typeof window.claude==='undefined'),'no platform bridge expected');
 ok(/no cookies, no analytics/.test(await p.textContent('footer')),'privacy line');
 ok(await p.locator('a[href="feedback.html"]').count()>=1&&await p.locator('a[href="about.html#issues"]').count()===1,'feedback and known-issues links');

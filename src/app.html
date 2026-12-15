@@ -325,7 +325,7 @@ const watchLine=x=>`<p class="lead">Watch: <b>${esc(where(x))}</b> · <a href="$
 
 const KTXT={ess:'Essential',bg:'Background',hlp:'Context'},KCLS={ess:'ess',bg:'bgk',hlp:'hlp'};
 // what each recommendation is based on, in plain words
-const BASIS={plot:'Story link',own:'Lead character',arc:'Recent arc',co:'Co-star',help:'Extra context',layer:'Sets up an essential',cast:'Announced cast',bg:'Background'};
+const BASIS={plot:'Story link',own:'Lead character',arc:'Recent arc',co:'Co-star',help:'Extra context',layer:'Sets up an essential',cast:'Announced cast',bg:'Background',cont:'Other timeline'};
 function card(x,i){
   const tags=[`<span>${yr(x.d)}</span>`,`<span>${TYPE[x.ty]}</span>`];
   if(x.st!=='M')tags.push(`<span>${STUDIO[x.st]}</span>`);

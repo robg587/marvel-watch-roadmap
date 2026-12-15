@@ -165,8 +165,18 @@ const unreleased=x=>!x.d||x.d>TODAY;
 const before=(x,t)=>x.id!==t.id&&x.d<=t.d&&(x.g==='main'&&t.g==='main'?x.c<t.c:x.d<t.d);
 const rank=x=>x.g==='main'?x.c:Date.parse(x.d)/1e12;
 const ALL=Object.values(by);
-const own=(k,t)=>ALL.filter(x=>x.P.includes(k)&&before(x,t));                 // the character's own stories
-const big=(k,t)=>ALL.filter(x=>before(x,t)&&!x.P.includes(k)&&(x.C.includes(k)||(!(ABSENT[x.id]||[]).includes(k)&&x.P.some(p=>(TEAM[p]||[]).includes(k))))); // co-lead or core team member
+// v9: continuity lines. A title only counts as a character's earlier story if it belongs to a line the target can see.
+// A line sees itself and the lines listed for it. Only resets that happen on screen are marked. Titles with no line
+// (everything else, including Logan, whose place is disputed) are not limited.
+//  foxPre:    X-Men: First Class, set before the timelines split in 1973.
+//  foxA:      the original timeline (X-Men, X2, The Last Stand, Origins: Wolverine, The Wolverine).
+//  foxBridge: Days of Future Past, which joins the original future to the past and then rewrites it.
+//  foxB:      the revised timeline after Days of Future Past (Apocalypse, Dark Phoenix).
+const LINE={fc:'foxPre',xm:'foxA',x2:'foxA',xm3:'foxA',xo:'foxA',tw:'foxA',dofp:'foxBridge',apo:'foxB',dph:'foxB'};
+const SEES={foxPre:[],foxA:['foxPre'],foxBridge:['foxA','foxPre'],foxB:['foxBridge','foxPre']};
+const sameLine=(x,t)=>{const a=LINE[x.id],b=LINE[t.id];return !a||!b||a===b||(SEES[b]||[]).includes(a)};
+const own=(k,t,any)=>ALL.filter(x=>x.P.includes(k)&&before(x,t)&&(any||sameLine(x,t)));                 // the character's own stories
+const big=(k,t,any)=>ALL.filter(x=>before(x,t)&&(any||sameLine(x,t))&&!x.P.includes(k)&&(x.C.includes(k)||(!(ABSENT[x.id]||[]).includes(k)&&x.P.some(p=>(TEAM[p]||[]).includes(k))))); // co-lead or core team member
 const last=(xs,n)=>xs.slice().sort((a,b)=>rank(b)-rank(a)).slice(0,n);
 const fullEntry=x=>x.ty!=='p';                                                  // a special doesn't close a story chapter
 const nm=k=>CHN[k]||k;
@@ -223,6 +233,8 @@ function plan(tid,o){
   if(M==='full'){
     const add=(p,b,r)=>{if(by[p]&&p!==tid&&!kind.has(p)){kind.set(p,'hlp');basis.set(p,[b,r])}};
     for(const p of t.h)add(p,'help',null);
+    // v9: a lead's stories from an earlier continuity line are background, not essential
+    for(const k of t.P)for(const x of own(k,t,true))if(!sameLine(x,t))add(x.id,'cont',(SEES[LINE[x.id]]||[]).includes(LINE[t.id])?'Made earlier but set later. Helpful background, not needed.':'From the earlier timeline. Helpful background, not needed.');
     if(unreleased(t))for(const [p,[b,r]] of picks(tid,true))add(p,'cast',r);
     for(const p of [...core.keys()])for(const q of by[p].e)add(q,'layer',`Sets up ${by[p].t}.`);
   }
@@ -564,6 +576,6 @@ function titleRefs(text,opt){const skip=opt&&opt.skipCharacters;let s=' '+String
     if(hit&&!(skip&&CHARS.has(n)))out.push(ids)}
   return out}
 const titlesIn=text=>[...new Set(titleRefs(text).map(g=>g[0]))];
-const E={D,by,CAST,TEAM,ABSENT,CHN,PROV,PROVNOTE,picks,crashPicks,unreleased,STUDIO,TYPE,GRP,KE,WHY,WATCH,NOT,VAGUE,SYN,ANIM,words,norm,score,notIn,search,vis,links,plan,epMin,epsOf,mins,where,jw,buildPlan,retrieve,retrieveTitles,chunks:CH,toks,SPOIL,titlesIn,titleRefs,version:'v8'};
+const E={D,by,CAST,TEAM,ABSENT,CHN,PROV,PROVNOTE,picks,crashPicks,unreleased,STUDIO,TYPE,GRP,KE,WHY,WATCH,NOT,VAGUE,SYN,ANIM,words,norm,score,notIn,search,vis,links,plan,epMin,epsOf,mins,where,jw,buildPlan,retrieve,retrieveTitles,chunks:CH,toks,SPOIL,titlesIn,titleRefs,LINE,SEES,sameLine,version:'v9'};
 if(typeof module==='object'&&module.exports)module.exports=E;else root.MCUE=E;
 })(typeof window!=='undefined'?window:globalThis);

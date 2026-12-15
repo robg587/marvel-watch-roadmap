@@ -2,11 +2,11 @@
  "old": "eval/benchmark/R03-build.html",
  "new": "index.html",
  "lists": 2280,
- "listDiffs": 0,
- "listsLosingBg": 196,
- "optInDiffs": 0,
- "cardsWithKeyNote": 8,
+ "listDiffs": 48,
+ "listsLosingBg": 244,
+ "optInDiffs": 48,
+ "cardsWithKeyNote": 14,
  "throwInBoth": [],
  "rendered": 285,
- "renderedDiffs": 0
+ "renderedDiffs": 6
 }

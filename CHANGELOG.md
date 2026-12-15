@@ -3,6 +3,12 @@
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
 
+## 9.0.0-rc.1, December 15, 2026, engine v9 (branch only, not live)
+
+- **Changed (engine).** Continuity lines. A character's earlier film counts as their own story only if the target can see that film's timeline. Only the on-screen X-Men reset in Days of Future Past is marked. Written story links still cross lines, so Days of Future Past keeps both timelines. Titles the rule leaves out move to Full context with a reason.
+- **Measured.** 48 of 2,280 lists changed, all for First Class, Apocalypse and Dark Phoenix, each reviewed in eval/v9/V9-REPORT.md. R03 list cases unchanged at 42 of 44. R04 list cases, rescored as regression, went from 13 of 16 with 6 unneeded titles to 15 of 16 with none. C01 for our app went from 18 to 19 of 20 with no unneeded hours. All tests pass.
+- **Limits.** R04 is no longer blind, so these are regression numbers. Thunderbolts* still misses Ant-Man and the Wasp until the cast review. A blind R05 set is the real test.
+
 ## 8.3.1, December 15, 2026, Key Episodes note for short shows
 
 - **Fixed.** The 8.2.0 note only covered shows with 20 or more episodes. R04 case MW-73 (Doctor Strange in the Multiverse of Madness) lists WandaVision, a 9-episode show, so the note still didn't show there. The note under the toggle now appears whenever Key Episodes is on and no show in the list has a guide. Cards still mark long shows only, to keep short-show cards quiet.

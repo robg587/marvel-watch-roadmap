@@ -17,6 +17,8 @@
 
 ## B1. Continuity resets and the own-story rule (P1)
 
+**Status. Built on branch engine/v9, not live.** Regression results in eval/v9/V9-REPORT.md. The acceptance criterion about an outside case set is still open (R05).
+
 - **Observed.** X-Men: Apocalypse lists 5 titles, including X-Men, X2 and The Last Stand as essential. Dark Phoenix lists 6. The evaluator's key needs 2 and 3.
 - **Suspected root cause.** The "own story" rule adds every earlier title whose lead matches the target's lead. All seven Fox X-Men films have the same lead in the cast table (the X-Men team). The rule has no idea that Days of Future Past reset the timeline, so it chains through the reset. This is the kind of earlier-entry carry-over the R03 brief warned about.
 - **User impact.** About 5 hours 42 minutes of extra viewing on each affected list, presented as essential. People new to the films could skip the target or lose trust in the list.
@@ -57,6 +59,8 @@
 - **Acceptance criteria.** Decided by the B2 review. Whatever the outcome, the reason is recorded, and the same standard is applied to every Thunderbolts* member.
 
 ## B4. Extra titles before revised X-Men timelines (P2)
+
+**Status. Passes on branch engine/v9.** Apocalypse and Dark Phoenix match the R04 key.
 
 - **Observed.** Same as B1, for the two Fox films after Days of Future Past.
 - **Root cause.** B1.
