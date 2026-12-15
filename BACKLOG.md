@@ -127,7 +127,7 @@ C01 compared us with Loom Timeline, MCU Companion, Nicolfo and Avengers Countdow
 | P1 | B8. Hard time budget | No product tested picks titles to fit a time limit (C21, C22) | New feature. See TIME-BUDGET-DESIGN.md |
 | P2 | B9. Evidence on each recommendation | Loom names its sources for unreleased films. Trust matters more than list length | Data and interface. Part of ENGINE-V9-PLAN.md |
 | P2 | B10. Target-specific briefings | Recaps exist elsewhere. Target-scoped ones don't | Content. See FACT-CARDS-PLAN.md |
-| P3 | B11. Soften the Bucky hint in the Winter Soldier spoiler-free note | C24 borderline. Loom hides even the actor | Content |
+| Done on engine/v9 | B11. Soften the Bucky hint in the Winter Soldier spoiler-free note | C24 borderline. Loom hides even the actor. Now reads "Steve's origin, plus Peggy Carter and Hydra from his war years." | Content |
 
 Claims to stop making, based on C01:
 - "More accurate than other guides." It isn't shown on independent references.
