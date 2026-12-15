@@ -14,6 +14,12 @@ Live app (private until shared): https://claude.ai/artifact/VnVh9XuUFehD86z611W7
 - Shared group progress and votes. Where to stream each title.
 - A watch assistant that answers plain questions ("I have 3 nights before Doomsday, what do I skip?") and sets up the plan for you.
 
+## Architecture in one paragraph
+
+Recommendations come from deterministic rules in `src/engine.js`, with no AI at runtime. An optional assistant uses the viewer's Claude account to turn a question into settings, but it cannot change the list. The code was written with AI help (Claude Code), which is separate from how recommendations are made. Details are in `ARCHITECTURE.md`. The case study is in `CASE-STUDY.md`.
+
+**Status.** v8.0.0 is frozen as the evaluated version (benchmark run R03) while an independent blind benchmark is run. See `eval/benchmark/README.md`.
+
 ## How it's built
 
 One HTML page, no server. The source lives in `src/` and `build.js` puts it into `index.html`.

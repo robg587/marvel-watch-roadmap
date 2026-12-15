@@ -2,7 +2,9 @@
 
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
-## v8 (R03), December 15, 2026
+## v8.0.0 (R03), December 15, 2026, frozen
+
+Tagged `v8.0.0`. This is the evaluated build (`eval/benchmark/R03-build.html`). No logic changes until the independent blind evaluation is scored.
 
 ### 1. Essentials missed too much
 - **Problem.** R02 passed 32 of 50 cases strictly. It had 26 false negatives and 1 false positive. Every list failure but one was a missing title, mostly in ensemble films (3 of 10 passed).

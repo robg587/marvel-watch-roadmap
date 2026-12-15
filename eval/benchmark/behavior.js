@@ -1,4 +1,5 @@
 // Runs the 6 behavior cases (MW-45 to MW-50) in the real page and saves what it saw.
+// Used for R02 against the v7 build (it clicks v7's buttons). Superseded by ui-bench.js, kept to reproduce R02.
 // Run: node eval/benchmark/behavior.js [label] [page]
 const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
 const label=process.argv[2]||'v7',PAGE=path.resolve(process.argv[3]||path.join(__dirname,'..','..','index.html'));
