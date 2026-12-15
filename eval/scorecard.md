@@ -1,6 +1,6 @@
 # Eval scorecard
 
-Generated 2026-12-15 00:35 UTC by `node eval/run.js`, engine v8.
+Generated 2026-12-15 01:30 UTC by `node eval/run.js`, engine v8.
 
 ## Engine checks (deterministic, run here)
 | Check | Result |

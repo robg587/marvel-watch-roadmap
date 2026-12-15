@@ -16,7 +16,37 @@ Marvel now has 95 films and shows across Marvel Studios, Sony, Fox, Netflix and 
 
 How it works under the hood is in `ARCHITECTURE.md`. In short, recommendations come from deterministic rules. AI runs at runtime only in the optional assistant, which picks settings and cannot change the list.
 
-## Measured results (v8, evaluation run R03)
+## Measured results
+
+v8 has two benchmark results. They measure different things, and the second one is the more honest one.
+
+| Benchmark | Who scored it | Answers seen during development? | Cases | Strict pass |
+|---|---|---|---|---|
+| Development benchmark (R03) | Developer's harness | Yes, including the 15 holdout cases | 50 | **96%** (48) |
+| Independent blind benchmark (R04) | Outside evaluator | No | 25 | **80%** (20) |
+
+The 96% is a development result. The rules were written after the answers were known, so it shows the rules fit those cases. The 80% is the better estimate of how v8 does on titles it was not tuned for.
+
+### Independent blind benchmark (R04)
+
+An outside evaluator wrote 25 new cases, ran them against the frozen v8.0.0 build through a fixed harness and scored the raw outputs against its own key. The developer did not see the questions before the run and did not score them.
+
+- Strict pass rate **80%** (20 of 25), against the evaluator's 88% target.
+- Micro precision **76.9%**, micro recall **95.2%**, micro F1 **85.1%**, mean F1 **94.0%**.
+- 20 correct titles, **6 unneeded** and **1 missing**. That's 684 minutes of unneeded viewing.
+- 7 of 9 behavior cases passed. The spoiler case passed.
+
+What to keep in mind:
+
+- **Small sample.** 25 cases, 16 of them title lists, 26 predicted titles in all. One or two cases move every percentage a lot.
+- **The false positives are concentrated.** All 6 come from two X-Men films after the Days of Future Past reset. The rule that adds a lead's earlier films doesn't know about timeline resets. One fix could lift precision sharply, so a better number after a fix would need new blind cases to mean anything.
+- **The other three failures.** Thunderbolts* missed Ghost's introduction. Turning off TV made a list longer. Key Episodes Only did nothing for a show with no key-episode data, and said nothing.
+- **Precision dropped from development to blind (98.8% to 76.9%) and recall held (98.8% to 95.2%).** v8's rules lean toward including titles, and that shows up on unseen cases.
+- The evaluator gave a combined R03 and R04 figure (68 of 75) as descriptive only. It mixes an exposed benchmark with a blind one, so it isn't used here.
+
+Each failure is in `BACKLOG.md` with a suspected root cause and acceptance criteria. None is fixed yet. The next priorities come from real beta feedback, not from another tuning round.
+
+### Development benchmark (R03)
 
 On a 50-case benchmark written outside the project, run against v7 (R02) and v8 (R03):
 
@@ -36,8 +66,8 @@ Better recall made the default list longer. In the simulation, the average Essen
 
 - The benchmark measures agreement with reference answers. It is not customer satisfaction.
 - The simulation uses scripted bots. They are not users, and their results are not feedback.
-- The 15 holdout cases were seen before the v8 rules were written. They are exposed, not a blind test, so the holdout score is not evidence of generalization.
-- Two cases still fail (Ant-Man and the Wasp misses Civil War, and Hawkeye adds Daredevil). Both are documented with no case-specific fix.
+- The 15 holdout cases were seen before the v8 rules were written. They are exposed, not a blind test, so the holdout score is not evidence of generalization. R04 is the blind test.
+- Two R03 cases still fail (Ant-Man and the Wasp misses Civil War, and Hawkeye adds Daredevil). Both are documented with no case-specific fix.
 
 ## How it got here
 
@@ -45,18 +75,22 @@ Better recall made the default list longer. In the simulation, the average Essen
 2. **v5 to v7.** After outside review, Essentials kept only direct prerequisites. Doomsday dropped to 6 titles. AI features came in v7.
 3. **R02 benchmark.** A formal 50-case benchmark showed v7 now missed too much: 26 missing titles, mostly in ensemble films.
 4. **v8.** A cast table and five general rules (story links, the lead's own films, recent arc, co-stars, redundancy), three redefined levels, provisional labels and a clearer counter. No reference answers changed and no title-specific fixes.
+5. **R04 blind benchmark.** 80% on 25 unseen cases, below the 96% development result. The gap mostly traces to one rule.
+6. **Beta 8.1.0-beta.1.** Interface changes only: a Fan-made Beta label, a disclaimer, an optional private feedback form with owner export, and mobile fixes. The v8 engine is unchanged, confirmed by comparing all 2,280 lists to the evaluated build.
 
 ## Testing
 
 - About 1,900 automated browser checks.
 - Engine evaluations against 15 outside-guide reference titles, 268 search queries and 30 description searches.
 - The 50-case benchmark with its browser harness, workbook and disputed-answer list.
+- The 25-case independent blind benchmark (R04), scored outside the project.
+- Beta checks: 32 tests for the beta interface, a full output comparison against the evaluated build, and mobile checks at six phone sizes (emulated, not real devices).
 - The 1,000-session simulation, with its method written down.
 - An in-app evaluation of the assistant against the real model, graded by a second model call.
 
 ## Next
 
-An outside evaluator is writing a 25-case blind benchmark. It will run against the frozen v8.0.0 build using `eval/blind/run.js`, and they will score it. No development starts until that is done.
+A small closed beta with friends. The app asks for optional feedback on each list. That covers relevance, ease of use, missing and unneeded titles, and whether they'd use it again. Only the owner can read it. What people report decides which backlog items come first. No more tuning against benchmarks until then.
 
 ## Roles
 

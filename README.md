@@ -18,7 +18,7 @@ Live app (private until shared): https://claude.ai/artifact/VnVh9XuUFehD86z611W7
 
 Recommendations come from deterministic rules in `src/engine.js`, with no AI at runtime. An optional assistant uses the viewer's Claude account to turn a question into settings, but it cannot change the list. The code was written with AI help (Claude Code), which is separate from how recommendations are made. Details are in `ARCHITECTURE.md`. The case study is in `CASE-STUDY.md`.
 
-**Status.** v8.0.0 is frozen as the evaluated version (benchmark run R03) while an independent blind benchmark is run. See `eval/benchmark/README.md`.
+**Status.** Closed beta, interface 8.1.0-beta.1. The recommendation engine is still v8.0.0, the evaluated version. It passed 96% on the development benchmark (answers seen during development) and 80% on an independent blind benchmark of 25 cases. See `eval/r04-independent/README.md`, `BACKLOG.md` and `BETA-LAUNCH-CHECKLIST.md`.
 
 ## How it's built
 
@@ -79,7 +79,8 @@ Tests and the simulator need Playwright with Chromium.
 
 From `eval/scorecard.md` and the simulation reports in `sim/`.
 
-- On the frozen 50-case benchmark, v8 passes 48 of 50 strictly (v7 passed 32). Micro recall went from 0.698 to 0.988 and precision from 0.984 to 0.988. I saw the holdout answers before writing the rules, so that split is no longer blind. Details are in `eval/benchmark/R03-REPORT.md`.
+- On an independent blind benchmark of 25 new cases (R04), scored outside the project, v8 passes 20 of 25 (80%). Precision was 76.9% and recall 95.2%. All 6 unneeded titles came from two X-Men cases. Details are in `eval/r04-independent/README.md`.
+- On the frozen 50-case development benchmark, v8 passes 48 of 50 strictly (v7 passed 32). Micro recall went from 0.698 to 0.988 and precision from 0.984 to 0.988. I saw the holdout answers before writing the rules, so that split is no longer blind. Details are in `eval/benchmark/R03-REPORT.md`.
 - Against 15 reference titles from outside guides, Essentials finds every must-have title. It adds 0.2 titles per list that those guides leave out (v7 added none, and the old v4 default added about 9).
 - Search finds the right title first for 268 of 268 test queries. Description search puts the right title first for 29 of 30.
 - The spoiler filter blocks 8 of 8 known spoilers and passes 8 of 8 clean lines.

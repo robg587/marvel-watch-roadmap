@@ -1,0 +1,453 @@
+[
+ {
+  "id": "MW-51",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "Spider-Man: Homecoming",
+  "question": "What should I watch before Spider-Man: Homecoming?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-52",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "The Incredible Hulk",
+  "question": "What should I watch before The Incredible Hulk?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-53",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "Moon Knight",
+  "question": "What should I watch before Moon Knight?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-54",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "Werewolf by Night",
+  "question": "What should I watch before Werewolf by Night?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-55",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "Secret Invasion",
+  "question": "What should I watch before Secret Invasion?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-56",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "Echo",
+  "question": "What should I watch before Echo?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-57",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "Ironheart",
+  "question": "What should I watch before Ironheart?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-58",
+  "category": "A: MCU movie and series prerequisites",
+  "target": "Thunderbolts*",
+  "question": "What should I watch before Thunderbolts*?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-59",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "Spider-Man 3",
+  "question": "What should I watch before Spider-Man 3?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-60",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "Venom: Let There Be Carnage",
+  "question": "What should I watch before Venom: Let There Be Carnage?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-61",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "Venom: The Last Dance",
+  "question": "What should I watch before Venom: The Last Dance?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-62",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "X2: X-Men United",
+  "question": "What should I watch before X2: X-Men United?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-63",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "X-Men: The Last Stand",
+  "question": "What should I watch before X-Men: The Last Stand?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-64",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "X-Men: Apocalypse",
+  "question": "What should I watch before X-Men: Apocalypse?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-65",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "Dark Phoenix",
+  "question": "What should I watch before Dark Phoenix?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-66",
+  "category": "B: Sony and Fox franchise prerequisites",
+  "target": "The Wolverine",
+  "question": "What should I watch before The Wolverine?",
+  "settings": {},
+  "steps": [
+   {
+    "do": "record",
+    "label": "result"
+   }
+  ]
+ },
+ {
+  "id": "MW-67",
+  "category": "C: Recommendation modes and filtering",
+  "target": "Guardians of the Galaxy Vol. 3",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash course"
+   },
+   {
+    "do": "level",
+    "value": "ess"
+   },
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full context"
+   }
+  ]
+ },
+ {
+  "id": "MW-68",
+  "category": "C: Recommendation modes and filtering",
+  "target": "Spider-Man: No Way Home",
+  "screenshots": true,
+  "settings": {
+   "level": "full",
+   "ext": true
+  },
+  "steps": [
+   {
+    "do": "record",
+    "label": "full context"
+   }
+  ]
+ },
+ {
+  "id": "MW-69",
+  "category": "C: Recommendation modes and filtering",
+  "target": "The Avengers",
+  "screenshots": true,
+  "settings": {
+   "level": "full"
+  },
+  "steps": [
+   {
+    "do": "order",
+    "value": "rel"
+   },
+   {
+    "do": "record",
+    "label": "full context, release order"
+   },
+   {
+    "do": "order",
+    "value": "story"
+   },
+   {
+    "do": "record",
+    "label": "full context, story timeline"
+   }
+  ]
+ },
+ {
+  "id": "MW-70",
+  "category": "C: Recommendation modes and filtering",
+  "target": "Thunderbolts*",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials, TV and specials on"
+   },
+   {
+    "do": "tv",
+    "value": false
+   },
+   {
+    "do": "record",
+    "label": "essentials, TV and specials off"
+   }
+  ]
+ },
+ {
+  "id": "MW-71",
+  "category": "D: Application functionality and data integrity",
+  "target": "Avengers: Infinity War",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "initial"
+   },
+   {
+    "do": "seenFirst",
+    "n": 2,
+    "type": "movie"
+   },
+   {
+    "do": "hide",
+    "value": true
+   },
+   {
+    "do": "record",
+    "label": "after marking first two movies and hiding seen"
+   }
+  ]
+ },
+ {
+  "id": "MW-72",
+  "category": "D: Application functionality and data integrity",
+  "target": "Avengers: Endgame",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "initial essentials"
+   },
+   {
+    "do": "seenTitle",
+    "title": "Avengers: Infinity War"
+   },
+   {
+    "do": "hide",
+    "value": true
+   },
+   {
+    "do": "record",
+    "label": "essentials, Infinity War seen, hide on"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash course"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full context"
+   },
+   {
+    "do": "level",
+    "value": "ess"
+   },
+   {
+    "do": "record",
+    "label": "back to essentials"
+   }
+  ]
+ },
+ {
+  "id": "MW-73",
+  "category": "D: Application functionality and data integrity",
+  "target": "Doctor Strange in the Multiverse of Madness",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "key episodes off"
+   },
+   {
+    "do": "key",
+    "value": true
+   },
+   {
+    "do": "record",
+    "label": "key episodes on"
+   },
+   {
+    "do": "key",
+    "value": false
+   },
+   {
+    "do": "record",
+    "label": "key episodes off again"
+   }
+  ]
+ },
+ {
+  "id": "MW-74",
+  "category": "D: Application functionality and data integrity",
+  "target": "Ironheart",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash course"
+   },
+   {
+    "do": "level",
+    "value": "ess"
+   },
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full context"
+   }
+  ]
+ },
+ {
+  "id": "MW-75",
+  "category": "E: Spoiler prevention",
+  "target": "Captain America: The Winter Soldier",
+  "screenshots": true,
+  "settings": {
+   "level": "full"
+  },
+  "steps": [
+   {
+    "do": "record",
+    "label": "full context"
+   }
+  ]
+ }
+]

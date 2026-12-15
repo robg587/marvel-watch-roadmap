@@ -2,6 +2,22 @@
 
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
+## 8.1.0-beta.1, December 15, 2026, beta interface
+
+Interface changes only. The recommendation engine is still v8.0.0. `src/engine.js` and `src/evalcases.js` are byte-identical to commit c64804d.
+
+- **Added.** A subtle "Fan-made Beta" label. A disclaimer that the app is not affiliated with or endorsed by Marvel, Disney, Sony, Fox or Netflix. A version line that names the interface and engine versions separately.
+- **Added.** An optional feedback form under each roadmap. It captures the target, the viewing mode and settings, the list on screen, the app and engine versions, relevance (1 to 5), ease of use (1 to 5), missing titles, unneeded titles, whether they would use it again and comments. It saves no name and no seen list. It says plainly what is saved and that it is not anonymous.
+- **Added.** Storage rules. `feedback` is readable only by the owner. Each person can write only their own doc, which requires Contributor access. This was verified on the live database.
+- **Added.** An owner view at `#feedback` with summary numbers and CSV or JSON export. Respondents are numbered R1, R2 and so on in exports, not by account ID, and CSV cells are guarded against spreadsheet formulas.
+- **Fixed (CSS only).** Larger tap areas for "other options" and "Recent answers". Small-screen fixes for the level buttons, rating row and search results at 320 to 375 px.
+- **Measured.** 1,906 of 1,906 app tests, 14 of 14 MCP tests and 32 of 32 beta tests pass. All 2,280 engine lists and 285 rendered roadmaps are identical to the evaluated build. See `eval/BETA-REGRESSION.md` and `eval/beta-mobile/MOBILE-TEST-REPORT.md`.
+- **Not done.** No backlog fixes. See `BACKLOG.md`.
+
+## R04 independent blind benchmark, December 15, 2026
+
+The frozen v8.0.0 build scored 20 of 25 (80%) on cases written and scored outside the project. Precision was 76.9%, recall 95.2% and mean F1 94.0%. Raw results are in `eval/r04/` and the scorecard is in `eval/r04-independent/`.
+
 ## v8.0.0 (R03), December 15, 2026, frozen
 
 Tagged `v8.0.0`. This is the evaluated build (`eval/benchmark/R03-build.html`). No logic changes until the independent blind evaluation is scored.

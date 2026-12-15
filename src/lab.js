@@ -1,6 +1,6 @@
 // ---- eval suite (live model) and human labels. Open the page with #eval or #label. ----
 const EV=window.MCUEVAL,LAB={labels:[],evals:[],sub:false,running:false,ctl:null,last:null};
-const LABH=/^(eval|label)$/;
+const LABH=/^(eval|label|feedback)$/;
 const pct=(a,b)=>b?Math.round(a/b*100)+'%':'n/a';
 // engine checks run in the browser in a blink, so the eval page always shows them
 function engineScores(){
@@ -128,7 +128,9 @@ function labSub(){
 }
 function route(){
   const h=location.hash.slice(1),on=LABH.test(h);$('lab').hidden=!on;if(!on)return;
-  $('ev').hidden=h!=='eval';$('lb').hidden=h!=='label';labSub();
+  $('ev').hidden=h!=='eval';$('lb').hidden=h!=='label';$('fbv').hidden=h!=='feedback';
+  if(h==='feedback'){fbSub();renderFbView();return}
+  labSub();
   if(h==='eval')renderEval();else renderLabel();
 }
 $('ev-run').onclick=runEvals;$('ev-stop').onclick=()=>LAB.ctl&&LAB.ctl.abort();

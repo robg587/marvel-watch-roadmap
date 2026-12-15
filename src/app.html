@@ -133,10 +133,28 @@ ol.days li span{display:block;font-size:15px;color:var(--mute)}
 .vote small{color:var(--mute);margin-left:auto;white-space:nowrap}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer p{margin:0 0 8px;max-width:80ch}
+/* beta: larger tap areas without moving the layout */
+.bx .lead a{display:inline-block;padding:14px 6px;margin:-14px -6px}
+#ai-log summary{min-height:44px;display:flex;align-items:center}
+.beta{display:inline-block;font:600 12px/1 Inter,sans-serif;letter-spacing:.4px;text-transform:uppercase;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:5px 9px;margin:0 0 10px;color:#fff}
+#fb summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:17px}
+#fb fieldset{border:0;margin:10px 0 0;padding:0}#fb legend{font-weight:600;padding:0;margin:0 0 2px}
+#fb .rate{display:flex;flex-wrap:wrap;gap:6px}#fb .rate label{flex:1 1 0;max-width:64px}#fb .hint{font-weight:400;color:var(--mute);font-size:14px}
+#fb .rate label{display:grid;place-items:center;min-width:44px;min-height:44px;border:2px solid var(--line);border-radius:10px;cursor:pointer;font-weight:600}
+#fb .rate input{position:absolute;opacity:0;width:1px;height:1px}
+#fb .rate label:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#fb .rate label:has(input:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:360px){.seg button{padding:9px 10px}#sugg li{flex-wrap:wrap}#sugg small{white-space:normal}}
+#fb summary{-webkit-tap-highlight-color:transparent;user-select:none}
+#fb textarea,#fb-copy,#fbv-out{font:16px/1.4 Inter,sans-serif;width:100%;border:2px solid var(--ink);border-radius:10px;padding:8px 10px;background:var(--bg);color:var(--ink);resize:vertical}
+#fb-un{max-height:260px;overflow:auto}
+#fb .note{font-size:14px;color:var(--mute);margin:8px 0}
+.fbl{display:block;font-weight:600;margin:12px 0 4px}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
+  <span class="beta">Fan-made Beta</span>
   <h1>Marvel watch roadmap</h1>
   <p>Pick a Marvel movie or series. You get what to watch first, and each pick says why it matters to that title. No spoilers in the notes.</p>
   <div class="pick">
@@ -187,6 +205,15 @@ footer p{margin:0 0 8px;max-width:80ch}
       <p><button type="button" id="lb-save" class="pbtn">Save my labels</button> <span id="lb-msg" aria-live="polite"></span></p>
       <p><button type="button" class="lnk lab-back">Back to the roadmap</button></p>
     </div>
+    <div id="fbv" hidden><h2>Beta feedback</h2>
+      <p id="fbv-note" class="gn"></p>
+      <ul id="fbv-sum" class="lbl"></ul>
+      <p><button type="button" id="fbv-csv" class="pbtn">Export CSV</button> <button type="button" id="fbv-json" class="pbtn">Export JSON</button></p>
+      <p id="fbv-msg" class="gn" aria-live="polite"></p>
+      <textarea id="fbv-out" rows="8" readonly hidden aria-label="Exported feedback, ready to copy"></textarea>
+      <h3>Submissions, newest first</h3><ul id="fbv-rows" class="lbl"></ul>
+      <p><button type="button" class="lnk lab-back">Back to the roadmap</button></p>
+    </div>
   </section>
   <section class="ask" id="ask" hidden aria-labelledby="ai-h">
     <h2 id="ai-h">Ask the planner</h2>
@@ -212,6 +239,21 @@ footer p{margin:0 0 8px;max-width:80ch}
     <ol class="road" id="road"></ol>
     <div id="votes"></div>
     <div class="vote" id="group"><h3>Watch group</h3><div id="gctl"></div><ul id="glist"></ul><p id="gnote" class="gn"></p></div>
+    <details class="vote" id="fb"><summary>Give feedback on this list (optional)</summary>
+      <p class="note">This is a beta. Feedback helps decide what to fix next. Every question is optional.</p>
+      <p class="note"><b>What gets saved:</b> the title, settings and list you have open, your answers, the app version and the time. Not your name, and not what you have marked as seen. It is saved with your Claude account ID, so it is not anonymous. Only the app owner can read feedback. Other people using this page cannot.</p>
+      <p id="fb-for" class="note"></p>
+      <fieldset><legend>How relevant were the recommendations? <span class="hint">1 is not at all, 5 is very</span></legend><div class="rate"><label><input type="radio" name="fb-rel" value="1">1</label><label><input type="radio" name="fb-rel" value="2">2</label><label><input type="radio" name="fb-rel" value="3">3</label><label><input type="radio" name="fb-rel" value="4">4</label><label><input type="radio" name="fb-rel" value="5">5</label></div></fieldset>
+      <fieldset><legend>How easy was the app to use? <span class="hint">1 is hard, 5 is easy</span></legend><div class="rate"><label><input type="radio" name="fb-ease" value="1">1</label><label><input type="radio" name="fb-ease" value="2">2</label><label><input type="radio" name="fb-ease" value="3">3</label><label><input type="radio" name="fb-ease" value="4">4</label><label><input type="radio" name="fb-ease" value="5">5</label></div></fieldset>
+      <label class="fbl" for="fb-miss">Anything missing you think you'd need to watch first?</label><textarea id="fb-miss" rows="2" maxlength="500"></textarea>
+      <fieldset><legend>Anything on this list you didn't need?</legend><ul id="fb-un"></ul></fieldset>
+      <label class="fbl" for="fb-oth">Other titles you didn't need, or why</label><textarea id="fb-oth" rows="2" maxlength="500"></textarea>
+      <fieldset><legend>Would you use this app again?</legend><div class="rate"><label><input type="radio" name="fb-again" value="yes">Yes</label><label><input type="radio" name="fb-again" value="maybe">Maybe</label><label><input type="radio" name="fb-again" value="no">No</label></div></fieldset>
+      <label class="fbl" for="fb-com">Any other comments?</label><textarea id="fb-com" rows="3" maxlength="1000"></textarea>
+      <p><button type="button" id="fb-send" class="pbtn">Send feedback</button></p>
+      <p id="fb-msg" aria-live="polite"></p>
+      <textarea id="fb-copy" rows="8" readonly hidden aria-label="Your feedback, ready to copy"></textarea>
+    </details>
   </section>
   <aside aria-label="Summary">
     <div class="stat"><div class="big" id="n">0</div><span id="nl">titles to watch first</span></div>
@@ -235,7 +277,8 @@ footer p{margin:0 0 8px;max-width:80ch}
   <p>Story timeline follows Marvel's own timeline order. Fans argue about a few spots, like where Doctor Strange and Hawkeye fall. Titles from other universes sit just before the first title that needs them.</p>
   <p>Avengers: Doomsday and Secret Wars picks come from the announced cast, because the plots are still secret. Doomsday opens December 18, 2026. Runtimes for titles not yet out are estimated. After December 18, viewers can vote on what mattered most, and the roadmap will be updated from those votes.</p>
   <p>Where to watch is for the US as of December 2026 and changes often. Use "other options" for the latest. Episode times are estimates.</p>
-  <p>Fan-made guide. Not affiliated with Marvel, Disney, Sony or Netflix. Your checkmarks stay in this browser unless you turn on group sharing, which shows your name and checkmarks to everyone with access to this page. Ask the planner runs on your own Claude account and only knows this app's list. Its recent answers stay in this browser.</p>
+  <p><b>Fan-made beta.</b> Not affiliated with or endorsed by Marvel, Disney, Sony, Fox or Netflix. Your checkmarks stay in this browser unless you turn on group sharing, which shows your name and checkmarks to everyone with access to this page. Ask the planner runs on your own Claude account and only knows this app's list. Its recent answers stay in this browser. Feedback you send is saved for the app owner only.</p>
+  <p id="ver"></p>
 </div></footer>
 
 <script>
@@ -332,9 +375,9 @@ function render(){
   $('thru').innerHTML='<option value="">Pick a title</option>'+L.map((x,i)=>`<option value="${i}">${i+1}. ${esc(x.t)}</option>`).join('');
   const nx=L.find(x=>!S.w[x.id]);
   $('nx').textContent=nx?`${nx.t} (${yr(nx.d)})`:g.t;
-  if(location.hash.slice(1)!==S.t&&!/^(eval|label)$/.test(location.hash.slice(1)))history.replaceState(null,'','#'+S.t);
+  if(location.hash.slice(1)!==S.t&&!/^(eval|label|feedback)$/.test(location.hash.slice(1)))history.replaceState(null,'','#'+S.t);
   $('cpbox').hidden=true;
-  renderPlan(L,g);renderGroup(L);renderVotes();syncMine();
+  renderPlan(L,g);renderGroup(L);renderVotes();syncMine();if(typeof fbSync==='function')fbSync();
   save();
 }
 

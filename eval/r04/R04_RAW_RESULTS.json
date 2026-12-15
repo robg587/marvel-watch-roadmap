@@ -1,0 +1,6629 @@
+{
+ "meta": {
+  "runner": "eval/blind/run.js",
+  "runnerSha256": "38f27a1158c1a002a524d153ad564c415bdf616c8d717ae3d4dadec40459ff8a",
+  "page": "R03-build.html",
+  "pageSha256": "e06db16192b6951a200db5bb6862330923d031eb5dc3c38a6d262b6bd480ec99",
+  "commit": "c64804d8c7673e7cf36c0dd6003c944097ef38ed",
+  "executedAt": "2026-12-15T01:05:08.449Z",
+  "browser": "Chromium 158.0.8127.88",
+  "viewport": "1200x900, deviceScaleFactor 1",
+  "storage": "fresh context per case",
+  "stubs": "fakeclaude.js (in-memory shared storage and a rule-based stand-in model; recommendations do not use it)",
+  "appVersion": "v8"
+ },
+ "results": [
+  {
+   "id": "MW-51",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "Spider-Man: Homecoming",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Spider-Man: Homecoming, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (3 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 2.5 hours",
+     "nextUp": "Captain America: Civil War (2016)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Peter's first mission with Tony happens here.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nSpider-Man: Homecoming\n2017\nMovie\nYour goal\n\nPeter Parker juggles high school, Tony's mentoring and the Vulture.\n\nWatch: Disney+ or Netflix \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 147,
+      "remainingMinutes": 147,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Captain America: Civil War."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "hc"
+  },
+  {
+   "id": "MW-52",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "The Incredible Hulk",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "0",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 0",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "Nothing left. You are ready.",
+     "nextUp": "The Incredible Hulk",
+     "emptyState": "The Incredible Hulk works on its own. You can go straight in.",
+     "cards": [],
+     "goalCard": "\u2605\nThe Incredible Hulk\n2008\nMovie\nYour goal\n\nBruce Banner on the run from General Ross.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 0,
+      "displayedCards": 0,
+      "remainingTitles": 0,
+      "listMinutes": 0,
+      "remainingMinutes": 0,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Nothing left to plan."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "ih"
+  },
+  {
+   "id": "MW-53",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "Moon Knight",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "0",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 0",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "Nothing left. You are ready.",
+     "nextUp": "Moon Knight",
+     "emptyState": "Moon Knight works on its own. You can go straight in.",
+     "cards": [],
+     "goalCard": "\u2605\nMoon Knight\n2022\nSeries\nYour goal\n\nSteven Grant and Marc Spector share a body and a god. Standalone.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 0,
+      "displayedCards": 0,
+      "remainingTitles": 0,
+      "listMinutes": 0,
+      "remainingMinutes": 0,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Nothing left to plan."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "mk"
+  },
+  {
+   "id": "MW-54",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "Werewolf by Night",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "0",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 0",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "Nothing left. You are ready.",
+     "nextUp": "Werewolf by Night",
+     "emptyState": "Werewolf by Night works on its own. You can go straight in.",
+     "cards": [],
+     "goalCard": "\u2605\nWerewolf by Night\n2022\nSpecial\nYour goal\n\nMonster hunters compete for a powerful relic. A black and white horror special.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 0,
+      "displayedCards": 0,
+      "remainingTitles": 0,
+      "listMinutes": 0,
+      "remainingMinutes": 0,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Nothing left to plan."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "wbn"
+  },
+  {
+   "id": "MW-55",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "Secret Invasion",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Secret Invasion, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (4 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 4.2 hours",
+     "nextUp": "Captain Marvel (2019)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "cm",
+       "title": "Captain Marvel",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "123 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Fury and the Skrulls first meet here.",
+       "provisionalBasis": null,
+       "description": "Carol Danvers in the 1990s, with a young Nick Fury and the shape-shifting Skrulls.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-03-08",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "123 min",
+       "runtimeMinutes": 123,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "ffh",
+       "title": "Spider-Man: Far From Home",
+       "classification": "Essential",
+       "basis": "Recent arc",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "129 min",
+        "Essential",
+        "Recent arc"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Its end scene sets this show up.",
+       "provisionalBasis": null,
+       "description": "Peter's school trip to Europe runs into Mysterio.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-07-02",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "129 min",
+       "runtimeMinutes": 129,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nSecret Invasion\n2023\nSeries\nYour goal\n\nNick Fury uncovers Skrulls hidden on Earth.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 252,
+      "remainingMinutes": 252,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Captain Marvel."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "si"
+  },
+  {
+   "id": "MW-56",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "Echo",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Echo, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (4 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 4.5 hours",
+     "nextUp": "Hawkeye (2021)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "hawk",
+       "title": "Hawkeye",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Series",
+        "6 episodes",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Maya Lopez is introduced in Hawkeye.",
+       "provisionalBasis": null,
+       "description": "Clint Barton and Kate Bishop spend Christmas in New York.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-11-24",
+       "type": "Series",
+       "studioGroup": "main",
+       "runtimeDisplayed": "6 episodes",
+       "runtimeMinutes": 270,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nEcho\n2024\nSeries\nYour goal\n\nMaya Lopez returns home to Oklahoma.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 270,
+      "remainingMinutes": 270,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Hawkeye, episodes 1 to 5."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "echo"
+  },
+  {
+   "id": "MW-57",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "Ironheart",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Ironheart, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (2 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 2.7 hours",
+     "nextUp": "Black Panther: Wakanda Forever (2022)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "wf",
+       "title": "Black Panther: Wakanda Forever",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2022",
+        "Movie",
+        "161 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Riri Williams is introduced here.",
+       "provisionalBasis": null,
+       "description": "Wakanda faces a new world power, Namor and Talokan.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2022-11-11",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "161 min",
+       "runtimeMinutes": 161,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nIronheart\n2025\nSeries\nYour goal\n\nRiri Williams builds her own armor in Chicago.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 161,
+      "remainingMinutes": 161,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Black Panther: Wakanda Forever."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "ironheart"
+  },
+  {
+   "id": "MW-58",
+   "category": "A: MCU movie and series prerequisites",
+   "target": "Thunderbolts*",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Thunderbolts*, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (8 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 6.7 hours",
+     "nextUp": "The Falcon and the Winter Soldier (2021)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "fws",
+       "title": "The Falcon and the Winter Soldier",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2021",
+        "Series",
+        "6 episodes",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Bucky and John Walker's stories continue.",
+       "provisionalBasis": null,
+       "description": "Sam and Bucky wrestle with who should carry Captain America's shield.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-03-19",
+       "type": "Series",
+       "studioGroup": "main",
+       "runtimeDisplayed": "6 episodes",
+       "runtimeMinutes": 270,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "bw",
+       "title": "Black Widow",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "134 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Yelena, Red Guardian and Valentina come from here.",
+       "provisionalBasis": null,
+       "description": "Natasha, on the run, reunites with her old \"family\", Yelena and Red Guardian.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-07-09",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nThunderbolts*\n2025\nMovie\nYour goal\n\nYelena, Bucky and a crew of antiheroes are forced to work together.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 404,
+      "remainingMinutes": 404,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: The Falcon and the Winter Soldier, episodes 1 to 5."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "thun"
+  },
+  {
+   "id": "MW-59",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "Spider-Man 3",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Spider-Man 3, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 4.1 hours",
+     "nextUp": "Spider-Man (2002)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "sm1",
+       "title": "Spider-Man",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2002",
+        "Movie",
+        "Sony",
+        "121 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Peter Parker's own story so far.",
+       "provisionalBasis": null,
+       "description": "Tobey Maguire's Peter Parker against the Green Goblin.",
+       "connection": "Also leads into Spider-Man 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2002-05-03",
+       "type": "Movie",
+       "studioGroup": "sony",
+       "runtimeDisplayed": "121 min",
+       "runtimeMinutes": 121,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "sm2",
+       "title": "Spider-Man 2",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2004",
+        "Movie",
+        "Sony",
+        "127 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Peter's story continues.",
+       "provisionalBasis": null,
+       "description": "Tobey's Peter faces Doctor Octopus.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2004-06-30",
+       "type": "Movie",
+       "studioGroup": "sony",
+       "runtimeDisplayed": "127 min",
+       "runtimeMinutes": 127,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nSpider-Man 3\n2007\nMovie\nSony\nYour goal\n\nTobey's Peter faces Sandman, Venom and his own dark side.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 248,
+      "remainingMinutes": 248,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Spider-Man."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "sm3"
+  },
+  {
+   "id": "MW-60",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "Venom: Let There Be Carnage",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Venom: Let There Be Carnage, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 1.9 hours",
+     "nextUp": "Venom (2018)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "venom",
+       "title": "Venom",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "Sony",
+        "112 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Eddie and Venom's story continues.",
+       "provisionalBasis": null,
+       "description": "Eddie Brock bonds with an alien symbiote.",
+       "connection": null,
+       "watch": "Watch: Varies by service \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-10-05",
+       "type": "Movie",
+       "studioGroup": "ssu",
+       "runtimeDisplayed": "112 min",
+       "runtimeMinutes": 112,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nVenom: Let There Be Carnage\n2021\nMovie\nSony\nYour goal\n\nEddie and Venom face Carnage. Its end scene leads into No Way Home.\n\nWatch: Varies by service \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 112,
+      "remainingMinutes": 112,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Venom."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "venom2"
+  },
+  {
+   "id": "MW-61",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "Venom: The Last Dance",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Venom: The Last Dance, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (3 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 3.5 hours",
+     "nextUp": "Venom (2018)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "venom",
+       "title": "Venom",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "Sony",
+        "112 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Eddie Brock's own story so far.",
+       "provisionalBasis": null,
+       "description": "Eddie Brock bonds with an alien symbiote.",
+       "connection": "Also leads into Venom: Let There Be Carnage",
+       "watch": "Watch: Varies by service \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-10-05",
+       "type": "Movie",
+       "studioGroup": "ssu",
+       "runtimeDisplayed": "112 min",
+       "runtimeMinutes": 112,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "venom2",
+       "title": "Venom: Let There Be Carnage",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "Sony",
+        "97 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Picks up right after this one.",
+       "provisionalBasis": null,
+       "description": "Eddie and Venom face Carnage. Its end scene leads into No Way Home.",
+       "connection": null,
+       "watch": "Watch: Varies by service \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-10-01",
+       "type": "Movie",
+       "studioGroup": "ssu",
+       "runtimeDisplayed": "97 min",
+       "runtimeMinutes": 97,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nVenom: The Last Dance\n2024\nMovie\nSony\nYour goal\n\nEddie and Venom on the run after their brief trip to the MCU.\n\nWatch: Varies by service \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 209,
+      "remainingMinutes": 209,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Venom, Venom: Let There Be Carnage."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "venom3"
+  },
+  {
+   "id": "MW-62",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "X2: X-Men United",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for X2: X-Men United, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 1.7 hours",
+     "nextUp": "X-Men (2000)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "xm",
+       "title": "X-Men",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2000",
+        "Movie",
+        "20th Century Fox",
+        "104 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "The team's story continues.",
+       "provisionalBasis": null,
+       "description": "Professor X, Magneto, Wolverine and the first X-Men team.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2000-07-14",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "104 min",
+       "runtimeMinutes": 104,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nX2: X-Men United\n2003\nMovie\n20th Century Fox\nYour goal\n\nThe X-Men and Magneto face a common enemy. Nightcrawler joins.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 104,
+      "remainingMinutes": 104,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: X-Men."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "x2"
+  },
+  {
+   "id": "MW-63",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "X-Men: The Last Stand",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for X-Men: The Last Stand, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 4 hours",
+     "nextUp": "X-Men (2000)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "xm",
+       "title": "X-Men",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2000",
+        "Movie",
+        "20th Century Fox",
+        "104 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "Professor X, Magneto, Wolverine and the first X-Men team.",
+       "connection": "Also leads into X2: X-Men United",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2000-07-14",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "104 min",
+       "runtimeMinutes": 104,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "x2",
+       "title": "X2: X-Men United",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2003",
+        "Movie",
+        "20th Century Fox",
+        "134 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "The team's story continues.",
+       "provisionalBasis": null,
+       "description": "The X-Men and Magneto face a common enemy. Nightcrawler joins.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2003-05-02",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nX-Men: The Last Stand\n2006\nMovie\n20th Century Fox\nYour goal\n\nA cure for mutants divides the X-Men. Beast joins the team.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 238,
+      "remainingMinutes": 238,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: X-Men."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "xm3"
+  },
+  {
+   "id": "MW-64",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "X-Men: Apocalypse",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for X-Men: Apocalypse, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "5",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 5",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 10 hours",
+     "nextUp": "X-Men (2000)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "xm",
+       "title": "X-Men",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2000",
+        "Movie",
+        "20th Century Fox",
+        "104 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "Professor X, Magneto, Wolverine and the first X-Men team.",
+       "connection": "Also leads into X2: X-Men United",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2000-07-14",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "104 min",
+       "runtimeMinutes": 104,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "x2",
+       "title": "X2: X-Men United",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2003",
+        "Movie",
+        "20th Century Fox",
+        "134 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "The X-Men and Magneto face a common enemy. Nightcrawler joins.",
+       "connection": "Also leads into X-Men: The Last Stand",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2003-05-02",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "xm3",
+       "title": "X-Men: The Last Stand",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2006",
+        "Movie",
+        "20th Century Fox",
+        "104 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "A cure for mutants divides the X-Men. Beast joins the team.",
+       "connection": "Also leads into X-Men: Days of Future Past",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2006-05-26",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "104 min",
+       "runtimeMinutes": 104,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "fc",
+       "title": "X-Men: First Class",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "20th Century Fox",
+        "132 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "Young Charles and Erik in the 1960s.",
+       "connection": "Also leads into X-Men: Days of Future Past",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-06-03",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "132 min",
+       "runtimeMinutes": 132,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "dofp",
+       "title": "X-Men: Days of Future Past",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "20th Century Fox",
+        "132 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Picks up from the new timeline set here.",
+       "provisionalBasis": null,
+       "description": "The original and young casts join forces to change history.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-05-23",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "132 min",
+       "runtimeMinutes": 132,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nX-Men: Apocalypse\n2016\nMovie\n20th Century Fox\nYour goal\n\nThe young X-Men face the first mutant.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 5,
+      "displayedCards": 5,
+      "remainingTitles": 5,
+      "listMinutes": 606,
+      "remainingMinutes": 606,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: X-Men."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "apo"
+  },
+  {
+   "id": "MW-65",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "Dark Phoenix",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Dark Phoenix, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "6",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 6",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 13 hours",
+     "nextUp": "X-Men (2000)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "xm",
+       "title": "X-Men",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2000",
+        "Movie",
+        "20th Century Fox",
+        "104 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "Professor X, Magneto, Wolverine and the first X-Men team.",
+       "connection": "Also leads into X2: X-Men United",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2000-07-14",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "104 min",
+       "runtimeMinutes": 104,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "x2",
+       "title": "X2: X-Men United",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2003",
+        "Movie",
+        "20th Century Fox",
+        "134 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "The X-Men and Magneto face a common enemy. Nightcrawler joins.",
+       "connection": "Also leads into X-Men: The Last Stand",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2003-05-02",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "xm3",
+       "title": "X-Men: The Last Stand",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2006",
+        "Movie",
+        "20th Century Fox",
+        "104 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "A cure for mutants divides the X-Men. Beast joins the team.",
+       "connection": "Also leads into X-Men: Days of Future Past",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2006-05-26",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "104 min",
+       "runtimeMinutes": 104,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "fc",
+       "title": "X-Men: First Class",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "20th Century Fox",
+        "132 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "Young Charles and Erik in the 1960s.",
+       "connection": "Also leads into X-Men: Days of Future Past",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-06-03",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "132 min",
+       "runtimeMinutes": 132,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "dofp",
+       "title": "X-Men: Days of Future Past",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "20th Century Fox",
+        "132 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "An earlier The X-Men story.",
+       "provisionalBasis": null,
+       "description": "The original and young casts join forces to change history.",
+       "connection": "Also leads into X-Men: Apocalypse",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-05-23",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "132 min",
+       "runtimeMinutes": 132,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "apo",
+       "title": "X-Men: Apocalypse",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "20th Century Fox",
+        "144 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "The young X-Men's story continues.",
+       "provisionalBasis": null,
+       "description": "The young X-Men face the first mutant.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-27",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "144 min",
+       "runtimeMinutes": 144,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nDark Phoenix\n2019\nMovie\n20th Century Fox\nYour goal\n\nJean Grey gains a cosmic power she cannot control.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 6,
+      "displayedCards": 6,
+      "remainingTitles": 6,
+      "listMinutes": 750,
+      "remainingMinutes": 750,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: X-Men."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "dph"
+  },
+  {
+   "id": "MW-66",
+   "category": "B: Sony and Fox franchise prerequisites",
+   "target": "The Wolverine",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "result"
+    }
+   ],
+   "states": [
+    {
+     "label": "result",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for The Wolverine, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (3 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 3.5 hours",
+     "nextUp": "X-Men: The Last Stand (2006)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "xm3",
+       "title": "X-Men: The Last Stand",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2006",
+        "Movie",
+        "20th Century Fox",
+        "104 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Logan's state of mind comes from here.",
+       "provisionalBasis": null,
+       "description": "A cure for mutants divides the X-Men. Beast joins the team.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2006-05-26",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "104 min",
+       "runtimeMinutes": 104,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "xo",
+       "title": "X-Men Origins: Wolverine",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2009",
+        "Movie",
+        "20th Century Fox",
+        "107 min",
+        "Essential",
+        "Lead character",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Wolverine's own story so far.",
+       "provisionalBasis": null,
+       "description": "Logan's past, and Ryan Reynolds' first try at Deadpool.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2009-05-01",
+       "type": "Movie",
+       "studioGroup": "fox",
+       "runtimeDisplayed": "107 min",
+       "runtimeMinutes": 107,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nThe Wolverine\n2013\nMovie\n20th Century Fox\nYour goal\n\nLogan in Japan, haunted by his past.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 211,
+      "remainingMinutes": 211,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: X-Men: The Last Stand, X-Men Origins: Wolverine."
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "tw"
+  },
+  {
+   "id": "MW-67",
+   "category": "C: Recommendation modes and filtering",
+   "target": "Guardians of the Galaxy Vol. 3",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "level",
+     "value": "crash"
+    },
+    {
+     "do": "record",
+     "label": "crash course"
+    },
+    {
+     "do": "level",
+     "value": "ess"
+    },
+    {
+     "do": "record",
+     "label": "essentials"
+    },
+    {
+     "do": "level",
+     "value": "full"
+    },
+    {
+     "do": "record",
+     "label": "full context"
+    }
+   ],
+   "states": [
+    {
+     "label": "crash course",
+     "settings": {
+      "level": "crash",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-crash",
+      "o-rel"
+     ],
+     "summary": "Crash course. The fewest titles you need to follow Guardians of the Galaxy Vol. 3, in release order.",
+     "newcomerLine": "New to Marvel? See full context (10 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 2.3 hours",
+     "nextUp": "Guardians of the Galaxy Vol. 2 (2017)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "gotg2",
+       "title": "Guardians of the Galaxy Vol. 2",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "136 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Picks up the Guardians' story.",
+       "provisionalBasis": null,
+       "description": "Quill meets his father. Gamora and Nebula face their past.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-05-05",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nGuardians of the Galaxy Vol. 3\n2023\nMovie\nYour goal\n\nThe Guardians fight to save Rocket's life.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 136,
+      "remainingMinutes": 136,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Guardians of the Galaxy Vol. 2.",
+     "screenshot": "screenshots/MW-67-1-crash-course.png"
+    },
+    {
+     "label": "essentials",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Guardians of the Galaxy Vol. 3, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (10 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "5",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 5",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 11 hours",
+     "nextUp": "Guardians of the Galaxy (2014)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "gotg",
+       "title": "Guardians of the Galaxy",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "121 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Guardians story.",
+       "provisionalBasis": null,
+       "description": "Peter Quill and a band of outlaws protect an Infinity Stone. Meet Gamora and Nebula.",
+       "connection": "Also leads into Guardians of the Galaxy Vol. 2, Avengers: Endgame, Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-08-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "121 min",
+       "runtimeMinutes": 121,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "gotg2",
+       "title": "Guardians of the Galaxy Vol. 2",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "136 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Picks up the Guardians' story.",
+       "provisionalBasis": null,
+       "description": "Quill meets his father. Gamora and Nebula face their past.",
+       "connection": "Also leads into Avengers: Endgame, Avengers: Infinity War, The Guardians of the Galaxy Holiday Special",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-05-05",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "iw",
+       "title": "Avengers: Infinity War",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "149 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Gamora's story here matters.",
+       "provisionalBasis": null,
+       "description": "Thanos comes for every Infinity Stone.",
+       "connection": "Also leads into Avengers: Endgame",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-04-27",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "149 min",
+       "runtimeMinutes": 149,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "eg",
+       "title": "Avengers: Endgame",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "181 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Where the team stands after Endgame.",
+       "provisionalBasis": null,
+       "description": "The Avengers' final stand against Thanos. The end of the Infinity Saga.",
+       "connection": "Also leads into The Guardians of the Galaxy Holiday Special",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-04-26",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "181 min",
+       "runtimeMinutes": 181,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "hol",
+       "title": "The Guardians of the Galaxy Holiday Special",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2022",
+        "Special",
+        "44 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Set shortly after, with a few callbacks.",
+       "provisionalBasis": null,
+       "description": "Mantis and Drax try to give Quill the perfect Christmas.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2022-11-25",
+       "type": "Special",
+       "studioGroup": "main",
+       "runtimeDisplayed": "44 min",
+       "runtimeMinutes": 44,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nGuardians of the Galaxy Vol. 3\n2023\nMovie\nYour goal\n\nThe Guardians fight to save Rocket's life.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 5,
+      "displayedCards": 5,
+      "remainingTitles": 5,
+      "listMinutes": 631,
+      "remainingMinutes": 631,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Guardians of the Galaxy.",
+     "screenshot": "screenshots/MW-67-2-essentials.png"
+    },
+    {
+     "label": "full context",
+     "settings": {
+      "level": "full",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-full",
+      "o-rel"
+     ],
+     "summary": "Full context. 5 essential and 5 for wider history, crossovers and references. In release order.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "10",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 10",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 21 hours",
+     "nextUp": "Guardians of the Galaxy (2014)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "gotg",
+       "title": "Guardians of the Galaxy",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "121 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Guardians story.",
+       "provisionalBasis": null,
+       "description": "Peter Quill and a band of outlaws protect an Infinity Stone. Meet Gamora and Nebula.",
+       "connection": "Also leads into Guardians of the Galaxy Vol. 2, Avengers: Endgame, Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-08-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "121 min",
+       "runtimeMinutes": 121,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Avengers: Infinity War.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Avengers: Infinity War, Ant-Man and the Wasp",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Avengers: Infinity War.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": "Also leads into Avengers: Infinity War, Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "gotg2",
+       "title": "Guardians of the Galaxy Vol. 2",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "136 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Picks up the Guardians' story.",
+       "provisionalBasis": null,
+       "description": "Quill meets his father. Gamora and Nebula face their past.",
+       "connection": "Also leads into Avengers: Endgame, Avengers: Infinity War, The Guardians of the Galaxy Holiday Special",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-05-05",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "rag",
+       "title": "Thor: Ragnarok",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "130 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Avengers: Infinity War.",
+       "provisionalBasis": null,
+       "description": "Thor and Hulk fight their way off a junk planet to save Asgard.",
+       "connection": "Also leads into Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-11-03",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "130 min",
+       "runtimeMinutes": 130,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "iw",
+       "title": "Avengers: Infinity War",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "149 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Gamora's story here matters.",
+       "provisionalBasis": null,
+       "description": "Thanos comes for every Infinity Stone.",
+       "connection": "Also leads into Avengers: Endgame",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-04-27",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "149 min",
+       "runtimeMinutes": 149,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 7,
+       "id": "aw",
+       "title": "Ant-Man and the Wasp",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "118 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Avengers: Endgame.",
+       "provisionalBasis": null,
+       "description": "Scott and Hope search the Quantum Realm for Janet. Meet Ghost.",
+       "connection": "Also leads into Avengers: Endgame",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-07-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "118 min",
+       "runtimeMinutes": 118,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 8,
+       "id": "cm",
+       "title": "Captain Marvel",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "123 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Avengers: Endgame.",
+       "provisionalBasis": null,
+       "description": "Carol Danvers in the 1990s, with a young Nick Fury and the shape-shifting Skrulls.",
+       "connection": "Also leads into Avengers: Endgame",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-03-08",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "123 min",
+       "runtimeMinutes": 123,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 9,
+       "id": "eg",
+       "title": "Avengers: Endgame",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "181 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Where the team stands after Endgame.",
+       "provisionalBasis": null,
+       "description": "The Avengers' final stand against Thanos. The end of the Infinity Saga.",
+       "connection": "Also leads into The Guardians of the Galaxy Holiday Special",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-04-26",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "181 min",
+       "runtimeMinutes": 181,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 10,
+       "id": "hol",
+       "title": "The Guardians of the Galaxy Holiday Special",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2022",
+        "Special",
+        "44 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Set shortly after, with a few callbacks.",
+       "provisionalBasis": null,
+       "description": "Mantis and Drax try to give Quill the perfect Christmas.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2022-11-25",
+       "type": "Special",
+       "studioGroup": "main",
+       "runtimeDisplayed": "44 min",
+       "runtimeMinutes": 44,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nGuardians of the Galaxy Vol. 3\n2023\nMovie\nYour goal\n\nThe Guardians fight to save Rocket's life.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 10,
+      "displayedCards": 10,
+      "remainingTitles": 10,
+      "listMinutes": 1264,
+      "remainingMinutes": 1264,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Guardians of the Galaxy.",
+     "screenshot": "screenshots/MW-67-3-full-context.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "gotg3"
+  },
+  {
+   "id": "MW-68",
+   "category": "C: Recommendation modes and filtering",
+   "target": "Spider-Man: No Way Home",
+   "requestedSettings": {
+    "level": "full",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "full context"
+    }
+   ],
+   "states": [
+    {
+     "label": "full context",
+     "settings": {
+      "level": "full",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-full",
+      "o-rel"
+     ],
+     "summary": "Full context. 5 essential and 6 for wider history, crossovers and references. In release order.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "11",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 11",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 24 hours",
+     "nextUp": "Spider-Man (2002)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "sm1",
+       "title": "Spider-Man",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2002",
+        "Movie",
+        "Sony",
+        "121 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Tobey Maguire's Spider-Man and his villains matter here.",
+       "provisionalBasis": null,
+       "description": "Tobey Maguire's Peter Parker against the Green Goblin.",
+       "connection": "Also leads into Spider-Man 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2002-05-03",
+       "type": "Movie",
+       "studioGroup": "sony",
+       "runtimeDisplayed": "121 min",
+       "runtimeMinutes": 121,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "sm2",
+       "title": "Spider-Man 2",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2004",
+        "Movie",
+        "Sony",
+        "127 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Doctor Octopus returns.",
+       "provisionalBasis": null,
+       "description": "Tobey's Peter faces Doctor Octopus.",
+       "connection": "Also leads into Spider-Man 3",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2004-06-30",
+       "type": "Movie",
+       "studioGroup": "sony",
+       "runtimeDisplayed": "127 min",
+       "runtimeMinutes": 127,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "sm3",
+       "title": "Spider-Man 3",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2007",
+        "Movie",
+        "Sony",
+        "139 min",
+        "Context",
+        "Extra context",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Sandman returns, along with a bit of Tobey's past.",
+       "provisionalBasis": null,
+       "description": "Tobey's Peter faces Sandman, Venom and his own dark side.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2007-05-04",
+       "type": "Movie",
+       "studioGroup": "sony",
+       "runtimeDisplayed": "139 min",
+       "runtimeMinutes": 139,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "tasm",
+       "title": "The Amazing Spider-Man",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2012",
+        "Movie",
+        "Sony",
+        "136 min",
+        "Context",
+        "Extra context",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Andrew Garfield's Spider-Man and the Lizard.",
+       "provisionalBasis": null,
+       "description": "Andrew Garfield's Peter Parker, Gwen Stacy and the Lizard.",
+       "connection": "Also leads into The Amazing Spider-Man 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2012-07-03",
+       "type": "Movie",
+       "studioGroup": "sony",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "tasm2",
+       "title": "The Amazing Spider-Man 2",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "Sony",
+        "142 min",
+        "Essential",
+        "Story link",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Andrew Garfield's Spider-Man and Electro matter here.",
+       "provisionalBasis": null,
+       "description": "Andrew's Peter and Gwen face Electro.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-05-02",
+       "type": "Movie",
+       "studioGroup": "sony",
+       "runtimeDisplayed": "142 min",
+       "runtimeMinutes": 142,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Spider-Man: Homecoming.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Spider-Man: Homecoming",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 7,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Doctor Strange and his magic.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 8,
+       "id": "hc",
+       "title": "Spider-Man: Homecoming",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "133 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Peter Parker's own story so far.",
+       "provisionalBasis": null,
+       "description": "Peter Parker juggles high school, Tony's mentoring and the Vulture.",
+       "connection": "Also leads into Spider-Man: Far From Home, Avengers: Endgame",
+       "watch": "Watch: Disney+ or Netflix \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-07-07",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "133 min",
+       "runtimeMinutes": 133,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 9,
+       "id": "eg",
+       "title": "Avengers: Endgame",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "181 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Spider-Man: Far From Home.",
+       "provisionalBasis": null,
+       "description": "The Avengers' final stand against Thanos. The end of the Infinity Saga.",
+       "connection": "Also leads into Spider-Man: Far From Home",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-04-26",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "181 min",
+       "runtimeMinutes": 181,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 10,
+       "id": "ffh",
+       "title": "Spider-Man: Far From Home",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "129 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Starts right where this one ends.",
+       "provisionalBasis": null,
+       "description": "Peter's school trip to Europe runs into Mysterio.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-07-02",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "129 min",
+       "runtimeMinutes": 129,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 11,
+       "id": "venom2",
+       "title": "Venom: Let There Be Carnage",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "Sony",
+        "97 min",
+        "Context",
+        "Extra context",
+        "Other universe"
+       ],
+       "universe": "Other universe",
+       "notOutYet": false,
+       "explanation": "Its end scene ties into this.",
+       "provisionalBasis": null,
+       "description": "Eddie and Venom face Carnage. Its end scene leads into No Way Home.",
+       "connection": null,
+       "watch": "Watch: Varies by service \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-10-01",
+       "type": "Movie",
+       "studioGroup": "ssu",
+       "runtimeDisplayed": "97 min",
+       "runtimeMinutes": 97,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nSpider-Man: No Way Home\n2021\nMovie\nYour goal\n\nWith his identity exposed, Peter asks Doctor Strange for help, and other universes spill in.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 11,
+      "displayedCards": 11,
+      "remainingTitles": 11,
+      "listMinutes": 1467,
+      "remainingMinutes": 1467,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Spider-Man.",
+     "screenshot": "screenshots/MW-68-1-full-context.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "nwh"
+  },
+  {
+   "id": "MW-69",
+   "category": "C: Recommendation modes and filtering",
+   "target": "The Avengers",
+   "requestedSettings": {
+    "level": "full",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "order",
+     "value": "rel"
+    },
+    {
+     "do": "record",
+     "label": "full context, release order"
+    },
+    {
+     "do": "order",
+     "value": "story"
+    },
+    {
+     "do": "record",
+     "label": "full context, story timeline"
+    }
+   ],
+   "states": [
+    {
+     "label": "full context, release order",
+     "settings": {
+      "level": "full",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-full",
+      "o-rel"
+     ],
+     "summary": "Full context. 5 essential and 0 for wider history, crossovers and references. In release order.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "5",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 5",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 10 hours",
+     "nextUp": "Iron Man (2008)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "im",
+       "title": "Iron Man",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2008",
+        "Movie",
+        "126 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Tony Stark, Nick Fury and S.H.I.E.L.D. all start here.",
+       "provisionalBasis": null,
+       "description": "Tony Stark builds a suit of armor and becomes Iron Man.",
+       "connection": "Also leads into Iron Man 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2008-05-02",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "126 min",
+       "runtimeMinutes": 126,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "ih",
+       "title": "The Incredible Hulk",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2008",
+        "Movie",
+        "112 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Bruce Banner's story before he joins the team.",
+       "provisionalBasis": null,
+       "description": "Bruce Banner on the run from General Ross.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2008-06-13",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "112 min",
+       "runtimeMinutes": 112,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "im2",
+       "title": "Iron Man 2",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2010",
+        "Movie",
+        "124 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Black Widow's first appearance, and more of Fury.",
+       "provisionalBasis": null,
+       "description": "Tony under pressure. Introduces Black Widow and War Machine.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2010-05-07",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "124 min",
+       "runtimeMinutes": 124,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "thor",
+       "title": "Thor",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "115 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Introduces Thor and Loki, the villain of this film.",
+       "provisionalBasis": null,
+       "description": "Thor is banished to Earth. Meet Loki, Odin and Asgard.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "cap",
+       "title": "Captain America: The First Avenger",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "124 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Steve's origin, and where the Tesseract comes from.",
+       "provisionalBasis": null,
+       "description": "Steve Rogers becomes the first Avenger in World War II. Meet Bucky, Peggy Carter and Hydra.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-07-22",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "124 min",
+       "runtimeMinutes": 124,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nThe Avengers\n2012\nMovie\nYour goal\n\nNick Fury brings the heroes together to stop Loki. First glimpse of Thanos.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 5,
+      "displayedCards": 5,
+      "remainingTitles": 5,
+      "listMinutes": 601,
+      "remainingMinutes": 601,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Iron Man.",
+     "screenshot": "screenshots/MW-69-1-full-context-release-order.png"
+    },
+    {
+     "label": "full context, story timeline",
+     "settings": {
+      "level": "full",
+      "order": "story",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-full",
+      "o-story"
+     ],
+     "summary": "Full context. 5 essential and 0 for wider history, crossovers and references. In story timeline order.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "5",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 5",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 10 hours",
+     "nextUp": "Captain America: The First Avenger (2011)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "cap",
+       "title": "Captain America: The First Avenger",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "124 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Steve's origin, and where the Tesseract comes from.",
+       "provisionalBasis": null,
+       "description": "Steve Rogers becomes the first Avenger in World War II. Meet Bucky, Peggy Carter and Hydra.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-07-22",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "124 min",
+       "runtimeMinutes": 124,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "im",
+       "title": "Iron Man",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2008",
+        "Movie",
+        "126 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Tony Stark, Nick Fury and S.H.I.E.L.D. all start here.",
+       "provisionalBasis": null,
+       "description": "Tony Stark builds a suit of armor and becomes Iron Man.",
+       "connection": "Also leads into Iron Man 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2008-05-02",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "126 min",
+       "runtimeMinutes": 126,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "im2",
+       "title": "Iron Man 2",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2010",
+        "Movie",
+        "124 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Black Widow's first appearance, and more of Fury.",
+       "provisionalBasis": null,
+       "description": "Tony under pressure. Introduces Black Widow and War Machine.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2010-05-07",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "124 min",
+       "runtimeMinutes": 124,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "ih",
+       "title": "The Incredible Hulk",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2008",
+        "Movie",
+        "112 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Bruce Banner's story before he joins the team.",
+       "provisionalBasis": null,
+       "description": "Bruce Banner on the run from General Ross.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2008-06-13",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "112 min",
+       "runtimeMinutes": 112,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "thor",
+       "title": "Thor",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "115 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Introduces Thor and Loki, the villain of this film.",
+       "provisionalBasis": null,
+       "description": "Thor is banished to Earth. Meet Loki, Odin and Asgard.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nThe Avengers\n2012\nMovie\nYour goal\n\nNick Fury brings the heroes together to stop Loki. First glimpse of Thanos.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 5,
+      "displayedCards": 5,
+      "remainingTitles": 5,
+      "listMinutes": 601,
+      "remainingMinutes": 601,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Captain America: The First Avenger.",
+     "screenshot": "screenshots/MW-69-2-full-context-story-timeline.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "av"
+  },
+  {
+   "id": "MW-70",
+   "category": "C: Recommendation modes and filtering",
+   "target": "Thunderbolts*",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "essentials, TV and specials on"
+    },
+    {
+     "do": "tv",
+     "value": false
+    },
+    {
+     "do": "record",
+     "label": "essentials, TV and specials off"
+    }
+   ],
+   "states": [
+    {
+     "label": "essentials, TV and specials on",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Thunderbolts*, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (8 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 6.7 hours",
+     "nextUp": "The Falcon and the Winter Soldier (2021)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "fws",
+       "title": "The Falcon and the Winter Soldier",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2021",
+        "Series",
+        "6 episodes",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Bucky and John Walker's stories continue.",
+       "provisionalBasis": null,
+       "description": "Sam and Bucky wrestle with who should carry Captain America's shield.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-03-19",
+       "type": "Series",
+       "studioGroup": "main",
+       "runtimeDisplayed": "6 episodes",
+       "runtimeMinutes": 270,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "bw",
+       "title": "Black Widow",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "134 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Yelena, Red Guardian and Valentina come from here.",
+       "provisionalBasis": null,
+       "description": "Natasha, on the run, reunites with her old \"family\", Yelena and Red Guardian.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-07-09",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nThunderbolts*\n2025\nMovie\nYour goal\n\nYelena, Bucky and a crew of antiheroes are forced to work together.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 404,
+      "remainingMinutes": 404,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: The Falcon and the Winter Soldier, episodes 1 to 5.",
+     "screenshot": "screenshots/MW-70-1-essentials-TV-and-specials-on.png"
+    },
+    {
+     "label": "essentials, TV and specials off",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": false,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Thunderbolts*, without extra viewing. In release order. Each card says why. Plus 3 background titles behind what your filters hide.",
+     "newcomerLine": "New to Marvel? See full context (6 titles)",
+     "provisionalBanner": "",
+     "warning": "Your filters hide 1 essential title: The Falcon and the Winter Soldier. Show everything",
+     "counter": {
+      "number": "4",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 4",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 10 hours",
+     "nextUp": "Captain America: The Winter Soldier (2014)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "ws",
+       "title": "Captain America: The Winter Soldier",
+       "classification": "Background",
+       "basis": null,
+       "metaTags": [
+        "2014",
+        "Movie",
+        "136 min",
+        "Background"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": null,
+       "provisionalBasis": null,
+       "description": "Steve uncovers a conspiracy inside S.H.I.E.L.D. Sam Wilson joins him.",
+       "connection": "Background for The Falcon and the Winter Soldier, Captain America: Civil War, Avengers: Endgame",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-04-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Background",
+       "basis": null,
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Background"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": null,
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Background for Black Widow, The Falcon and the Winter Soldier",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "eg",
+       "title": "Avengers: Endgame",
+       "classification": "Background",
+       "basis": null,
+       "metaTags": [
+        "2019",
+        "Movie",
+        "181 min",
+        "Background"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": null,
+       "provisionalBasis": null,
+       "description": "The Avengers' final stand against Thanos. The end of the Infinity Saga.",
+       "connection": "Background for The Falcon and the Winter Soldier",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-04-26",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "181 min",
+       "runtimeMinutes": 181,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "bw",
+       "title": "Black Widow",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "134 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Yelena, Red Guardian and Valentina come from here.",
+       "provisionalBasis": null,
+       "description": "Natasha, on the run, reunites with her old \"family\", Yelena and Red Guardian.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-07-09",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nThunderbolts*\n2025\nMovie\nYour goal\n\nYelena, Bucky and a crew of antiheroes are forced to work together.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 4,
+      "displayedCards": 4,
+      "remainingTitles": 4,
+      "listMinutes": 598,
+      "remainingMinutes": 598,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Captain America: The Winter Soldier.",
+     "screenshot": "screenshots/MW-70-2-essentials-TV-and-specials-off.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "thun"
+  },
+  {
+   "id": "MW-71",
+   "category": "D: Application functionality and data integrity",
+   "target": "Avengers: Infinity War",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "initial"
+    },
+    {
+     "do": "seenFirst",
+     "n": 2,
+     "type": "movie",
+     "markedIds": [
+      "av",
+      "gotg"
+     ]
+    },
+    {
+     "do": "hide",
+     "value": true
+    },
+    {
+     "do": "record",
+     "label": "after marking first two movies and hiding seen"
+    }
+   ],
+   "states": [
+    {
+     "label": "initial",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Avengers: Infinity War, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (14 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "9",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 9",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 20 hours",
+     "nextUp": "The Avengers (2012)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "av",
+       "title": "The Avengers",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2012",
+        "Movie",
+        "143 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "The first glimpse of Thanos, and the Tesseract.",
+       "provisionalBasis": null,
+       "description": "Nick Fury brings the heroes together to stop Loki. First glimpse of Thanos.",
+       "connection": "Also leads into Avengers: Age of Ultron",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2012-05-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "143 min",
+       "runtimeMinutes": 143,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "gotg",
+       "title": "Guardians of the Galaxy",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "121 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Thanos, Gamora and the Guardians, who are central here.",
+       "provisionalBasis": null,
+       "description": "Peter Quill and a band of outlaws protect an Infinity Stone. Meet Gamora and Nebula.",
+       "connection": "Also leads into Guardians of the Galaxy Vol. 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-08-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "121 min",
+       "runtimeMinutes": 121,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "aou",
+       "title": "Avengers: Age of Ultron",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2015",
+        "Movie",
+        "141 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Vision, Wanda and the Mind Stone.",
+       "provisionalBasis": null,
+       "description": "Tony's AI Ultron turns on the team. Wanda and Vision arrive.",
+       "connection": "Also leads into Captain America: Civil War, Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2015-05-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "141 min",
+       "runtimeMinutes": 141,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Where the Avengers stand when this starts comes from here.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Black Panther, Spider-Man: Homecoming",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Doctor Strange and the Time Stone.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": "Also leads into Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "gotg2",
+       "title": "Guardians of the Galaxy Vol. 2",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "136 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Gamora and Nebula's bond, and more of the Guardians.",
+       "provisionalBasis": null,
+       "description": "Quill meets his father. Gamora and Nebula face their past.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-05-05",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 7,
+       "id": "hc",
+       "title": "Spider-Man: Homecoming",
+       "classification": "Essential",
+       "basis": "Co-star",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "133 min",
+        "Essential",
+        "Co-star"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Peter's bond with Tony.",
+       "provisionalBasis": null,
+       "description": "Peter Parker juggles high school, Tony's mentoring and the Vulture.",
+       "connection": null,
+       "watch": "Watch: Disney+ or Netflix \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-07-07",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "133 min",
+       "runtimeMinutes": 133,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 8,
+       "id": "rag",
+       "title": "Thor: Ragnarok",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "130 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Picks up right after this one ends.",
+       "provisionalBasis": null,
+       "description": "Thor and Hulk fight their way off a junk planet to save Asgard.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-11-03",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "130 min",
+       "runtimeMinutes": 130,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 9,
+       "id": "bp",
+       "title": "Black Panther",
+       "classification": "Essential",
+       "basis": "Co-star",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "134 min",
+        "Essential",
+        "Co-star"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Wakanda becomes a key location.",
+       "provisionalBasis": null,
+       "description": "T'Challa becomes king of Wakanda. Meet Shuri and M'Baku.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-02-16",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nAvengers: Infinity War\n2018\nMovie\nYour goal\n\nThanos comes for every Infinity Stone.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 9,
+      "displayedCards": 9,
+      "remainingTitles": 9,
+      "listMinutes": 1200,
+      "remainingMinutes": 1200,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: The Avengers.",
+     "screenshot": "screenshots/MW-71-1-initial.png"
+    },
+    {
+     "label": "after marking first two movies and hiding seen",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": true,
+      "key": false,
+      "seen": [
+       "av",
+       "gotg"
+      ]
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Avengers: Infinity War, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (14 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "7",
+      "label": "left to watch, of 9 recommended"
+     },
+     "progress": {
+      "text": "Watched 2 of 9",
+      "barPercent": "22.2222%"
+     },
+     "timeLeftDisplayed": "About 16 hours",
+     "nextUp": "Avengers: Age of Ultron (2015)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 3,
+       "id": "aou",
+       "title": "Avengers: Age of Ultron",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2015",
+        "Movie",
+        "141 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Vision, Wanda and the Mind Stone.",
+       "provisionalBasis": null,
+       "description": "Tony's AI Ultron turns on the team. Wanda and Vision arrive.",
+       "connection": "Also leads into Captain America: Civil War, Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2015-05-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "141 min",
+       "runtimeMinutes": 141,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Where the Avengers stand when this starts comes from here.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Black Panther, Spider-Man: Homecoming",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Doctor Strange and the Time Stone.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": "Also leads into Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "gotg2",
+       "title": "Guardians of the Galaxy Vol. 2",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "136 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Gamora and Nebula's bond, and more of the Guardians.",
+       "provisionalBasis": null,
+       "description": "Quill meets his father. Gamora and Nebula face their past.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-05-05",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 7,
+       "id": "hc",
+       "title": "Spider-Man: Homecoming",
+       "classification": "Essential",
+       "basis": "Co-star",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "133 min",
+        "Essential",
+        "Co-star"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Peter's bond with Tony.",
+       "provisionalBasis": null,
+       "description": "Peter Parker juggles high school, Tony's mentoring and the Vulture.",
+       "connection": null,
+       "watch": "Watch: Disney+ or Netflix \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-07-07",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "133 min",
+       "runtimeMinutes": 133,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 8,
+       "id": "rag",
+       "title": "Thor: Ragnarok",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "130 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Picks up right after this one ends.",
+       "provisionalBasis": null,
+       "description": "Thor and Hulk fight their way off a junk planet to save Asgard.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-11-03",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "130 min",
+       "runtimeMinutes": 130,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 9,
+       "id": "bp",
+       "title": "Black Panther",
+       "classification": "Essential",
+       "basis": "Co-star",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "134 min",
+        "Essential",
+        "Co-star"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Wakanda becomes a key location.",
+       "provisionalBasis": null,
+       "description": "T'Challa becomes king of Wakanda. Meet Shuri and M'Baku.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-02-16",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nAvengers: Infinity War\n2018\nMovie\nYour goal\n\nThanos comes for every Infinity Stone.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 9,
+      "displayedCards": 7,
+      "remainingTitles": 7,
+      "listMinutes": 1200,
+      "remainingMinutes": 936,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Avengers: Age of Ultron.",
+     "screenshot": "screenshots/MW-71-2-after-marking-first-two-movies-and-hiding-seen.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "iw"
+  },
+  {
+   "id": "MW-72",
+   "category": "D: Application functionality and data integrity",
+   "target": "Avengers: Endgame",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "initial essentials"
+    },
+    {
+     "do": "seenTitle",
+     "title": "Avengers: Infinity War",
+     "markedId": "iw"
+    },
+    {
+     "do": "hide",
+     "value": true
+    },
+    {
+     "do": "record",
+     "label": "essentials, Infinity War seen, hide on"
+    },
+    {
+     "do": "level",
+     "value": "crash"
+    },
+    {
+     "do": "record",
+     "label": "crash course"
+    },
+    {
+     "do": "level",
+     "value": "full"
+    },
+    {
+     "do": "record",
+     "label": "full context"
+    },
+    {
+     "do": "level",
+     "value": "ess"
+    },
+    {
+     "do": "record",
+     "label": "back to essentials"
+    }
+   ],
+   "states": [
+    {
+     "label": "initial essentials",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Avengers: Endgame, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (19 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "6",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 6",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 14 hours",
+     "nextUp": "The Avengers (2012)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "av",
+       "title": "The Avengers",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2012",
+        "Movie",
+        "143 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "A few big scenes lean on this film.",
+       "provisionalBasis": null,
+       "description": "Nick Fury brings the heroes together to stop Loki. First glimpse of Thanos.",
+       "connection": "Also leads into Avengers: Infinity War, Captain Marvel, Avengers: Age of Ultron",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2012-05-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "143 min",
+       "runtimeMinutes": 143,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "aou",
+       "title": "Avengers: Age of Ultron",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2015",
+        "Movie",
+        "141 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "Tony's AI Ultron turns on the team. Wanda and Vision arrive.",
+       "connection": "Also leads into Avengers: Infinity War, Captain America: Civil War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2015-05-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "141 min",
+       "runtimeMinutes": 141,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Avengers: Infinity War, Ant-Man and the Wasp",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "iw",
+       "title": "Avengers: Infinity War",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "149 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "This picks up right after Infinity War.",
+       "provisionalBasis": null,
+       "description": "Thanos comes for every Infinity Stone.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-04-27",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "149 min",
+       "runtimeMinutes": 149,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "aw",
+       "title": "Ant-Man and the Wasp",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "118 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Its mid-credits scene leads straight into this.",
+       "provisionalBasis": null,
+       "description": "Scott and Hope search the Quantum Realm for Janet. Meet Ghost.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-07-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "118 min",
+       "runtimeMinutes": 118,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "cm",
+       "title": "Captain Marvel",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "123 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Carol Danvers is introduced here.",
+       "provisionalBasis": null,
+       "description": "Carol Danvers in the 1990s, with a young Nick Fury and the shape-shifting Skrulls.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-03-08",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "123 min",
+       "runtimeMinutes": 123,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nAvengers: Endgame\n2019\nMovie\nYour goal\n\nThe Avengers' final stand against Thanos. The end of the Infinity Saga.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 6,
+      "displayedCards": 6,
+      "remainingTitles": 6,
+      "listMinutes": 821,
+      "remainingMinutes": 821,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: The Avengers.",
+     "screenshot": "screenshots/MW-72-1-initial-essentials.png"
+    },
+    {
+     "label": "essentials, Infinity War seen, hide on",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": true,
+      "key": false,
+      "seen": [
+       "iw"
+      ]
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Avengers: Endgame, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (19 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "5",
+      "label": "left to watch, of 6 recommended"
+     },
+     "progress": {
+      "text": "Watched 1 of 6",
+      "barPercent": "16.6667%"
+     },
+     "timeLeftDisplayed": "About 11 hours",
+     "nextUp": "The Avengers (2012)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "av",
+       "title": "The Avengers",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2012",
+        "Movie",
+        "143 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "A few big scenes lean on this film.",
+       "provisionalBasis": null,
+       "description": "Nick Fury brings the heroes together to stop Loki. First glimpse of Thanos.",
+       "connection": "Also leads into Avengers: Infinity War, Captain Marvel, Avengers: Age of Ultron",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2012-05-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "143 min",
+       "runtimeMinutes": 143,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "aou",
+       "title": "Avengers: Age of Ultron",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2015",
+        "Movie",
+        "141 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "Tony's AI Ultron turns on the team. Wanda and Vision arrive.",
+       "connection": "Also leads into Avengers: Infinity War, Captain America: Civil War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2015-05-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "141 min",
+       "runtimeMinutes": 141,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Avengers: Infinity War, Ant-Man and the Wasp",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "aw",
+       "title": "Ant-Man and the Wasp",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "118 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Its mid-credits scene leads straight into this.",
+       "provisionalBasis": null,
+       "description": "Scott and Hope search the Quantum Realm for Janet. Meet Ghost.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-07-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "118 min",
+       "runtimeMinutes": 118,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "cm",
+       "title": "Captain Marvel",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "123 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Carol Danvers is introduced here.",
+       "provisionalBasis": null,
+       "description": "Carol Danvers in the 1990s, with a young Nick Fury and the shape-shifting Skrulls.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-03-08",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "123 min",
+       "runtimeMinutes": 123,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nAvengers: Endgame\n2019\nMovie\nYour goal\n\nThe Avengers' final stand against Thanos. The end of the Infinity Saga.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 6,
+      "displayedCards": 5,
+      "remainingTitles": 5,
+      "listMinutes": 821,
+      "remainingMinutes": 672,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: The Avengers.",
+     "screenshot": "screenshots/MW-72-2-essentials-Infinity-War-seen-hide-on.png"
+    },
+    {
+     "label": "crash course",
+     "settings": {
+      "level": "crash",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": true,
+      "key": false,
+      "seen": [
+       "iw"
+      ]
+     },
+     "pressed": [
+      "m-crash",
+      "o-rel"
+     ],
+     "summary": "Crash course. The fewest titles you need to follow Avengers: Endgame, in release order.",
+     "newcomerLine": "New to Marvel? See full context (19 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "0",
+      "label": "left to watch, of 1 recommended"
+     },
+     "progress": {
+      "text": "Watched 1 of 1",
+      "barPercent": "100%"
+     },
+     "timeLeftDisplayed": "Nothing left. You are ready.",
+     "nextUp": "Avengers: Endgame",
+     "emptyState": "You have seen everything on this list. Enjoy the main event.",
+     "cards": [],
+     "goalCard": "\u2605\nAvengers: Endgame\n2019\nMovie\nYour goal\n\nThe Avengers' final stand against Thanos. The end of the Infinity Saga.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 0,
+      "remainingTitles": 0,
+      "listMinutes": 149,
+      "remainingMinutes": 0,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Nothing left to plan.",
+     "screenshot": "screenshots/MW-72-3-crash-course.png"
+    },
+    {
+     "label": "full context",
+     "settings": {
+      "level": "full",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": true,
+      "key": false,
+      "seen": [
+       "iw"
+      ]
+     },
+     "pressed": [
+      "m-full",
+      "o-rel"
+     ],
+     "summary": "Full context. 6 essential and 13 for wider history, crossovers and references. In release order.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "18",
+      "label": "left to watch, of 19 recommended"
+     },
+     "progress": {
+      "text": "Watched 1 of 19",
+      "barPercent": "5.26316%"
+     },
+     "timeLeftDisplayed": "About 38 hours",
+     "nextUp": "Iron Man (2008)",
+     "emptyState": "This is the wide view. Short on time? Essentials cuts it to 6 titles. Switch to essentials",
+     "cards": [
+      {
+       "position": 1,
+       "id": "im",
+       "title": "Iron Man",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2008",
+        "Movie",
+        "126 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up The Avengers.",
+       "provisionalBasis": null,
+       "description": "Tony Stark builds a suit of armor and becomes Iron Man.",
+       "connection": "Also leads into The Avengers, Iron Man 3",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2008-05-02",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "126 min",
+       "runtimeMinutes": 126,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "thor",
+       "title": "Thor",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "115 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up The Avengers.",
+       "provisionalBasis": null,
+       "description": "Thor is banished to Earth. Meet Loki, Odin and Asgard.",
+       "connection": "Also leads into The Avengers, Thor: The Dark World, Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "cap",
+       "title": "Captain America: The First Avenger",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "124 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up The Avengers.",
+       "provisionalBasis": null,
+       "description": "Steve Rogers becomes the first Avenger in World War II. Meet Bucky, Peggy Carter and Hydra.",
+       "connection": "Also leads into The Avengers, Captain America: The Winter Soldier",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-07-22",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "124 min",
+       "runtimeMinutes": 124,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "av",
+       "title": "The Avengers",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2012",
+        "Movie",
+        "143 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "A few big scenes lean on this film.",
+       "provisionalBasis": null,
+       "description": "Nick Fury brings the heroes together to stop Loki. First glimpse of Thanos.",
+       "connection": "Also leads into Avengers: Infinity War, Captain Marvel, Avengers: Age of Ultron and 3 more",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2012-05-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "143 min",
+       "runtimeMinutes": 143,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "im3",
+       "title": "Iron Man 3",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2013",
+        "Movie",
+        "130 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Tony and Pepper's life together.",
+       "provisionalBasis": null,
+       "description": "Tony struggles after the Battle of New York and faces the Mandarin.",
+       "connection": "Also leads into Avengers: Age of Ultron",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2013-05-03",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "130 min",
+       "runtimeMinutes": 130,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "td",
+       "title": "Thor: The Dark World",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2013",
+        "Movie",
+        "112 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "A few scenes lean on this film.",
+       "provisionalBasis": null,
+       "description": "Thor and Loki against the Dark Elves and the Aether, an Infinity Stone.",
+       "connection": "Also leads into Avengers: Infinity War, Avengers: Age of Ultron, Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2013-11-08",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "112 min",
+       "runtimeMinutes": 112,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 7,
+       "id": "ws",
+       "title": "Captain America: The Winter Soldier",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "136 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Steve and Bucky's story.",
+       "provisionalBasis": null,
+       "description": "Steve uncovers a conspiracy inside S.H.I.E.L.D. Sam Wilson joins him.",
+       "connection": "Also leads into Avengers: Age of Ultron, Captain America: Civil War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-04-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 8,
+       "id": "gotg",
+       "title": "Guardians of the Galaxy",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2014",
+        "Movie",
+        "121 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "A few scenes lean on this film.",
+       "provisionalBasis": null,
+       "description": "Peter Quill and a band of outlaws protect an Infinity Stone. Meet Gamora and Nebula.",
+       "connection": "Also leads into Avengers: Infinity War, Guardians of the Galaxy Vol. 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2014-08-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "121 min",
+       "runtimeMinutes": 121,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 9,
+       "id": "aou",
+       "title": "Avengers: Age of Ultron",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2015",
+        "Movie",
+        "141 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "Tony's AI Ultron turns on the team. Wanda and Vision arrive.",
+       "connection": "Also leads into Avengers: Infinity War, Captain America: Civil War, Thor: Ragnarok and 1 more",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2015-05-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "141 min",
+       "runtimeMinutes": 141,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 10,
+       "id": "antman",
+       "title": "Ant-Man",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2015",
+        "Movie",
+        "117 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Ant-Man and the Wasp.",
+       "provisionalBasis": null,
+       "description": "Scott Lang takes on the shrinking suit. Introduces the Quantum Realm.",
+       "connection": "Also leads into Ant-Man and the Wasp, Captain America: Civil War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2015-07-17",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "117 min",
+       "runtimeMinutes": 117,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 11,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Avengers: Infinity War, Ant-Man and the Wasp, Spider-Man: Homecoming and 1 more",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 12,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Avengers: Infinity War.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": "Also leads into Avengers: Infinity War, Thor: Ragnarok",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 13,
+       "id": "gotg2",
+       "title": "Guardians of the Galaxy Vol. 2",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "136 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Nebula and the Guardians' story.",
+       "provisionalBasis": null,
+       "description": "Quill meets his father. Gamora and Nebula face their past.",
+       "connection": "Also leads into Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-05-05",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "136 min",
+       "runtimeMinutes": 136,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 14,
+       "id": "hc",
+       "title": "Spider-Man: Homecoming",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "133 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Peter's bond with Tony.",
+       "provisionalBasis": null,
+       "description": "Peter Parker juggles high school, Tony's mentoring and the Vulture.",
+       "connection": "Also leads into Avengers: Infinity War",
+       "watch": "Watch: Disney+ or Netflix \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-07-07",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "133 min",
+       "runtimeMinutes": 133,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 15,
+       "id": "rag",
+       "title": "Thor: Ragnarok",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2017",
+        "Movie",
+        "130 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Avengers: Infinity War.",
+       "provisionalBasis": null,
+       "description": "Thor and Hulk fight their way off a junk planet to save Asgard.",
+       "connection": "Also leads into Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2017-11-03",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "130 min",
+       "runtimeMinutes": 130,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 16,
+       "id": "bp",
+       "title": "Black Panther",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "134 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Wakanda and T'Challa.",
+       "provisionalBasis": null,
+       "description": "T'Challa becomes king of Wakanda. Meet Shuri and M'Baku.",
+       "connection": "Also leads into Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-02-16",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 18,
+       "id": "aw",
+       "title": "Ant-Man and the Wasp",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "118 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Its mid-credits scene leads straight into this.",
+       "provisionalBasis": null,
+       "description": "Scott and Hope search the Quantum Realm for Janet. Meet Ghost.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-07-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "118 min",
+       "runtimeMinutes": 118,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 19,
+       "id": "cm",
+       "title": "Captain Marvel",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "123 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Carol Danvers is introduced here.",
+       "provisionalBasis": null,
+       "description": "Carol Danvers in the 1990s, with a young Nick Fury and the shape-shifting Skrulls.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-03-08",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "123 min",
+       "runtimeMinutes": 123,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nAvengers: Endgame\n2019\nMovie\nYour goal\n\nThe Avengers' final stand against Thanos. The end of the Infinity Saga.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 19,
+      "displayedCards": 18,
+      "remainingTitles": 18,
+      "listMinutes": 2450,
+      "remainingMinutes": 2301,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Iron Man.",
+     "screenshot": "screenshots/MW-72-4-full-context.png"
+    },
+    {
+     "label": "back to essentials",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": true,
+      "key": false,
+      "seen": [
+       "iw"
+      ]
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Avengers: Endgame, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (19 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "5",
+      "label": "left to watch, of 6 recommended"
+     },
+     "progress": {
+      "text": "Watched 1 of 6",
+      "barPercent": "16.6667%"
+     },
+     "timeLeftDisplayed": "About 11 hours",
+     "nextUp": "The Avengers (2012)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "av",
+       "title": "The Avengers",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2012",
+        "Movie",
+        "143 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "A few big scenes lean on this film.",
+       "provisionalBasis": null,
+       "description": "Nick Fury brings the heroes together to stop Loki. First glimpse of Thanos.",
+       "connection": "Also leads into Avengers: Infinity War, Captain Marvel, Avengers: Age of Ultron",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2012-05-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "143 min",
+       "runtimeMinutes": 143,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "aou",
+       "title": "Avengers: Age of Ultron",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2015",
+        "Movie",
+        "141 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "Tony's AI Ultron turns on the team. Wanda and Vision arrive.",
+       "connection": "Also leads into Avengers: Infinity War, Captain America: Civil War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2015-05-01",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "141 min",
+       "runtimeMinutes": 141,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "cw",
+       "title": "Captain America: Civil War",
+       "classification": "Essential",
+       "basis": "Lead character",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "147 min",
+        "Essential",
+        "Lead character"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "An earlier The Avengers story.",
+       "provisionalBasis": null,
+       "description": "The Avengers split over government control. Black Panther and Spider-Man debut.",
+       "connection": "Also leads into Avengers: Infinity War, Ant-Man and the Wasp",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "147 min",
+       "runtimeMinutes": 147,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "aw",
+       "title": "Ant-Man and the Wasp",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "118 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Its mid-credits scene leads straight into this.",
+       "provisionalBasis": null,
+       "description": "Scott and Hope search the Quantum Realm for Janet. Meet Ghost.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-07-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "118 min",
+       "runtimeMinutes": 118,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 6,
+       "id": "cm",
+       "title": "Captain Marvel",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2019",
+        "Movie",
+        "123 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Carol Danvers is introduced here.",
+       "provisionalBasis": null,
+       "description": "Carol Danvers in the 1990s, with a young Nick Fury and the shape-shifting Skrulls.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2019-03-08",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "123 min",
+       "runtimeMinutes": 123,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nAvengers: Endgame\n2019\nMovie\nYour goal\n\nThe Avengers' final stand against Thanos. The end of the Infinity Saga.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 6,
+      "displayedCards": 5,
+      "remainingTitles": 5,
+      "listMinutes": 821,
+      "remainingMinutes": 672,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: The Avengers.",
+     "screenshot": "screenshots/MW-72-5-back-to-essentials.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "eg"
+  },
+  {
+   "id": "MW-73",
+   "category": "D: Application functionality and data integrity",
+   "target": "Doctor Strange in the Multiverse of Madness",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "key episodes off"
+    },
+    {
+     "do": "key",
+     "value": true
+    },
+    {
+     "do": "record",
+     "label": "key episodes on"
+    },
+    {
+     "do": "key",
+     "value": false
+    },
+    {
+     "do": "record",
+     "label": "key episodes off again"
+    }
+   ],
+   "states": [
+    {
+     "label": "key episodes off",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Doctor Strange in the Multiverse of Madness, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (16 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "4",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 4",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 14 hours",
+     "nextUp": "Doctor Strange (2016)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Strange's own story continues.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": "Also leads into Spider-Man: No Way Home, Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "iw",
+       "title": "Avengers: Infinity War",
+       "classification": "Essential",
+       "basis": "Recent arc",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "149 min",
+        "Essential",
+        "Recent arc"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Where Doctor Strange has been since their own last story.",
+       "provisionalBasis": null,
+       "description": "Thanos comes for every Infinity Stone.",
+       "connection": "Also leads into WandaVision",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-04-27",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "149 min",
+       "runtimeMinutes": 149,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "wv",
+       "title": "WandaVision",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Series",
+        "9 episodes",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Wanda's story continues straight from this show.",
+       "provisionalBasis": null,
+       "description": "Wanda and Vision live a strange sitcom life in a small town.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-01-15",
+       "type": "Series",
+       "studioGroup": "main",
+       "runtimeDisplayed": "9 episodes",
+       "runtimeMinutes": 405,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "nwh",
+       "title": "Spider-Man: No Way Home",
+       "classification": "Essential",
+       "basis": "Recent arc",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "148 min",
+        "Essential",
+        "Recent arc"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Strange's last adventure, and the multiverse trouble it starts.",
+       "provisionalBasis": null,
+       "description": "With his identity exposed, Peter asks Doctor Strange for help, and other universes spill in.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-12-17",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "148 min",
+       "runtimeMinutes": 148,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nDoctor Strange in the Multiverse of Madness\n2022\nMovie\nYour goal\n\nStrange protects America Chavez, a girl who travels between universes.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 4,
+      "displayedCards": 4,
+      "remainingTitles": 4,
+      "listMinutes": 817,
+      "remainingMinutes": 817,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Doctor Strange.",
+     "screenshot": "screenshots/MW-73-1-key-episodes-off.png"
+    },
+    {
+     "label": "key episodes on",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": true,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Doctor Strange in the Multiverse of Madness, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (16 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "4",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 4",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 14 hours",
+     "nextUp": "Doctor Strange (2016)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Strange's own story continues.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": "Also leads into Spider-Man: No Way Home, Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "iw",
+       "title": "Avengers: Infinity War",
+       "classification": "Essential",
+       "basis": "Recent arc",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "149 min",
+        "Essential",
+        "Recent arc"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Where Doctor Strange has been since their own last story.",
+       "provisionalBasis": null,
+       "description": "Thanos comes for every Infinity Stone.",
+       "connection": "Also leads into WandaVision",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-04-27",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "149 min",
+       "runtimeMinutes": 149,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "wv",
+       "title": "WandaVision",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Series",
+        "9 episodes",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Wanda's story continues straight from this show.",
+       "provisionalBasis": null,
+       "description": "Wanda and Vision live a strange sitcom life in a small town.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-01-15",
+       "type": "Series",
+       "studioGroup": "main",
+       "runtimeDisplayed": "9 episodes",
+       "runtimeMinutes": 405,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "nwh",
+       "title": "Spider-Man: No Way Home",
+       "classification": "Essential",
+       "basis": "Recent arc",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "148 min",
+        "Essential",
+        "Recent arc"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Strange's last adventure, and the multiverse trouble it starts.",
+       "provisionalBasis": null,
+       "description": "With his identity exposed, Peter asks Doctor Strange for help, and other universes spill in.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-12-17",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "148 min",
+       "runtimeMinutes": 148,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nDoctor Strange in the Multiverse of Madness\n2022\nMovie\nYour goal\n\nStrange protects America Chavez, a girl who travels between universes.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 4,
+      "displayedCards": 4,
+      "remainingTitles": 4,
+      "listMinutes": 817,
+      "remainingMinutes": 817,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Doctor Strange.",
+     "screenshot": "screenshots/MW-73-2-key-episodes-on.png"
+    },
+    {
+     "label": "key episodes off again",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Doctor Strange in the Multiverse of Madness, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (16 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "4",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 4",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 14 hours",
+     "nextUp": "Doctor Strange (2016)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "ds",
+       "title": "Doctor Strange",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2016",
+        "Movie",
+        "115 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Strange's own story continues.",
+       "provisionalBasis": null,
+       "description": "A surgeon learns magic. Introduces the Time Stone and the multiverse.",
+       "connection": "Also leads into Spider-Man: No Way Home, Avengers: Infinity War",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2016-11-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "iw",
+       "title": "Avengers: Infinity War",
+       "classification": "Essential",
+       "basis": "Recent arc",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "149 min",
+        "Essential",
+        "Recent arc"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Where Doctor Strange has been since their own last story.",
+       "provisionalBasis": null,
+       "description": "Thanos comes for every Infinity Stone.",
+       "connection": "Also leads into WandaVision",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-04-27",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "149 min",
+       "runtimeMinutes": 149,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "wv",
+       "title": "WandaVision",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2021",
+        "Series",
+        "9 episodes",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Wanda's story continues straight from this show.",
+       "provisionalBasis": null,
+       "description": "Wanda and Vision live a strange sitcom life in a small town.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-01-15",
+       "type": "Series",
+       "studioGroup": "main",
+       "runtimeDisplayed": "9 episodes",
+       "runtimeMinutes": 405,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "nwh",
+       "title": "Spider-Man: No Way Home",
+       "classification": "Essential",
+       "basis": "Recent arc",
+       "metaTags": [
+        "2021",
+        "Movie",
+        "148 min",
+        "Essential",
+        "Recent arc"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Strange's last adventure, and the multiverse trouble it starts.",
+       "provisionalBasis": null,
+       "description": "With his identity exposed, Peter asks Doctor Strange for help, and other universes spill in.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2021-12-17",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "148 min",
+       "runtimeMinutes": 148,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nDoctor Strange in the Multiverse of Madness\n2022\nMovie\nYour goal\n\nStrange protects America Chavez, a girl who travels between universes.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 4,
+      "displayedCards": 4,
+      "remainingTitles": 4,
+      "listMinutes": 817,
+      "remainingMinutes": 817,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Doctor Strange.",
+     "screenshot": "screenshots/MW-73-3-key-episodes-off-again.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "mom"
+  },
+  {
+   "id": "MW-74",
+   "category": "D: Application functionality and data integrity",
+   "target": "Ironheart",
+   "requestedSettings": {
+    "level": "ess",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "level",
+     "value": "crash"
+    },
+    {
+     "do": "record",
+     "label": "crash course"
+    },
+    {
+     "do": "level",
+     "value": "ess"
+    },
+    {
+     "do": "record",
+     "label": "essentials"
+    },
+    {
+     "do": "level",
+     "value": "full"
+    },
+    {
+     "do": "record",
+     "label": "full context"
+    }
+   ],
+   "states": [
+    {
+     "label": "crash course",
+     "settings": {
+      "level": "crash",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-crash",
+      "o-rel"
+     ],
+     "summary": "Crash course. The fewest titles you need to follow Ironheart, in release order.",
+     "newcomerLine": "New to Marvel? See full context (2 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 2.7 hours",
+     "nextUp": "Black Panther: Wakanda Forever (2022)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "wf",
+       "title": "Black Panther: Wakanda Forever",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2022",
+        "Movie",
+        "161 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Riri Williams is introduced here.",
+       "provisionalBasis": null,
+       "description": "Wakanda faces a new world power, Namor and Talokan.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2022-11-11",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "161 min",
+       "runtimeMinutes": 161,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nIronheart\n2025\nSeries\nYour goal\n\nRiri Williams builds her own armor in Chicago.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 161,
+      "remainingMinutes": 161,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Black Panther: Wakanda Forever.",
+     "screenshot": "screenshots/MW-74-1-crash-course.png"
+    },
+    {
+     "label": "essentials",
+     "settings": {
+      "level": "ess",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-ess",
+      "o-rel"
+     ],
+     "summary": "Essentials. The story, the characters and what is at stake for Ironheart, without extra viewing. In release order. Each card says why.",
+     "newcomerLine": "New to Marvel? See full context (2 titles)",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "1",
+      "label": "title to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 1",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 2.7 hours",
+     "nextUp": "Black Panther: Wakanda Forever (2022)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "wf",
+       "title": "Black Panther: Wakanda Forever",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2022",
+        "Movie",
+        "161 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Riri Williams is introduced here.",
+       "provisionalBasis": null,
+       "description": "Wakanda faces a new world power, Namor and Talokan.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2022-11-11",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "161 min",
+       "runtimeMinutes": 161,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nIronheart\n2025\nSeries\nYour goal\n\nRiri Williams builds her own armor in Chicago.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 1,
+      "displayedCards": 1,
+      "remainingTitles": 1,
+      "listMinutes": 161,
+      "remainingMinutes": 161,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Black Panther: Wakanda Forever.",
+     "screenshot": "screenshots/MW-74-2-essentials.png"
+    },
+    {
+     "label": "full context",
+     "settings": {
+      "level": "full",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-full",
+      "o-rel"
+     ],
+     "summary": "Full context. 1 essential and 1 for wider history, crossovers and references. In release order.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "2",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 2",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 4.9 hours",
+     "nextUp": "Black Panther (2018)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "bp",
+       "title": "Black Panther",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2018",
+        "Movie",
+        "134 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up Black Panther: Wakanda Forever.",
+       "provisionalBasis": null,
+       "description": "T'Challa becomes king of Wakanda. Meet Shuri and M'Baku.",
+       "connection": "Also leads into Black Panther: Wakanda Forever",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2018-02-16",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "134 min",
+       "runtimeMinutes": 134,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "wf",
+       "title": "Black Panther: Wakanda Forever",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2022",
+        "Movie",
+        "161 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Riri Williams is introduced here.",
+       "provisionalBasis": null,
+       "description": "Wakanda faces a new world power, Namor and Talokan.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2022-11-11",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "161 min",
+       "runtimeMinutes": 161,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nIronheart\n2025\nSeries\nYour goal\n\nRiri Williams builds her own armor in Chicago.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 2,
+      "displayedCards": 2,
+      "remainingTitles": 2,
+      "listMinutes": 295,
+      "remainingMinutes": 295,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Black Panther.",
+     "screenshot": "screenshots/MW-74-3-full-context.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "ironheart"
+  },
+  {
+   "id": "MW-75",
+   "category": "E: Spoiler prevention",
+   "target": "Captain America: The Winter Soldier",
+   "requestedSettings": {
+    "level": "full",
+    "order": "rel",
+    "tv": true,
+    "ext": true,
+    "hide": false,
+    "key": false,
+    "seen": []
+   },
+   "actions": [
+    {
+     "do": "record",
+     "label": "full context"
+    }
+   ],
+   "states": [
+    {
+     "label": "full context",
+     "settings": {
+      "level": "full",
+      "order": "rel",
+      "tv": true,
+      "ext": true,
+      "hide": false,
+      "key": false,
+      "seen": []
+     },
+     "pressed": [
+      "m-full",
+      "o-rel"
+     ],
+     "summary": "Full context. 2 essential and 3 for wider history, crossovers and references. In release order.",
+     "newcomerLine": "",
+     "provisionalBanner": "",
+     "warning": "",
+     "counter": {
+      "number": "5",
+      "label": "titles to watch first"
+     },
+     "progress": {
+      "text": "Watched 0 of 5",
+      "barPercent": "0%"
+     },
+     "timeLeftDisplayed": "About 11 hours",
+     "nextUp": "Iron Man (2008)",
+     "emptyState": null,
+     "cards": [
+      {
+       "position": 1,
+       "id": "im",
+       "title": "Iron Man",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2008",
+        "Movie",
+        "126 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up The Avengers.",
+       "provisionalBasis": null,
+       "description": "Tony Stark builds a suit of armor and becomes Iron Man.",
+       "connection": "Also leads into The Avengers, Iron Man 2",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2008-05-02",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "126 min",
+       "runtimeMinutes": 126,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 2,
+       "id": "im2",
+       "title": "Iron Man 2",
+       "classification": "Context",
+       "basis": "Extra context",
+       "metaTags": [
+        "2010",
+        "Movie",
+        "124 min",
+        "Context",
+        "Extra context"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Black Widow's first appearance.",
+       "provisionalBasis": null,
+       "description": "Tony under pressure. Introduces Black Widow and War Machine.",
+       "connection": "Also leads into The Avengers",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2010-05-07",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "124 min",
+       "runtimeMinutes": 124,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 3,
+       "id": "thor",
+       "title": "Thor",
+       "classification": "Context",
+       "basis": "Sets up an essential",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "115 min",
+        "Context",
+        "Sets up an essential"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Sets up The Avengers.",
+       "provisionalBasis": null,
+       "description": "Thor is banished to Earth. Meet Loki, Odin and Asgard.",
+       "connection": "Also leads into The Avengers",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-05-06",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "115 min",
+       "runtimeMinutes": 115,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 4,
+       "id": "cap",
+       "title": "Captain America: The First Avenger",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2011",
+        "Movie",
+        "124 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Steve's past with Bucky, Peggy and Hydra comes back in a big way.",
+       "provisionalBasis": null,
+       "description": "Steve Rogers becomes the first Avenger in World War II. Meet Bucky, Peggy Carter and Hydra.",
+       "connection": "Also leads into The Avengers",
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2011-07-22",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "124 min",
+       "runtimeMinutes": 124,
+       "keyEpisodesAvailable": false
+      },
+      {
+       "position": 5,
+       "id": "av",
+       "title": "The Avengers",
+       "classification": "Essential",
+       "basis": "Story link",
+       "metaTags": [
+        "2012",
+        "Movie",
+        "143 min",
+        "Essential",
+        "Story link"
+       ],
+       "universe": "Main timeline",
+       "notOutYet": false,
+       "explanation": "Steve and Natasha team up after this, working for S.H.I.E.L.D.",
+       "provisionalBasis": null,
+       "description": "Nick Fury brings the heroes together to stop Loki. First glimpse of Thanos.",
+       "connection": null,
+       "watch": "Watch: Disney+ \u00b7 other options",
+       "keyEpisodes": [],
+       "seen": false,
+       "releaseDate": "2012-05-04",
+       "type": "Movie",
+       "studioGroup": "main",
+       "runtimeDisplayed": "143 min",
+       "runtimeMinutes": 143,
+       "keyEpisodesAvailable": false
+      }
+     ],
+     "goalCard": "\u2605\nCaptain America: The Winter Soldier\n2014\nMovie\nYour goal\n\nSteve uncovers a conspiracy inside S.H.I.E.L.D. Sam Wilson joins him.\n\nWatch: Disney+ \u00b7 other options",
+     "totals": {
+      "listTitles": 5,
+      "displayedCards": 5,
+      "remainingTitles": 5,
+      "listMinutes": 632,
+      "remainingMinutes": 632,
+      "estimatedRuntimes": []
+     },
+     "dayPlanSummary": "Tonight: Iron Man.",
+     "screenshot": "screenshots/MW-75-1-full-context.png"
+    }
+   ],
+   "errors": [],
+   "unsupported": [],
+   "status": "Successfully executed",
+   "targetId": "ws"
+  }
+ ]
+}

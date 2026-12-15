@@ -7,10 +7,13 @@ window.claude={use:async name=>{
   const fire=col=>(subs[col]||[]).forEach(f=>f(snap(col)));
   if(name==='user')return {id:async()=>window.__UID||'me'};
   if(name==='db')return {
-    collection:col=>({onSnapshot:(f)=>{(subs[col]=subs[col]||[]).push(f);setTimeout(()=>f(snap(col)),10);return()=>{}}}),
+    // feedback is owner-read: like the live rules, a non-owner (__OWNER false) sees only their own doc
+    collection:col=>({onSnapshot:(f,err)=>{const sn=()=>col==='feedback'&&!window.__OWNER?{docs:snap(col).docs.filter(d=>d.id===(window.__UID||'me'))}:snap(col);(subs[col]=subs[col]||[]).push(()=>f(sn()));setTimeout(()=>f(sn()),10);return()=>{}}}),
     doc:path=>{const [col,id]=path.split('/');return {
+      get:async()=>{if(window.__DENY)throw new Error('denied');const v=(store[col]||{})[id];return {exists:v!==undefined,data:()=>v}},
       set:async v=>{if(window.__DENY)throw new Error('denied');(store[col]=store[col]||{})[id]=JSON.parse(JSON.stringify(v));window.__WRITES=(window.__WRITES||0)+1;fire(col)},
       delete:async()=>{delete (store[col]||{})[id];fire(col)}}}};
+  if(name==='downloads'&&window.__DL)return {save:async r=>{if(window.__DL==='decline')throw {code:'declined',message:'no'};window.__SAVED=(window.__SAVED||[]).concat([{filename:r.filename,size:r.data.length}]);return {status:'saved'}}};
   if(name==='sample'&&!window.__NO_SAMPLE){
     // A rule-based stand-in for Claude, for tests and the simulation only. It reads the question, calls the page's
     // real tools the way a model would, and answers in the JSON shape. It shows the plumbing works, not model quality.
