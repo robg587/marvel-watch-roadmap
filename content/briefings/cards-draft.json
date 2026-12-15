@@ -1,0 +1,101 @@
+{
+ "status": "DRAFT. Not reviewed. Not shown in the app. Each card needs two reviewers before use (FACT-CARDS-PLAN.md).",
+ "rules": "Original wording only. No quotes, no images. A card may reveal events of the titles it comes from, and says so. It reveals nothing about its target's own story.",
+ "targets": {
+  "thun": {
+   "title": "Thunderbolts*",
+   "replaces": ["bw", "fws", "aw", "hawk"],
+   "cards": [
+    {"id": "thun-01", "kind": "character", "need": "Who Yelena is",
+     "text": "Yelena Belova was taken as a child and trained in the Red Room, a secret Soviet program that turns girls into spies and killers. As a child she lived undercover in Ohio with Natasha Romanoff as her pretend sister, and the bond stayed real. In Black Widow the two of them free the other trained women from the Red Room's control.",
+     "from": ["bw"], "spoils": ["Black Widow"]},
+    {"id": "thun-02", "kind": "relationship", "need": "Yelena after losing Natasha",
+     "text": "Natasha dies during the events of Avengers: Endgame. Yelena is told that Clint Barton is to blame, and in Hawkeye she hunts him. By the end she learns that Natasha chose her own fate, and she lets Clint go.",
+     "from": ["eg", "bw", "hawk"], "spoils": ["Avengers: Endgame", "Black Widow (final scene)", "Hawkeye"]},
+    {"id": "thun-03", "kind": "character", "need": "Who Red Guardian is",
+     "text": "Alexei Shostakov is the Red Guardian, the Soviet answer to Captain America. He played Yelena's father in their cover family. When Black Widow starts he is in a Russian prison, still proud of glory days that were mostly exaggerated.",
+     "from": ["bw"], "spoils": ["Black Widow"]},
+    {"id": "thun-04", "kind": "character", "need": "Who Valentina is",
+     "text": "Valentina Allegra de Fontaine is a smooth, secretive official who recruits people with skills and no one to answer to. She first appears in The Falcon and the Winter Soldier, hiring John Walker. She is the one who points Yelena at Clint. In Black Panther: Wakanda Forever she is revealed as the director of the CIA.",
+     "from": ["fws", "bw", "wf"], "spoils": ["The Falcon and the Winter Soldier", "Black Widow (final scene)", "Black Panther: Wakanda Forever"]},
+    {"id": "thun-05", "kind": "character", "need": "Where Bucky stands",
+     "text": "Bucky Barnes spent decades as the Winter Soldier, a brainwashed Hydra assassin. After he was freed of that programming he fought beside the Avengers. In The Falcon and the Winter Soldier he is trying to make amends for what he did, and he backs Sam Wilson as the new Captain America.",
+     "from": ["ws", "cw", "fws"], "spoils": ["The Winter Soldier", "Civil War", "The Falcon and the Winter Soldier"]},
+    {"id": "thun-06", "kind": "character", "need": "Who John Walker is",
+     "text": "John Walker is a decorated soldier the government names as the new Captain America. He takes a version of the super-soldier serum, and in a rage he kills a man who had already given up, in public, with the shield. He loses the title, and Valentina then gives him a new suit and a new name, U.S. Agent.",
+     "from": ["fws"], "spoils": ["The Falcon and the Winter Soldier"]},
+    {"id": "thun-07", "kind": "character", "need": "Who Ghost is",
+     "text": "Ava Starr, called Ghost, was caught in a lab accident that left her body slipping in and out of solid matter. It lets her pass through walls, but it is painful and slowly killing her. She was used as an agent for hire. In Ant-Man and the Wasp she fights Scott and Hope while hunting for a cure, and by the end her pain is eased.",
+     "from": ["aw"], "spoils": ["Ant-Man and the Wasp"]},
+    {"id": "thun-08", "kind": "character", "need": "Who Taskmaster is",
+     "text": "Taskmaster can copy any fighting style after seeing it once. In Black Widow, Taskmaster turns out to be Antonia Dreykov, the daughter of the Red Room's leader, kept under his control. Natasha frees her at the end.",
+     "from": ["bw"], "spoils": ["Black Widow"]}
+   ],
+   "leftOut": []
+  },
+  "marvels": {
+   "title": "The Marvels",
+   "replaces": ["cm", "wv", "msm"],
+   "cards": [
+    {"id": "marvels-01", "kind": "character", "need": "Who Carol Danvers is",
+     "text": "Carol Danvers was an Air Force test pilot in the late 1980s. An experimental engine exploded and she absorbed its energy, becoming one of the most powerful beings in the universe. The alien Kree took her, wiped her memory and trained her as a soldier. In Captain Marvel, set in 1995, she gets her memories back and turns against the Kree.",
+     "from": ["cm"], "spoils": ["Captain Marvel"]},
+    {"id": "marvels-02", "kind": "event", "need": "Why Carol has been away",
+     "text": "At the end of Captain Marvel, Carol leaves Earth to help the Skrulls, shape-shifting refugees the Kree were hunting, find a new home. She spends most of the next decades in space and only comes back to Earth rarely, as in Avengers: Endgame.",
+     "from": ["cm", "eg"], "spoils": ["Captain Marvel", "Avengers: Endgame (small part)"]},
+    {"id": "marvels-03", "kind": "character", "need": "How Monica knows Carol",
+     "text": "Monica Rambeau is the daughter of Maria Rambeau, Carol's best friend and fellow pilot. In Captain Marvel she is a young girl who adores Carol.",
+     "from": ["cm"], "spoils": ["Captain Marvel"]},
+    {"id": "marvels-04", "kind": "event", "need": "What happened to Monica since",
+     "text": "Monica vanished in the Blip, when half of all life disappeared for five years. She came back to learn her mother had died of cancer while she was gone. In WandaVision, now an agent for S.W.O.R.D., she passes through the strange energy field around Westview several times, and it changes her. She can now see and absorb energy.",
+     "from": ["iw", "eg", "wv"], "spoils": ["Avengers: Infinity War", "Avengers: Endgame", "WandaVision"]},
+    {"id": "marvels-05", "kind": "character", "need": "Who Kamala Khan is",
+     "text": "Kamala Khan is a teenager from Jersey City and Captain Marvel's biggest fan. A bangle passed down in her family lets her make shapes out of solid light, linked to her family history. In Ms. Marvel she learns to use her powers and to be a hero in her own neighborhood.",
+     "from": ["msm"], "spoils": ["Ms. Marvel"]},
+    {"id": "marvels-06", "kind": "event", "need": "How Ms. Marvel ends",
+     "text": "In the very last scene of Ms. Marvel, Kamala's bangle glows, she vanishes from her bedroom, and Carol Danvers appears in her place.",
+     "from": ["msm"], "spoils": ["Ms. Marvel (final scene)"]},
+    {"id": "marvels-07", "kind": "character", "need": "Nick Fury's role",
+     "text": "Nick Fury met Carol in 1995, long before the Avengers, and she gave him a way to call her in an emergency. Since Spider-Man: Far From Home he has been working with the Skrulls from a station in space.",
+     "from": ["cm", "ffh"], "spoils": ["Captain Marvel", "Spider-Man: Far From Home (final scene)"]},
+    {"id": "marvels-08", "kind": "character", "need": "What Goose is",
+     "text": "Goose looks like an orange cat but is a Flerken, an alien that can open its mouth into tentacles and swallow things whole, including a powerful cosmic object. In Captain Marvel, Goose is the one who scratched Nick Fury's eye.",
+     "from": ["cm"], "spoils": ["Captain Marvel"]}
+   ],
+   "leftOut": []
+  },
+  "nwh": {
+   "title": "Spider-Man: No Way Home",
+   "replaces": ["hc", "ffh", "sm1", "sm2", "tasm2"],
+   "cards": [
+    {"id": "nwh-01", "kind": "character", "need": "Peter Parker so far",
+     "text": "Peter Parker is a high schooler in Queens who lives with his Aunt May. Tony Stark recruits him in Captain America: Civil War and becomes his mentor. After Tony's death in Avengers: Endgame, Peter struggles with being expected to fill Tony's shoes.",
+     "from": ["cw", "hc", "eg", "ffh"], "spoils": ["Captain America: Civil War", "Avengers: Endgame", "Spider-Man: Far From Home"]},
+    {"id": "nwh-02", "kind": "relationship", "need": "Ned and MJ",
+     "text": "Ned Leeds is Peter's best friend and helps him from behind a computer. MJ is a sharp, dry-humored classmate. Both know Peter is Spider-Man by the end of Far From Home, and Peter and MJ are a couple.",
+     "from": ["hc", "ffh"], "spoils": ["Spider-Man: Homecoming", "Spider-Man: Far From Home"]},
+    {"id": "nwh-03", "kind": "event", "need": "How Far From Home ends",
+     "text": "Quentin Beck, called Mysterio, posed as a hero using drones and illusions. Peter beats him, and Beck dies. In the final scene a doctored video from Beck goes public. It blames Spider-Man for the attack and reveals to the world that Spider-Man is Peter Parker.",
+     "from": ["ffh"], "spoils": ["Spider-Man: Far From Home (ending and final scene)"]},
+    {"id": "nwh-04", "kind": "concept", "need": "Doctor Strange and the multiverse",
+     "text": "Doctor Strange is a sorcerer who fought beside Peter against Thanos. His magic can open doorways across the world and bend reality, though big spells can go wrong. Earlier films have shown that other universes exist alongside ours.",
+     "from": ["ds", "iw", "eg"], "spoils": ["Doctor Strange", "Avengers: Infinity War"]},
+    {"id": "nwh-05", "kind": "character", "need": "Who the Green Goblin is",
+     "text": "In Spider-Man (2002), Norman Osborn is a scientist and businessman who tests a strength formula on himself. It splits his mind, creating a cruel second personality, the Green Goblin, who torments a different Peter Parker. He dies in their final fight.",
+     "from": ["sm1"], "spoils": ["Spider-Man (2002)"]},
+    {"id": "nwh-06", "kind": "character", "need": "Who Doctor Octopus is",
+     "text": "In Spider-Man 2, Otto Octavius is a kind scientist building a fusion reactor. An accident fuses a harness of four mechanical arms to his spine and destroys the chip that kept them in check. The arms start to drive his choices. At the end he takes back control and stops his reactor, going down with it.",
+     "from": ["sm2"], "spoils": ["Spider-Man 2"]},
+    {"id": "nwh-07", "kind": "character", "need": "Who Electro is",
+     "text": "In The Amazing Spider-Man 2, Max Dillon is an overlooked electrical engineer who falls into a tank of electric eels and becomes living electricity. He idolized Spider-Man, then turned on him after feeling betrayed.",
+     "from": ["tasm2"], "spoils": ["The Amazing Spider-Man 2"]},
+    {"id": "nwh-08", "kind": "character", "need": "Sandman and the Lizard",
+     "text": "Two more villains come from other Spider-Man films. Flint Marko, the Sandman from Spider-Man 3, is an escaped convict turned into living sand, who stole to pay for his sick daughter's care. Curt Connors, the Lizard from The Amazing Spider-Man, is a scientist who tried to regrow his missing arm with reptile DNA and became a giant lizard.",
+     "from": ["sm3", "tasm"], "spoils": ["Spider-Man 3", "The Amazing Spider-Man"]}
+   ],
+   "leftOut": [
+    {"need": "The two earlier Spider-Men and what they lost", "why": "A card on this would give away a surprise in No Way Home that its marketing kept hidden. Viewers who want it should watch the earlier films. Revisit after review."}
+   ]
+  }
+ }
+}
