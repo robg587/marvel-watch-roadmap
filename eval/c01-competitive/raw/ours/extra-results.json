@@ -1,0 +1,67 @@
+{
+ "executedAt": "2026-12-15T02:08:41.551Z",
+ "page": "baseline/app-8.1.0-beta.1.html",
+ "C21": {
+  "actions": [
+   "open title",
+   "open Plan my days",
+   "Days to watch = 1",
+   "Hours a day = 8"
+  ],
+  "psum": "Tonight: The Avengers, Guardians of the Galaxy, Avengers: Age of Ultron, Captain America: Civil War.",
+  "pout": "This needs 3 days at 8 hours a day, and you have 1. Try more hours a day.\n\nTonight, Tue, Dec 15\nThe Avengers · Guardians of the Galaxy · Avengers: Age of Ultron · Captain America: Civil War\nWed, Dec 16 (past your days)\nDoctor Strange · Guardians of the Galaxy Vol. 2 · Spider-Man: Homecoming · Thor: Ragnarok\nThu, Dec 17 (past your days)\nBlack Panther",
+  "summary": "Essentials. The story, the characters and what is at stake for Avengers: Infinity War, without extra viewing. In release order. Each card says why.",
+  "list": [
+   "The Avengers",
+   "Guardians of the Galaxy",
+   "Avengers: Age of Ultron",
+   "Captain America: Civil War",
+   "Doctor Strange",
+   "Guardians of the Galaxy Vol. 2",
+   "Spider-Man: Homecoming",
+   "Thor: Ragnarok",
+   "Black Panther"
+  ],
+  "prov": "",
+  "warn": ""
+ },
+ "C22": {
+  "actions": [
+   "open title",
+   "open Plan my days",
+   "Days to watch = 1",
+   "Hours a day = 6"
+  ],
+  "psum": "Avengers: Doomsday opens in 3 days. Tonight: Avengers: Endgame, Loki (season 2), episodes 1 to 5.",
+  "pout": "This needs 3 days at 6 hours a day, and you have 1. Try more hours a day.\n\nTonight, Tue, Dec 15\nAvengers: Endgame · Loki (season 2), episodes 1 to 5\nWed, Dec 16 (past your days)\nLoki (season 2), episodes 6 · Deadpool & Wolverine · Captain America: Brave New World · Thunderbolts*\nThu, Dec 17 (past your days)\nThe Fantastic Four: First Steps",
+  "summary": "Essentials. The story, the characters and what is at stake for Avengers: Doomsday, without extra viewing. In release order. Each card says why.",
+  "list": [
+   "Avengers: Endgame",
+   "Loki (season 2)",
+   "Deadpool & Wolverine",
+   "Captain America: Brave New World",
+   "Thunderbolts*",
+   "The Fantastic Four: First Steps"
+  ],
+  "prov": "Provisional. Avengers: Doomsday is not out yet, so this list is a best guess.\n\nConfirmed: Opens December 18, 2026. Announced cast includes Robert Downey Jr. as Doctor Doom, Steve Rogers, Thor, Loki, Sam Wilson, the Thunderbolts, Shuri, the Fantastic Four and the original Fox X-Men.\n\nNot known yet: The story. Which earlier titles matter most will only be clear after release.\n\nEach card marks its basis as confirmed or inferred. Nothing here is a known story link until the title is out.",
+  "warn": ""
+ },
+ "C25": {
+  "device": "iPhone 15 (Playwright profile)",
+  "searchSelector": "#q",
+  "actions": [
+   "type \"Thunderbolts\" in search",
+   "tap suggestion"
+  ],
+  "interactions": 2,
+  "overflowX": false,
+  "scrollWidth": 393,
+  "clientWidth": 393,
+  "listVisible": true,
+  "titles": [
+   "The Falcon and the Winter Soldier",
+   "Black Widow"
+  ],
+  "minFontPxInList": 13
+ }
+}

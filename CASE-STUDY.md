@@ -69,6 +69,18 @@ Better recall made the default list longer. In the simulation, the average Essen
 - The 15 holdout cases were seen before the v8 rules were written. They are exposed, not a blind test, so the holdout score is not evidence of generalization. R04 is the blind test.
 - Two R03 cases still fail (Ant-Man and the Wasp misses Civil War, and Hawkeye adds Daredevil). Both are documented with no case-specific fix.
 
+## Compared with other free guides (C01)
+
+A 25-case benchmark compared the frozen beta with four free fan-made guides: Loom Timeline, MCU Companion, Nicolfo's Marvel Watchlist and Avengers Countdown. The cases, reference answers and method were committed before any result was collected. The full report is in `eval/c01-competitive/C01_REPORT.md`.
+
+- **Not more accurate.** On the 8 cases with independent references, Loom Timeline passed 7 (8 counting its bonus tier) and this app passed 6. The app's 12 of 12 on its own development references isn't a fair comparison, because those answers were visible while it was built.
+- **Sony and Fox coverage isn't unique.** Loom Timeline covers every target in the test.
+- **No guide fits a hard time limit.** All five failed both time-budget cases. This app and Avengers Countdown take a time input, but both spread a fixed list over days.
+- **No guide writes briefings for the movie you're about to see.** Other sites' recaps cover whole earlier titles.
+- **Its biggest weakness is access.** Every competitor works without an account. This app runs inside Claude.
+
+These results set the direction. The two features nobody offers, a hard time budget and target-specific briefings, are the planned differentiators. A standalone site that works without an account comes first.
+
 ## How it got here
 
 1. **v4.** Followed every link back. Doomsday needed 25 titles, about 15 nights at 4 hours.
@@ -84,13 +96,14 @@ Better recall made the default list longer. In the simulation, the average Essen
 - Engine evaluations against 15 outside-guide reference titles, 268 search queries and 30 description searches.
 - The 50-case benchmark with its browser harness, workbook and disputed-answer list.
 - The 25-case independent blind benchmark (R04), scored outside the project.
+- A 25-case competitive benchmark (C01) against four other free guides, frozen before collection.
 - Beta checks: 32 tests for the beta interface, a full output comparison against the evaluated build, and mobile checks at six phone sizes (emulated, not real devices).
 - The 1,000-session simulation, with its method written down.
 - An in-app evaluation of the assistant against the real model, graded by a second model call.
 
 ## Next
 
-A small closed beta with friends. The app asks for optional feedback on each list. That covers relevance, ease of use, missing and unneeded titles, and whether they'd use it again. Only the owner can read it. What people report decides which backlog items come first. No more tuning against benchmarks until then.
+A small closed beta with friends. The app asks for optional feedback on each list. That covers relevance, ease of use, missing and unneeded titles, and whether they'd use it again. Only the owner can read it. What people report decides which backlog items come first. In parallel, a standalone site that works without an account, small interface fixes, and engine v9 on a separate branch, judged later by a new blind set (R05).
 
 ## Roles
 

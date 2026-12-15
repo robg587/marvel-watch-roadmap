@@ -1,0 +1,653 @@
+{
+ "executedAt": "2026-12-15T02:13:12.551Z",
+ "loom_C20": {
+  "actions": [
+   "mark seen: The Avengers",
+   "mark seen: Avengers: Age of Ultron",
+   "mark seen: Captain America: Civil War"
+  ],
+  "primary": {
+   "found": true,
+   "items": [
+    {
+     "title": "Guardians of the Galaxy",
+     "tier": "recommended"
+    },
+    {
+     "title": "Doctor Strange",
+     "tier": "recommended"
+    },
+    {
+     "title": "Thor: Ragnarok",
+     "tier": "recommended"
+    },
+    {
+     "title": "Black Panther",
+     "tier": "bonus"
+    }
+   ]
+  }
+ },
+ "nic_C20": {
+  "actions": [
+   "mark seen: The Avengers",
+   "mark seen: Avengers: Age of Ultron",
+   "mark seen: Captain America: Civil War"
+  ],
+  "primary": {
+   "found": true,
+   "items": [
+    {
+     "title": "Guardians of the Galaxy",
+     "tier": "must"
+    },
+    {
+     "title": "Guardians of the Galaxy Vol. 2",
+     "tier": "should"
+    }
+   ]
+  }
+ },
+ "comp_C20": {
+  "note": "Tracking control text",
+  "evidence": [
+   "Sign in",
+   "Sign in to track this title",
+   "⚠Contains spoilers for The Avengers. Mark it as watched to always show this.",
+   "Sign in to join the discussion"
+  ]
+ },
+ "loom_C22": {
+  "inputs": [
+   "text:",
+   "text:Search titles, names, Collections and Universes"
+  ],
+  "timeLines": [
+   "2 H 16",
+   "4 h 55",
+   "LEFT IN STEP 1",
+   "+ 7 h 14 bonus",
+   "3 h 01",
+   "3 h 01",
+   "1 h 54",
+   "1 h 54",
+   "5 h 07",
+   "5 h 07"
+  ],
+  "primary": {
+   "found": true,
+   "items": [
+    {
+     "title": "Avengers: Endgame",
+     "tier": "required"
+    },
+    {
+     "title": "The Fantastic Four: First Steps",
+     "tier": "recommended"
+    },
+    {
+     "title": "Loki Season 2",
+     "tier": "bonus"
+    },
+    {
+     "title": "Thunderbolts*",
+     "tier": "bonus"
+    }
+   ]
+  }
+ },
+ "nic_C22": {
+  "inputs": [
+   "select-one:"
+  ],
+  "timeLines": [],
+  "primary": {
+   "found": true,
+   "items": [
+    {
+     "title": "Iron Man",
+     "tier": "must"
+    },
+    {
+     "title": "Iron Man 2",
+     "tier": "should"
+    },
+    {
+     "title": "Thor",
+     "tier": "should"
+    },
+    {
+     "title": "Captain America: The First Avenger",
+     "tier": "must"
+    },
+    {
+     "title": "The Avengers",
+     "tier": "must"
+    },
+    {
+     "title": "Captain America: The Winter Soldier",
+     "tier": "must"
+    },
+    {
+     "title": "Guardians of the Galaxy",
+     "tier": "must"
+    },
+    {
+     "title": "Avengers: Age of Ultron",
+     "tier": "should"
+    },
+    {
+     "title": "Ant-Man",
+     "tier": "must"
+    },
+    {
+     "title": "Captain America: Civil War",
+     "tier": "must"
+    },
+    {
+     "title": "Guardians of the Galaxy Vol. 2",
+     "tier": "should"
+    },
+    {
+     "title": "Avengers: Infinity War",
+     "tier": "must"
+    },
+    {
+     "title": "Ant-Man and the Wasp",
+     "tier": "must"
+    },
+    {
+     "title": "Captain Marvel",
+     "tier": "must"
+    },
+    {
+     "title": "Avengers: Endgame",
+     "tier": "must"
+    },
+    {
+     "title": "The Falcon and the Winter Soldier",
+     "tier": "should"
+    },
+    {
+     "title": "Loki",
+     "tier": "must"
+    },
+    {
+     "title": "Black Widow",
+     "tier": "should"
+    },
+    {
+     "title": "Hawkeye",
+     "tier": "should"
+    },
+    {
+     "title": "Ms. Marvel",
+     "tier": "should"
+    },
+    {
+     "title": "Ant-Man and the Wasp: Quantumania",
+     "tier": "should"
+    },
+    {
+     "title": "Secret Invasion",
+     "tier": "should"
+    },
+    {
+     "title": "The Marvels",
+     "tier": "should"
+    },
+    {
+     "title": "Thunderbolts*",
+     "tier": "should"
+    },
+    {
+     "title": "The Fantastic Four: First Steps",
+     "tier": "must"
+    }
+   ]
+  }
+ },
+ "comp_C22": {
+  "inputs": [],
+  "timeLines": [
+   "No time to watch? Read the recap →",
+   "We'd like to use Google Analytics cookies to see how the site is used. They're only set if you agree — you can change your mind any time via “Cookie settings” in the footer. Privacy policy"
+  ],
+  "primary": {
+   "found": true,
+   "items": [
+    {
+     "title": "Thunderbolts*",
+     "tier": "required"
+    },
+    {
+     "title": "The Fantastic Four: First Steps",
+     "tier": "required"
+    },
+    {
+     "title": "Black Panther: Wakanda Forever",
+     "tier": "recommended"
+    },
+    {
+     "title": "Loki (Season 2)",
+     "tier": "recommended"
+    },
+    {
+     "title": "Captain America: Brave New World",
+     "tier": "recommended"
+    },
+    {
+     "title": "Shang-Chi and the Legend of the Ten Rings",
+     "tier": "helpful"
+    },
+    {
+     "title": "Doctor Strange in the Multiverse of Madness",
+     "tier": "helpful"
+    },
+    {
+     "title": "Ant-Man and the Wasp: Quantumania",
+     "tier": "helpful"
+    },
+    {
+     "title": "The Marvels",
+     "tier": "helpful"
+    },
+    {
+     "title": "Deadpool & Wolverine",
+     "tier": "helpful"
+    }
+   ]
+  }
+ },
+ "loom_C25": {
+  "device": "iPhone 15 (Playwright profile)",
+  "pathActions": [
+   "tap Search",
+   "type \"Thunderbolts\"",
+   "press Enter / open result"
+  ],
+  "interactions": 3,
+  "scrolls": 0,
+  "pathError": null,
+  "listReachedByPath": true,
+  "urlAfterPath": "https://loom-timeline.specy.app/titles/thunderbolts-2025",
+  "overflowX": false,
+  "scrollWidth": 393,
+  "clientWidth": 393,
+  "minFontPxPage": 9,
+  "under12px": [
+   "11px: Close",
+   "11px: Ready",
+   "11px: Type to search the whole Catalog",
+   "11px: Spoiler",
+   "11px: Spoiler"
+  ],
+  "listOnPage": 4,
+  "pathRetry": "second script, button with text Search"
+ },
+ "comp_C25": {
+  "device": "iPhone 15 (Playwright profile)",
+  "pathActions": [
+   "tap Browse the timeline",
+   "scroll to Thunderbolts*",
+   "tap Thunderbolts*"
+  ],
+  "interactions": 2,
+  "scrolls": 1,
+  "pathError": null,
+  "listReachedByPath": true,
+  "urlAfterPath": "https://marvel.martinkova.dev/en/titles/thunderbolts",
+  "overflowX": false,
+  "scrollWidth": 393,
+  "clientWidth": 393,
+  "minFontPxPage": 10,
+  "under12px": [
+   "10px: High",
+   "10px: Required",
+   "10px: Recommended",
+   "10px: Helpful",
+   "10px: Helpful"
+  ],
+  "listOnPage": 5
+ },
+ "nic_C25": {
+  "device": "iPhone 15 (Playwright profile)",
+  "pathActions": [
+   "scroll to Thunderbolts*",
+   "tap Thunderbolts*"
+  ],
+  "interactions": 1,
+  "scrolls": 1,
+  "pathError": null,
+  "listReachedByPath": true,
+  "urlAfterPath": "https://marvel.nicolfo.it/en/title/thunderbolts",
+  "overflowX": false,
+  "scrollWidth": 393,
+  "clientWidth": 393,
+  "minFontPxPage": 10.24,
+  "under12px": [
+   "11px: #84 in order",
+   "11px: Phase Five",
+   "11px: IMDb",
+   "11px: search",
+   "11px: Disney+"
+  ],
+  "listOnPage": 2
+ },
+ "timing": {
+  "loom": [
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 1,
+    "ms": 889
+   },
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 2,
+    "ms": 689
+   },
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 3,
+    "ms": 779
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 1,
+    "ms": 801
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 2,
+    "ms": 731
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 3,
+    "ms": 982
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 1,
+    "ms": 894
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 2,
+    "ms": 685
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 3,
+    "ms": 734
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 1,
+    "ms": 765
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 2,
+    "ms": 846
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 3,
+    "ms": 967
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 1,
+    "ms": 693
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 2,
+    "ms": 760
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 3,
+    "ms": 663
+   }
+  ],
+  "comp": [
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 1,
+    "ms": 1069
+   },
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 2,
+    "ms": 519
+   },
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 3,
+    "ms": 930
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 1,
+    "ms": 912
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 2,
+    "ms": 938
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 3,
+    "ms": 949
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 1,
+    "ms": 925
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 2,
+    "ms": 934
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 3,
+    "ms": 960
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 1,
+    "ms": 511
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 2,
+    "ms": 913
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 3,
+    "ms": 523
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 1,
+    "ms": 525
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 2,
+    "ms": 509
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 3,
+    "ms": 501
+   }
+  ],
+  "nic": [
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 1,
+    "ms": 1307
+   },
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 2,
+    "ms": 1114
+   },
+   {
+    "target": "Captain America: The Winter Soldier",
+    "run": 3,
+    "ms": 1128
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 1,
+    "ms": 1121
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 2,
+    "ms": 936
+   },
+   {
+    "target": "Thunderbolts*",
+    "run": 3,
+    "ms": 1014
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 1,
+    "ms": 904
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 2,
+    "ms": 1018
+   },
+   {
+    "target": "Avengers: Infinity War",
+    "run": 3,
+    "ms": 1110
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 1,
+    "ms": 1161
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 2,
+    "ms": 1046
+   },
+   {
+    "target": "Spider-Man: No Way Home",
+    "run": 3,
+    "ms": 1503
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 1,
+    "ms": 956
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 2,
+    "ms": 946
+   },
+   {
+    "target": "Doctor Strange in the Multiverse of Madness",
+    "run": 3,
+    "ms": 954
+   }
+  ]
+ },
+ "fontCheckC25": {
+  "loom": {
+   "page": {
+    "minF": 9,
+    "under12": [
+     "11px \"Close\"",
+     "11px \"Ready\"",
+     "11px \"Type to search the whole Catal\"",
+     "11px \"Spoiler\"",
+     "11px \"Spoiler\"",
+     "11px \"Road\""
+    ]
+   },
+   "recArea": {
+    "minF": 9,
+    "under12": [
+     "11px \"of 1 seen\"",
+     "11px \"left in Step 1\"",
+     "11px \"Spoiler\"",
+     "9px \"Spoiler\"",
+     "9px \"Spoiler\"",
+     "9px \"Spoiler\""
+    ]
+   }
+  },
+  "comp": {
+   "page": {
+    "minF": 10,
+    "under12": [
+     "10px \"High\"",
+     "10px \"Required\"",
+     "10px \"Recommended\"",
+     "10px \"Helpful\"",
+     "10px \"Helpful\"",
+     "10px \"Helpful\""
+    ]
+   },
+   "recArea": {
+    "minF": 10,
+    "under12": [
+     "10px \"Required\"",
+     "10px \"Recommended\"",
+     "10px \"Helpful\"",
+     "10px \"Helpful\"",
+     "10px \"Helpful\""
+    ]
+   }
+  },
+  "nic": {
+   "page": {
+    "minF": 10.24,
+    "under12": [
+     "11px \"#84 in order\"",
+     "11px \"Phase Five\"",
+     "11px \"IMDb\"",
+     "11px \"search\"",
+     "11px \"Disney+\"",
+     "11px \"Where to watch\""
+    ]
+   },
+   "recArea": {
+    "minF": 10.24,
+    "under12": [
+     "11px \"#84 in order\"",
+     "11px \"Phase Five\"",
+     "11px \"IMDb\"",
+     "11px \"search\"",
+     "11px \"Disney+\"",
+     "11px \"Where to watch\""
+    ]
+   }
+  },
+  "ours": {
+   "page": {
+    "minF": 12,
+    "under12": []
+   },
+   "recArea": {
+    "minF": 13,
+    "under12": []
+   }
+  }
+ }
+}

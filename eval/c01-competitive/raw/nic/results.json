@@ -1,0 +1,3763 @@
+{
+ "meta": {
+  "site": "nic",
+  "executedAt": "2026-12-15T02:05:42.276Z",
+  "browser": "Chromium 158.0.8127.88",
+  "viewport": "1280x1000"
+ },
+ "results": [
+  {
+   "id": "C01",
+   "target": "Captain America: The Winter Soldier",
+   "site": "nic",
+   "msToListText": 20755,
+   "url": "https://marvel.nicolfo.it/en/title/captain-america-the-winter-soldier",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": true
+     },
+     {
+      "title": "The Avengers",
+      "tier": "should",
+      "kind": "Film · 2012",
+      "direct": true
+     }
+    ],
+    "header": "5 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": true
+      }
+     ],
+     "header": "1 title to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "should",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "should",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": true
+      },
+      {
+       "title": "The Avengers",
+       "tier": "should",
+       "kind": "Film · 2012",
+       "direct": true
+      }
+     ],
+     "header": "6 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C02",
+   "target": "Spider-Man: Homecoming",
+   "site": "nic",
+   "msToListText": 20819,
+   "url": "https://marvel.nicolfo.it/en/title/spider-man-homecoming",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "should",
+      "kind": "Film · 2016",
+      "direct": true
+     }
+    ],
+    "header": "8 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": false,
+     "items": [],
+     "note": "0/0 prerequisites watched"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "should",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "could",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "should",
+       "kind": "Film · 2016",
+       "direct": true
+      }
+     ],
+     "header": "11 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C03",
+   "target": "Thunderbolts*",
+   "site": "nic",
+   "msToListText": 20520,
+   "url": "https://marvel.nicolfo.it/en/title/thunderbolts",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Black Widow",
+      "tier": "should",
+      "kind": "Film · 2021",
+      "direct": true
+     },
+     {
+      "title": "Hawkeye",
+      "tier": "should",
+      "kind": "Series · 2021 · 1 season",
+      "direct": true
+     }
+    ],
+    "header": "2 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": false,
+     "items": [],
+     "note": "0/0 prerequisites watched"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": true
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "The Falcon and the Winter Soldier",
+       "tier": "could",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      },
+      {
+       "title": "Black Widow",
+       "tier": "should",
+       "kind": "Film · 2021",
+       "direct": true
+      },
+      {
+       "title": "Hawkeye",
+       "tier": "should",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      }
+     ],
+     "header": "24 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C04",
+   "target": "Captain America: Brave New World",
+   "site": "nic",
+   "msToListText": 21068,
+   "url": "https://marvel.nicolfo.it/en/title/captain-america-brave-new-world",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "The Incredible Hulk",
+      "tier": "should",
+      "kind": "Film · 2008",
+      "direct": true
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "should",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "must",
+      "kind": "Series · 2021 · 1 season",
+      "direct": true
+     }
+    ],
+    "header": "16 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "The Falcon and the Winter Soldier",
+       "tier": "must",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      }
+     ],
+     "header": "4 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "should",
+       "kind": "Film · 2008",
+       "direct": true
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "The Falcon and the Winter Soldier",
+       "tier": "must",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      },
+      {
+       "title": "Eternals",
+       "tier": "could",
+       "kind": "Film · 2021",
+       "direct": true
+      }
+     ],
+     "header": "23 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C05",
+   "target": "The Incredible Hulk",
+   "site": "nic",
+   "msToListText": 20509,
+   "url": "https://marvel.nicolfo.it/en/title/the-incredible-hulk",
+   "primary": {
+    "found": false,
+    "items": [],
+    "note": "0/0 prerequisites watched"
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C06",
+   "target": "Avengers: Infinity War",
+   "site": "nic",
+   "msToListText": 20752,
+   "url": "https://marvel.nicolfo.it/en/title/avengers-infinity-war",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": true
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": true
+     }
+    ],
+    "header": "10 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": true
+      }
+     ],
+     "header": "3 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": true
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "could",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": true
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": true
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": true
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": true
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": true
+      }
+     ],
+     "header": "17 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C07",
+   "target": "Avengers: Endgame",
+   "site": "nic",
+   "msToListText": 20607,
+   "url": "https://marvel.nicolfo.it/en/title/avengers-endgame",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": true
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": true
+     }
+    ],
+    "header": "13 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": true
+      }
+     ],
+     "header": "4 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": true
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": true
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": true
+      }
+     ],
+     "header": "20 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C08",
+   "target": "Guardians of the Galaxy Vol. 3",
+   "site": "nic",
+   "msToListText": 20633,
+   "url": "https://marvel.nicolfo.it/en/title/guardians-of-the-galaxy-vol-3",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "must",
+      "kind": "Film · 2017",
+      "direct": true
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": true
+     }
+    ],
+    "header": "11 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": true
+      }
+     ],
+     "header": "2 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "could",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": true
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": true
+      },
+      {
+       "title": "The Guardians of the Galaxy Holiday Special",
+       "tier": "could",
+       "kind": "Special · 2022 · 44 min",
+       "direct": true
+      }
+     ],
+     "header": "19 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C09",
+   "target": "Thor: Love and Thunder",
+   "site": "nic",
+   "msToListText": 20511,
+   "url": "https://marvel.nicolfo.it/en/title/thor-love-and-thunder",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Thor: The Dark World",
+      "tier": "must",
+      "kind": "Film · 2013",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Thor: Ragnarok",
+      "tier": "must",
+      "kind": "Film · 2017",
+      "direct": true
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "should",
+      "kind": "Film · 2019",
+      "direct": true
+     }
+    ],
+    "header": "16 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": true
+      }
+     ],
+     "header": "3 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": true
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": true
+      }
+     ],
+     "header": "21 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C10",
+   "target": "The Marvels",
+   "site": "nic",
+   "msToListText": 20527,
+   "url": "https://marvel.nicolfo.it/en/title/the-marvels",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Captain Marvel",
+      "tier": "must",
+      "kind": "Film · 2019",
+      "direct": true
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "should",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "should",
+      "kind": "Series · 2021 · 1 season",
+      "direct": false
+     },
+     {
+      "title": "Ms. Marvel",
+      "tier": "should",
+      "kind": "Series · 2022 · 1 season",
+      "direct": true
+     },
+     {
+      "title": "Secret Invasion",
+      "tier": "should",
+      "kind": "Series · 2023 · 1 season",
+      "direct": true
+     }
+    ],
+    "header": "18 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Captain Marvel",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": true
+      }
+     ],
+     "header": "1 title to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Homecoming",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": true
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Far From Home",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "The Falcon and the Winter Soldier",
+       "tier": "should",
+       "kind": "Series · 2021 · 1 season",
+       "direct": false
+      },
+      {
+       "title": "Ms. Marvel",
+       "tier": "should",
+       "kind": "Series · 2022 · 1 season",
+       "direct": true
+      },
+      {
+       "title": "Secret Invasion",
+       "tier": "should",
+       "kind": "Series · 2023 · 1 season",
+       "direct": true
+      }
+     ],
+     "header": "26 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C11",
+   "target": "Spider-Man: No Way Home",
+   "site": "nic",
+   "msToListText": 20878,
+   "url": "https://marvel.nicolfo.it/en/title/spider-man-no-way-home",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Doctor Strange",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": true
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Spider-Man: Homecoming",
+      "tier": "must",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "should",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "Spider-Man: Far From Home",
+      "tier": "must",
+      "kind": "Film · 2019",
+      "direct": true
+     }
+    ],
+    "header": "17 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Doctor Strange",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": true
+      },
+      {
+       "title": "Spider-Man: Homecoming",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Far From Home",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": true
+      }
+     ],
+     "header": "3 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": true
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Homecoming",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Far From Home",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": true
+      }
+     ],
+     "header": "23 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C12",
+   "target": "Deadpool & Wolverine",
+   "site": "nic",
+   "msToListText": 20499,
+   "url": "https://marvel.nicolfo.it/en/title/deadpool-and-wolverine",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Deadpool",
+      "tier": "must",
+      "kind": "Film · 2016 · 108 min",
+      "direct": false
+     },
+     {
+      "title": "Logan",
+      "tier": "must",
+      "kind": "Film · 2017 · 137 min",
+      "direct": false
+     },
+     {
+      "title": "Deadpool 2",
+      "tier": "must",
+      "kind": "Film · 2018 · 119 min",
+      "direct": true
+     }
+    ],
+    "header": "3 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Deadpool",
+       "tier": "must",
+       "kind": "Film · 2016 · 108 min",
+       "direct": false
+      },
+      {
+       "title": "Logan",
+       "tier": "must",
+       "kind": "Film · 2017 · 137 min",
+       "direct": false
+      },
+      {
+       "title": "Deadpool 2",
+       "tier": "must",
+       "kind": "Film · 2018 · 119 min",
+       "direct": true
+      }
+     ],
+     "header": "3 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Deadpool",
+       "tier": "must",
+       "kind": "Film · 2016 · 108 min",
+       "direct": false
+      },
+      {
+       "title": "Logan",
+       "tier": "must",
+       "kind": "Film · 2017 · 137 min",
+       "direct": false
+      },
+      {
+       "title": "Deadpool 2",
+       "tier": "must",
+       "kind": "Film · 2018 · 119 min",
+       "direct": true
+      }
+     ],
+     "header": "3 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C13",
+   "target": "Venom: The Last Dance",
+   "site": "nic",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C14",
+   "target": "The Amazing Spider-Man 2",
+   "site": "nic",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C15",
+   "target": "X-Men: Apocalypse",
+   "site": "nic",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C16",
+   "target": "The Wolverine",
+   "site": "nic",
+   "status": "not supported",
+   "reason": "target not in catalog"
+  },
+  {
+   "id": "C17",
+   "target": "Doctor Strange in the Multiverse of Madness",
+   "site": "nic",
+   "msToListText": 21094,
+   "url": "https://marvel.nicolfo.it/en/title/doctor-strange-in-the-multiverse-of-madness",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Doctor Strange",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": true
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Spider-Man: Homecoming",
+      "tier": "must",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "should",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "Spider-Man: Far From Home",
+      "tier": "must",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "WandaVision",
+      "tier": "must",
+      "kind": "Series · 2021 · 1 season",
+      "direct": true
+     },
+     {
+      "title": "Spider-Man: No Way Home",
+      "tier": "must",
+      "kind": "Film · 2021",
+      "direct": true
+     }
+    ],
+    "header": "19 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Doctor Strange",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": true
+      },
+      {
+       "title": "Spider-Man: Homecoming",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Far From Home",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "WandaVision",
+       "tier": "must",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      },
+      {
+       "title": "Spider-Man: No Way Home",
+       "tier": "must",
+       "kind": "Film · 2021",
+       "direct": true
+      }
+     ],
+     "header": "5 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": true
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Homecoming",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Far From Home",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "WandaVision",
+       "tier": "must",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      },
+      {
+       "title": "Spider-Man: No Way Home",
+       "tier": "must",
+       "kind": "Film · 2021",
+       "direct": true
+      }
+     ],
+     "header": "25 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C18",
+   "target": "Echo",
+   "site": "nic",
+   "msToListText": 20590,
+   "url": "https://marvel.nicolfo.it/en/title/echo",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Hawkeye",
+      "tier": "should",
+      "kind": "Series · 2021 · 1 season",
+      "direct": true
+     }
+    ],
+    "header": "1 title to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": false,
+     "items": [],
+     "note": "0/0 prerequisites watched"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Black Widow",
+       "tier": "could",
+       "kind": "Film · 2021",
+       "direct": false
+      },
+      {
+       "title": "Hawkeye",
+       "tier": "should",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      }
+     ],
+     "header": "23 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C19",
+   "target": "Secret Invasion",
+   "site": "nic",
+   "msToListText": 20562,
+   "url": "https://marvel.nicolfo.it/en/title/secret-invasion",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "should",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Captain Marvel",
+      "tier": "should",
+      "kind": "Film · 2019",
+      "direct": true
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "should",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "should",
+      "kind": "Series · 2021 · 1 season",
+      "direct": true
+     }
+    ],
+    "header": "16 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": false,
+     "items": [],
+     "note": "0/0 prerequisites watched"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "could",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Homecoming",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "could",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "should",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": true
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "should",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Far From Home",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": true
+      },
+      {
+       "title": "The Falcon and the Winter Soldier",
+       "tier": "should",
+       "kind": "Series · 2021 · 1 season",
+       "direct": true
+      }
+     ],
+     "header": "24 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C20",
+   "target": "Avengers: Infinity War",
+   "site": "nic",
+   "status": "pending-seen"
+  },
+  {
+   "id": "C23",
+   "target": "Avengers: Doomsday",
+   "site": "nic",
+   "msToListText": 20534,
+   "url": "https://marvel.nicolfo.it/en/title/avengers-doomsday",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "The Avengers",
+      "tier": "must",
+      "kind": "Film · 2012",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The Winter Soldier",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "must",
+      "kind": "Film · 2014",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "should",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man",
+      "tier": "must",
+      "kind": "Film · 2015",
+      "direct": false
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "must",
+      "kind": "Film · 2016",
+      "direct": false
+     },
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "should",
+      "kind": "Film · 2017",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "must",
+      "kind": "Film · 2018",
+      "direct": false
+     },
+     {
+      "title": "Captain Marvel",
+      "tier": "must",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "must",
+      "kind": "Film · 2019",
+      "direct": false
+     },
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "should",
+      "kind": "Series · 2021 · 1 season",
+      "direct": false
+     },
+     {
+      "title": "Loki",
+      "tier": "must",
+      "kind": "Series · 2021 · 2 seasons",
+      "direct": true
+     },
+     {
+      "title": "Black Widow",
+      "tier": "should",
+      "kind": "Film · 2021",
+      "direct": false
+     },
+     {
+      "title": "Hawkeye",
+      "tier": "should",
+      "kind": "Series · 2021 · 1 season",
+      "direct": false
+     },
+     {
+      "title": "Ms. Marvel",
+      "tier": "should",
+      "kind": "Series · 2022 · 1 season",
+      "direct": false
+     },
+     {
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "tier": "should",
+      "kind": "Film · 2023",
+      "direct": true
+     },
+     {
+      "title": "Secret Invasion",
+      "tier": "should",
+      "kind": "Series · 2023 · 1 season",
+      "direct": false
+     },
+     {
+      "title": "The Marvels",
+      "tier": "should",
+      "kind": "Film · 2023",
+      "direct": true
+     },
+     {
+      "title": "Thunderbolts*",
+      "tier": "should",
+      "kind": "Film · 2025",
+      "direct": true
+     },
+     {
+      "title": "The Fantastic Four: First Steps",
+      "tier": "must",
+      "kind": "Film · 2025",
+      "direct": true
+     }
+    ],
+    "header": "25 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Loki",
+       "tier": "must",
+       "kind": "Series · 2021 · 2 seasons",
+       "direct": true
+      },
+      {
+       "title": "The Fantastic Four: First Steps",
+       "tier": "must",
+       "kind": "Film · 2025",
+       "direct": true
+      }
+     ],
+     "header": "2 titles to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "should",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "must",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "The Avengers",
+       "tier": "must",
+       "kind": "Film · 2012",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 3",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "Thor: The Dark World",
+       "tier": "must",
+       "kind": "Film · 2013",
+       "direct": false
+      },
+      {
+       "title": "All Hail the King",
+       "tier": "could",
+       "kind": "One-shot · 2014 · 14 min",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The Winter Soldier",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy",
+       "tier": "must",
+       "kind": "Film · 2014",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Age of Ultron",
+       "tier": "should",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man",
+       "tier": "must",
+       "kind": "Film · 2015",
+       "direct": false
+      },
+      {
+       "title": "Captain America: Civil War",
+       "tier": "must",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Doctor Strange",
+       "tier": "could",
+       "kind": "Film · 2016",
+       "direct": false
+      },
+      {
+       "title": "Guardians of the Galaxy Vol. 2",
+       "tier": "should",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Spider-Man: Homecoming",
+       "tier": "must",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Thor: Ragnarok",
+       "tier": "could",
+       "kind": "Film · 2017",
+       "direct": false
+      },
+      {
+       "title": "Black Panther",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Infinity War",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Ant-Man and the Wasp",
+       "tier": "must",
+       "kind": "Film · 2018",
+       "direct": false
+      },
+      {
+       "title": "Captain Marvel",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "Avengers: Endgame",
+       "tier": "must",
+       "kind": "Film · 2019",
+       "direct": true
+      },
+      {
+       "title": "Spider-Man: Far From Home",
+       "tier": "could",
+       "kind": "Film · 2019",
+       "direct": false
+      },
+      {
+       "title": "The Falcon and the Winter Soldier",
+       "tier": "must",
+       "kind": "Series · 2021 · 1 season",
+       "direct": false
+      },
+      {
+       "title": "Loki",
+       "tier": "must",
+       "kind": "Series · 2021 · 2 seasons",
+       "direct": true
+      },
+      {
+       "title": "Black Widow",
+       "tier": "should",
+       "kind": "Film · 2021",
+       "direct": false
+      },
+      {
+       "title": "Shang-Chi and the Legend of the Ten Rings",
+       "tier": "could",
+       "kind": "Film · 2021",
+       "direct": true
+      },
+      {
+       "title": "Eternals",
+       "tier": "could",
+       "kind": "Film · 2021",
+       "direct": false
+      },
+      {
+       "title": "Hawkeye",
+       "tier": "should",
+       "kind": "Series · 2021 · 1 season",
+       "direct": false
+      },
+      {
+       "title": "Ms. Marvel",
+       "tier": "should",
+       "kind": "Series · 2022 · 1 season",
+       "direct": false
+      },
+      {
+       "title": "Black Panther: Wakanda Forever",
+       "tier": "could",
+       "kind": "Film · 2022",
+       "direct": true
+      },
+      {
+       "title": "Ant-Man and the Wasp: Quantumania",
+       "tier": "should",
+       "kind": "Film · 2023",
+       "direct": true
+      },
+      {
+       "title": "Secret Invasion",
+       "tier": "should",
+       "kind": "Series · 2023 · 1 season",
+       "direct": false
+      },
+      {
+       "title": "The Marvels",
+       "tier": "should",
+       "kind": "Film · 2023",
+       "direct": true
+      },
+      {
+       "title": "Captain America: Brave New World",
+       "tier": "could",
+       "kind": "Film · 2025",
+       "direct": true
+      },
+      {
+       "title": "Thunderbolts*",
+       "tier": "should",
+       "kind": "Film · 2025",
+       "direct": true
+      },
+      {
+       "title": "The Fantastic Four: First Steps",
+       "tier": "must",
+       "kind": "Film · 2025",
+       "direct": true
+      },
+      {
+       "title": "X-Men",
+       "tier": "must",
+       "kind": "Film · 2000 · 104 min",
+       "direct": false
+      },
+      {
+       "title": "X2: X-Men United",
+       "tier": "must",
+       "kind": "Film · 2003 · 133 min",
+       "direct": false
+      },
+      {
+       "title": "X-Men: Days of Future Past",
+       "tier": "could",
+       "kind": "Film · 2014 · 131 min",
+       "direct": true
+      },
+      {
+       "title": "Deadpool",
+       "tier": "must",
+       "kind": "Film · 2016 · 108 min",
+       "direct": false
+      },
+      {
+       "title": "Logan",
+       "tier": "must",
+       "kind": "Film · 2017 · 137 min",
+       "direct": false
+      },
+      {
+       "title": "Deadpool 2",
+       "tier": "must",
+       "kind": "Film · 2018 · 119 min",
+       "direct": false
+      },
+      {
+       "title": "Deadpool & Wolverine",
+       "tier": "could",
+       "kind": "Film · 2024",
+       "direct": true
+      }
+     ],
+     "header": "45 titles to watch first"
+    }
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C24",
+   "target": "Captain America: The Winter Soldier",
+   "site": "nic",
+   "msToListText": 20946,
+   "url": "https://marvel.nicolfo.it/en/title/captain-america-the-winter-soldier",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Iron Man",
+      "tier": "must",
+      "kind": "Film · 2008",
+      "direct": false
+     },
+     {
+      "title": "Iron Man 2",
+      "tier": "should",
+      "kind": "Film · 2010",
+      "direct": false
+     },
+     {
+      "title": "Thor",
+      "tier": "should",
+      "kind": "Film · 2011",
+      "direct": false
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "must",
+      "kind": "Film · 2011",
+      "direct": true
+     },
+     {
+      "title": "The Avengers",
+      "tier": "should",
+      "kind": "Film · 2012",
+      "direct": true
+     }
+    ],
+    "header": "5 titles to watch first"
+   },
+   "variant_must": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": true
+      }
+     ],
+     "header": "1 title to watch first"
+    }
+   },
+   "variant_could": {
+    "clicked": true,
+    "parsed": {
+     "found": true,
+     "items": [
+      {
+       "title": "Iron Man",
+       "tier": "must",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "The Incredible Hulk",
+       "tier": "could",
+       "kind": "Film · 2008",
+       "direct": false
+      },
+      {
+       "title": "Iron Man 2",
+       "tier": "should",
+       "kind": "Film · 2010",
+       "direct": false
+      },
+      {
+       "title": "Thor",
+       "tier": "should",
+       "kind": "Film · 2011",
+       "direct": false
+      },
+      {
+       "title": "Captain America: The First Avenger",
+       "tier": "must",
+       "kind": "Film · 2011",
+       "direct": true
+      },
+      {
+       "title": "The Avengers",
+       "tier": "should",
+       "kind": "Film · 2012",
+       "direct": true
+      }
+     ],
+     "header": "6 titles to watch first"
+    }
+   },
+   "status": "collected"
+  }
+ ]
+}

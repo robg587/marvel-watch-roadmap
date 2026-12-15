@@ -1,0 +1,24 @@
+{
+ "id": "C22",
+ "site": "ac",
+ "executedAt": "2026-12-15T02:07:32.467Z",
+ "actions": [
+  "Build my personal plan",
+  "Starting from scratch",
+  "Continue",
+  "The Doomsday selection (smallest depth)",
+  "Continue",
+  "Continue (Movies and series, default)",
+  "Hours per week slider to 6",
+  "Day Sun",
+  "Day Mon",
+  "Day Tue",
+  "Day Wed",
+  "Day Thu",
+  "Day Fri",
+  "Create my dashboard"
+ ],
+ "interactions": 14,
+ "msTotal": 10286,
+ "note": "Hours are set per week (slider 1 to 30). There is no total-hours input. 6 h/week, every day selected."
+}

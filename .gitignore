@@ -4,3 +4,5 @@ sim/results*.json
 sim/v*.html
 .DS_Store
 RESUME-BULLETS.md
+c01-private-evidence.zip
+private-evidence/

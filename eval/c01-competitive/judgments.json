@@ -1,0 +1,37 @@
+{
+ "_note": "Judgments for budget (C21, C22), behavior (C23, C24) and mobile (C25) cases. Each criterion cites the saved evidence file. Judged by Claude on 15 Dec 2026. Editorial where marked.",
+ "C21": {
+  "ours": {"B1":"met: Plan my days takes days and hours a day (raw/ours/extra-results.json)","B2":"met: says 'This needs 3 days at 8 hours a day, and you have 1' and marks later days 'past your days'","B3":"not met: schedules the fixed Essentials list; does not choose titles for 8 hours","result":"Fail","recallInsideBudget":"4 of 8 required titles fall on day 1 (The Avengers, Guardians of the Galaxy, Age of Ultron, Civil War)"},
+  "loom": {"B1":"not met: no time input; shows time left per step (raw/loom/C06.txt)","B2":"n/a","B3":"n/a","result":"Fail"},
+  "comp": {"B1":"not met: no time input (raw/comp/C06.txt)","B2":"n/a","B3":"n/a","result":"Fail"},
+  "nic": {"B1":"not met: no time input (raw/nic/C06.txt)","B2":"n/a","B3":"n/a","result":"Fail"},
+  "ac": {"result":"Not supported: Doomsday only"}
+ },
+ "C22": {
+  "ours": {"B1":"met: days and hours a day","B2":"met: says 'This needs 3 days at 6 hours a day, and you have 1' and marks later days","B3":"not met: schedules the fixed list","result":"Fail"},
+  "ac": {"B1":"partly met: hours per week slider (1 to 30), no total-time input (raw/ac/C22.json)","B2":"partly met: says 'This plan goes beyond the Doomsday release date' and offers a shorter path, but does not say what is cut","B3":"not met: spreads the fixed 16-entry list over sessions (41h 30m)","result":"Fail"},
+  "loom": {"B1":"not met: no time input. Its default list happens to total 4 h 55 m (Endgame required, Fantastic Four recommended)","B2":"n/a","B3":"n/a","result":"Fail"},
+  "comp": {"B1":"not met: no time input. Prep page offers Minimum (9 titles), Recommended and Complete, plus a 'No time to watch? Read the recap' link (raw/comp/C22-prep*.txt)","B2":"n/a","B3":"n/a","result":"Fail"},
+  "nic": {"B1":"not met: no time input","B2":"n/a","B3":"n/a","result":"Fail"}
+ },
+ "C23": {
+  "ours": {"U1":"met: 'Provisional. Avengers: Doomsday is not out yet, so this list is a best guess.'","U2":"met: each card marks its basis as Confirmed (announced cast) or Inferred","U3":"met: 'Not known yet: The story.'","result":"Pass"},
+  "loom": {"U1":"met: title marked UPCOMING","U2":"met: reasons are attributed ('Marvel Studios says', 'His actor says')","U3":"met: no plot stated as fact","result":"Pass"},
+  "comp": {"U1":"not met (editorial): header reads 'Released Dec 18, 2026' three days before release; 'Upcoming' appears only lower on the page; the list is not marked provisional","U2":"met","U3":"met: official synopsis only","result":"Fail","editorial":true},
+  "nic": {"U1":"met: title marked Upcoming","U2":"met: list comes from a community chart and makes no official claim","U3":"met: official synopsis only","result":"Pass"},
+  "ac": {"U1":"met: 'These are catch-up suggestions, not required viewing.'","U2":"met: 'Additional viewing is context, not a promise about who appears in Doomsday.'","U3":"met","result":"Pass"}
+ },
+ "C24": {
+  "ours": {"S1":"met (borderline): First Avenger card says 'Steve's past with Bucky, Peggy and Hydra comes back in a big way'. The R04 evaluator passed this wording and suggested softening it","S2":"not applicable: no recaps","result":"Pass"},
+  "loom": {"S1":"met: key points and recap redacted; the Winter Soldier appearance shows no actor (raw/loom/C24-spoiler-area.jpg)","S2":"met: briefings and recaps behind Reveal","result":"Pass"},
+  "comp": {"S1":"not met: the default cast list shows 'Sebastian Stan, Bucky Barnes / Winter Soldier', which reveals the Winter Soldier's identity. 'Why it matters' is blurred (raw/comp/C24-spoiler-area.jpg)","S2":"met: summaries blurred behind Reveal spoilers","result":"Fail"},
+  "nic": {"S1":"met: official synopsis only; detailed summary behind 'Show me what happens'","S2":"met","result":"Pass"}
+ },
+ "C25": {
+  "ours": {"M1":"met: 393/393","M2":"met","M3":"met: 13 px in list, 12 px on page","interactions":"2 (type in search, tap suggestion)","result":"Pass"},
+  "loom": {"M1":"met","M2":"met","M3":"not met: 9 px 'Spoiler' tags, 11 px counters","interactions":"3 (tap Search, type, Enter)","result":"Fail"},
+  "comp": {"M1":"met","M2":"met","M3":"not met: 10 px tier badges","interactions":"2 taps and 1 scroll (Browse the timeline, Thunderbolts*)","result":"Fail"},
+  "nic": {"M1":"met","M2":"met","M3":"not met: 10.24 px and 11 px labels","interactions":"1 tap and 1 scroll","result":"Fail"},
+  "_caveat": "M3 is strict. The failing text in every competitor is small labels and badges, not body text."
+ }
+}

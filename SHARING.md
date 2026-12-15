@@ -19,7 +19,9 @@ Friends need a Claude account and must be signed in.
 
 **Give beta testers Contributor access.** Don't make them Editors. An Editor can publish new code or rules, and new rules could expose feedback. The labels in the Share menu may be worded a little differently.
 
-If you share a public link, people outside your list can view the page, but they can't save anything, including feedback. They get the copy box.
+If you share a public link, people outside your list can view the page, but they can't save anything, including feedback. They get the copy box. This was checked on 15 Dec 2026, when a view-level save was refused.
+
+**The link is public right now.** That's fine to keep. Add the friends you most want feedback from as Contributors too, and send everyone the follow-up questions in QUESTIONNAIRE.md. That way feedback works whichever way people open the page.
 
 ## What to send friends
 

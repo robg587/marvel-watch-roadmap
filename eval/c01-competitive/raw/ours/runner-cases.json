@@ -1,0 +1,614 @@
+[
+ {
+  "id": "C01",
+  "category": "Direct prerequisites",
+  "target": "Captain America: The Winter Soldier",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C02",
+  "category": "Direct prerequisites",
+  "target": "Spider-Man: Homecoming",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C03",
+  "category": "Direct prerequisites",
+  "target": "Thunderbolts*",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C04",
+  "category": "Direct prerequisites",
+  "target": "Captain America: Brave New World",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C05",
+  "category": "Direct prerequisites (none needed)",
+  "target": "The Incredible Hulk",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C06",
+  "category": "Ensemble",
+  "target": "Avengers: Infinity War",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C07",
+  "category": "Ensemble",
+  "target": "Avengers: Endgame",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C08",
+  "category": "Ensemble",
+  "target": "Guardians of the Galaxy Vol. 3",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C09",
+  "category": "Character development",
+  "target": "Thor: Love and Thunder",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C10",
+  "category": "Character development",
+  "target": "The Marvels",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C11",
+  "category": "Alternate universes",
+  "target": "Spider-Man: No Way Home",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C12",
+  "category": "Alternate universes",
+  "target": "Deadpool & Wolverine",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C13",
+  "category": "Alternate universes",
+  "target": "Venom: The Last Dance",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C14",
+  "category": "Continuity resets",
+  "target": "The Amazing Spider-Man 2",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C15",
+  "category": "Continuity resets",
+  "target": "X-Men: Apocalypse",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C16",
+  "category": "Continuity resets",
+  "target": "The Wolverine",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C17",
+  "category": "Television dependencies",
+  "target": "Doctor Strange in the Multiverse of Madness",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C18",
+  "category": "Television dependencies",
+  "target": "Echo",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C19",
+  "category": "Television dependencies",
+  "target": "Secret Invasion",
+  "screenshots": false,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   },
+   {
+    "do": "level",
+    "value": "crash"
+   },
+   {
+    "do": "record",
+    "label": "crash"
+   },
+   {
+    "do": "level",
+    "value": "full"
+   },
+   {
+    "do": "record",
+    "label": "full"
+   }
+  ]
+ },
+ {
+  "id": "C20",
+  "category": "Previously watched",
+  "target": "Avengers: Infinity War",
+  "screenshots": false,
+  "settings": {
+   "hide": true,
+   "seen": [
+    "The Avengers",
+    "Avengers: Age of Ultron",
+    "Captain America: Civil War"
+   ]
+  },
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials-seen-hidden"
+   }
+  ]
+ },
+ {
+  "id": "C21",
+  "category": "Time-constrained preparation",
+  "target": "Avengers: Infinity War",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   }
+  ]
+ },
+ {
+  "id": "C22",
+  "category": "Time-constrained preparation",
+  "target": "Avengers: Doomsday",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   }
+  ]
+ },
+ {
+  "id": "C23",
+  "category": "Unreleased movies",
+  "target": "Avengers: Doomsday",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   }
+  ]
+ },
+ {
+  "id": "C24",
+  "category": "Spoiler protection",
+  "target": "Captain America: The Winter Soldier",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   }
+  ]
+ },
+ {
+  "id": "C25",
+  "category": "Mobile user experience",
+  "target": "Thunderbolts*",
+  "screenshots": true,
+  "steps": [
+   {
+    "do": "record",
+    "label": "essentials"
+   }
+  ]
+ }
+]

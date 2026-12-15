@@ -2,6 +2,13 @@
 
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
+
+## C01 competitive baseline (15 Dec 2026), no app change
+
+- Ran a 25-case competitive benchmark of the frozen 8.1.0-beta.1 build (engine v8) against Loom Timeline, MCU Companion, Nicolfo's Marvel Watchlist and Avengers Countdown. Cases, references and method were hashed before collection. See eval/c01-competitive/C01_REPORT.md.
+- Main results. We aren't ahead on independent references. No product supports a hard time budget. Sony and Fox coverage isn't unique.
+- Added the beta readiness check, the follow-up questionnaire, and the plans for engine v9, the time budget, fact cards and a standalone site. Nothing in them is implemented.
+
 ## 8.1.0-beta.1, December 15, 2026, beta interface
 
 Interface changes only. The recommendation engine is still v8.0.0. `src/engine.js` and `src/evalcases.js` are byte-identical to commit c64804d.

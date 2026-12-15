@@ -1,0 +1,588 @@
+{
+ "meta": {
+  "site": "loom",
+  "executedAt": "2026-12-15T02:04:27.092Z",
+  "browser": "Chromium 158.0.8127.88",
+  "viewport": "1280x1000"
+ },
+ "results": [
+  {
+   "id": "C01",
+   "target": "Captain America: The Winter Soldier",
+   "site": "loom",
+   "msToListText": 1070,
+   "url": "https://loom-timeline.specy.app/titles/captain-america-the-winter-soldier-2014",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Avengers",
+      "tier": "recommended",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C02",
+   "target": "Spider-Man: Homecoming",
+   "site": "loom",
+   "msToListText": 773,
+   "url": "https://loom-timeline.specy.app/titles/spider-man-homecoming-2017",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain America: Civil War",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Avengers",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C03",
+   "target": "Thunderbolts*",
+   "site": "loom",
+   "msToListText": 689,
+   "url": "https://loom-timeline.specy.app/titles/thunderbolts-2025",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Black Widow",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "bonus",
+      "kind": "SEASON"
+     },
+     {
+      "title": "Captain America: Brave New World",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C04",
+   "target": "Captain America: Brave New World",
+   "site": "loom",
+   "msToListText": 748,
+   "url": "https://loom-timeline.specy.app/titles/captain-america-brave-new-world-2025",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "The Falcon and the Winter Soldier",
+      "tier": "required",
+      "kind": "SEASON"
+     },
+     {
+      "title": "The Incredible Hulk",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "Eternals",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C05",
+   "target": "The Incredible Hulk",
+   "site": "loom",
+   "msToListText": 792,
+   "url": "https://loom-timeline.specy.app/titles/the-incredible-hulk-2008",
+   "primary": {
+    "found": true,
+    "items": []
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C06",
+   "target": "Avengers: Infinity War",
+   "site": "loom",
+   "msToListText": 808,
+   "url": "https://loom-timeline.specy.app/titles/avengers-infinity-war-2018",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Avengers: Age of Ultron",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Captain America: Civil War",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Doctor Strange",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Thor: Ragnarok",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Black Panther",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C07",
+   "target": "Avengers: Endgame",
+   "site": "loom",
+   "msToListText": 1055,
+   "url": "https://loom-timeline.specy.app/titles/avengers-endgame-2019",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Avengers: Infinity War",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "Ant-Man and the Wasp",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Avengers",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "Captain Marvel",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C08",
+   "target": "Guardians of the Galaxy Vol. 3",
+   "site": "loom",
+   "msToListText": 809,
+   "url": "https://loom-timeline.specy.app/titles/guardians-of-the-galaxy-vol-3-2023",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "Guardians of the Galaxy",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "tier": "bonus",
+      "kind": "SPECIAL"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C09",
+   "target": "Thor: Love and Thunder",
+   "site": "loom",
+   "msToListText": 964,
+   "url": "https://loom-timeline.specy.app/titles/thor-love-and-thunder-2022",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Thor: Ragnarok",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "recommended",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C10",
+   "target": "The Marvels",
+   "site": "loom",
+   "msToListText": 1004,
+   "url": "https://loom-timeline.specy.app/titles/the-marvels-2023",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain Marvel",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "WandaVision",
+      "tier": "recommended",
+      "kind": "SEASON"
+     },
+     {
+      "title": "Ms. Marvel",
+      "tier": "recommended",
+      "kind": "SEASON"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C11",
+   "target": "Spider-Man: No Way Home",
+   "site": "loom",
+   "msToListText": 991,
+   "url": "https://loom-timeline.specy.app/titles/spider-man-no-way-home-2021",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Spider-Man: Far From Home",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "Spider-Man",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "Spider-Man 2",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Amazing Spider-Man 2",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "Spider-Man: Homecoming",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C12",
+   "target": "Deadpool & Wolverine",
+   "site": "loom",
+   "msToListText": 666,
+   "url": "https://loom-timeline.specy.app/titles/deadpool-and-wolverine-2024",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Deadpool 2",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "Deadpool",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Logan",
+      "tier": "bonus",
+      "kind": "FILM"
+     },
+     {
+      "title": "Loki Season 1",
+      "tier": "bonus",
+      "kind": "SEASON"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C13",
+   "target": "Venom: The Last Dance",
+   "site": "loom",
+   "msToListText": 779,
+   "url": "https://loom-timeline.specy.app/titles/venom-the-last-dance-2024",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Venom: Let There Be Carnage",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "Venom",
+      "tier": "recommended",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C14",
+   "target": "The Amazing Spider-Man 2",
+   "site": "loom",
+   "msToListText": 683,
+   "url": "https://loom-timeline.specy.app/titles/the-amazing-spider-man-2-2014",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "The Amazing Spider-Man",
+      "tier": "required",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C15",
+   "target": "X-Men: Apocalypse",
+   "site": "loom",
+   "msToListText": 759,
+   "url": "https://loom-timeline.specy.app/titles/x-men-apocalypse-2016",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "X-Men: Days of Future Past",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "X-Men: First Class",
+      "tier": "recommended",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C16",
+   "target": "The Wolverine",
+   "site": "loom",
+   "msToListText": 921,
+   "url": "https://loom-timeline.specy.app/titles/the-wolverine-2013",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "X-Men: The Last Stand",
+      "tier": "recommended",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C17",
+   "target": "Doctor Strange in the Multiverse of Madness",
+   "site": "loom",
+   "msToListText": 770,
+   "url": "https://loom-timeline.specy.app/titles/doctor-strange-in-the-multiverse-of-madness-2022",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Doctor Strange",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "WandaVision",
+      "tier": "recommended",
+      "kind": "SEASON"
+     },
+     {
+      "title": "Spider-Man: No Way Home",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C18",
+   "target": "Echo",
+   "site": "loom",
+   "msToListText": 614,
+   "url": "https://loom-timeline.specy.app/titles/echo-2024-s1",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Hawkeye",
+      "tier": "required",
+      "kind": "SEASON"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C19",
+   "target": "Secret Invasion",
+   "site": "loom",
+   "msToListText": 1304,
+   "url": "https://loom-timeline.specy.app/titles/secret-invasion-2023-s1",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain Marvel",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Avengers: Endgame",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C20",
+   "target": "Avengers: Infinity War",
+   "site": "loom",
+   "status": "pending-seen"
+  },
+  {
+   "id": "C23",
+   "target": "Avengers: Doomsday",
+   "site": "loom",
+   "msToListText": 761,
+   "url": "https://loom-timeline.specy.app/titles/avengers-doomsday-2026",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Avengers: Endgame",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Fantastic Four: First Steps",
+      "tier": "recommended",
+      "kind": "FILM"
+     },
+     {
+      "title": "Loki Season 2",
+      "tier": "bonus",
+      "kind": "SEASON"
+     },
+     {
+      "title": "Thunderbolts*",
+      "tier": "bonus",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  },
+  {
+   "id": "C24",
+   "target": "Captain America: The Winter Soldier",
+   "site": "loom",
+   "msToListText": 638,
+   "url": "https://loom-timeline.specy.app/titles/captain-america-the-winter-soldier-2014",
+   "primary": {
+    "found": true,
+    "items": [
+     {
+      "title": "Captain America: The First Avenger",
+      "tier": "required",
+      "kind": "FILM"
+     },
+     {
+      "title": "The Avengers",
+      "tier": "recommended",
+      "kind": "FILM"
+     }
+    ]
+   },
+   "status": "collected"
+  }
+ ]
+}

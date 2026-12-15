@@ -106,3 +106,21 @@
 - Changes to the default level.
 
 Beta feedback may reorder everything above.
+
+---
+
+## Added after the C01 competitive benchmark (15 Dec 2026)
+
+C01 compared us with Loom Timeline, MCU Companion, Nicolfo and Avengers Countdown. See eval/c01-competitive/C01_REPORT.md. It doesn't change the order above. It adds these items:
+
+| Priority | Item | Evidence | Type |
+|---|---|---|---|
+| P1 | B7. Works without a Claude account (standalone site) | Every competitor works without sign-in. Public-link visitors here can't save anything | Platform. See SITE-FEASIBILITY.md |
+| P1 | B8. Hard time budget | No product tested picks titles to fit a time limit (C21, C22) | New feature. See TIME-BUDGET-DESIGN.md |
+| P2 | B9. Evidence on each recommendation | Loom names its sources for unreleased films. Trust matters more than list length | Data and interface. Part of ENGINE-V9-PLAN.md |
+| P2 | B10. Target-specific briefings | Recaps exist elsewhere. Target-scoped ones don't | Content. See FACT-CARDS-PLAN.md |
+| P3 | B11. Soften the Bucky hint in the Winter Soldier spoiler-free note | C24 borderline. Loom hides even the actor | Content |
+
+Claims to stop making, based on C01:
+- "More accurate than other guides." It isn't shown on independent references.
+- "Sony and Fox in one place" as a unique feature. Loom covers them too.
