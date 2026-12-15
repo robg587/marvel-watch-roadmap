@@ -1,0 +1,23 @@
+{
+ "note": "Written before any briefing card, to test whether a briefing gives the setup each target assumes. Answers come from earlier titles only. Nothing here is about the target's own plot. Frozen with a hash before the cards were drafted.",
+ "targets": {
+  "thun": {"title":"Thunderbolts*","questions":[
+   "Where was Yelena trained, and how is she connected to Natasha Romanoff?",
+   "Who is Valentina Allegra de Fontaine, and what job does she hold by Wakanda Forever?",
+   "What did John Walker do that cost him the title of Captain America?",
+   "Why can Ghost pass through walls, and why does it hurt her?",
+   "Who is Taskmaster, and what can Taskmaster do?"]},
+  "marvels": {"title":"The Marvels","questions":[
+   "How did Carol Danvers get her powers, and why did she leave Earth?",
+   "How does Monica Rambeau know Carol?",
+   "How did Monica get her powers?",
+   "What does Kamala Khan's bangle let her do, and how does she feel about Captain Marvel?",
+   "What is Goose?"]},
+  "nwh": {"title":"Spider-Man: No Way Home","questions":[
+   "What happens to Peter Parker's secret identity at the end of Far From Home?",
+   "Who are Ned and MJ to Peter, and what do they know?",
+   "Who is Doctor Octopus, and how did his arms come to control him?",
+   "Who is the Green Goblin, and what is unusual about Norman Osborn's mind?",
+   "Who is Electro, and how did he get his powers?"]}
+ }
+}
