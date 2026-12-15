@@ -103,7 +103,12 @@ These results set the direction. The two features nobody offers, a hard time bud
 
 ## Next
 
-A small closed beta with friends. The app asks for optional feedback on each list. That covers relevance, ease of use, missing and unneeded titles, and whether they'd use it again. Only the owner can read it. What people report decides which backlog items come first. In parallel, a standalone site that works without an account, small interface fixes, and engine v9 on a separate branch, judged later by a new blind set (R05).
+Done since the competitive benchmark:
+- **8.2.0 to 8.3.1.** Turning TV off no longer makes a list longer. Key Episodes says when a show has no guide. Links carry the view settings, so a shared link shows the same list.
+- **Public site.** A static version for GitHub Pages, built from the same code, with 95 title pages and no account needed. The AI planner, group features and in-app feedback are left out, because they need Claude's platform. See PUBLIC-SITE.md.
+- **Engine v9, on a branch.** Continuity lines stop the X-Men films after Days of Future Past from pulling in the original trilogy. 48 of 2,280 lists change. R04, rescored as a regression set, goes from 13 to 15 of 16 list cases with no unneeded titles. It isn't live yet. See eval/v9/V9-REPORT.md.
+
+Still to come: the closed beta with friends, a cast review by two outside reviewers (review/CAST-REVIEW.md), and a new blind set, R05, written by someone else (eval/R05-BRIEF.md). R05 is the only fair test of v9.
 
 ## Roles
 
