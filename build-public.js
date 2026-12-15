@@ -21,7 +21,7 @@ const DISC='Fan-made beta. Not affiliated with or endorsed by Marvel, Disney, So
 
 // ---------- the planner ----------
 let app=rd('src/app.html');
-const eng=rd('src/engine.js')+'\n'+rd('src/evalcases.js');
+const eng=rd('src/engine.js')+'\n'+rd('src/evalcases.js')+'\n'+rd('src/budget.js');
 app=once(app,'/*@AI*/',`// public build: the assistant, eval lab and feedback modules are left out
 const UIV='${UIV}';const AI=null,askAI=null,LAB=null,scoreCase=null,totals=null,engineScores=null,agreement=null,route=()=>{},connectAI=()=>{};
 $('ver').textContent=\`Public site \${UIV}. Recommendation engine \${E.version}, the same as the beta.\`;`);

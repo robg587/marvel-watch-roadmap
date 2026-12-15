@@ -3,6 +3,12 @@
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
 
+## Time budget prototype (branch feature/time-budget, not live)
+
+- **Added.** "Fit it to my time": pick a time and get the most useful plan that fits, with what was skipped and why. Exact knapsack in the browser. Engine unchanged.
+- **Measured.** 12 of 12 frozen cases after two general rule changes (10 of 12 before them, both runs kept). 1,900 property runs pass. Meets C01's budget criteria on both budget cases, which no product tested met.
+- **Limits.** Weights are untested with people. Only 4 shows have key-episode guides. See eval/budget/BUDGET-REPORT.md.
+
 ## 9.0.0-rc.1, December 15, 2026, engine v9 (branch only, not live)
 
 - **Changed (engine).** Continuity lines. A character's earlier film counts as their own story only if the target can see that film's timeline. Only the on-screen X-Men reset in Days of Future Past is marked. Written story links still cross lines, so Days of Future Past keeps both timelines. Titles the rule leaves out move to Full context with a reason.

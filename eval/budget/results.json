@@ -1,0 +1,618 @@
+{
+ "casesSha256": "2f932ca6756347478804beb44413ca2a8cf3af5bc230f88c7ebdff3f43455942",
+ "engine": "v9",
+ "cases": [
+  {
+   "id": "T01",
+   "target": "iw",
+   "budget": 480,
+   "watch": [
+    "Guardians of the Galaxy",
+    "Captain America: Civil War",
+    "Doctor Strange"
+   ],
+   "key": [],
+   "skipped": [
+    "Iron Man",
+    "Thor",
+    "Captain America: The First Avenger",
+    "The Avengers",
+    "Thor: The Dark World",
+    "Captain America: The Winter Soldier",
+    "Avengers: Age of Ultron",
+    "Guardians of the Galaxy Vol. 2",
+    "Spider-Man: Homecoming",
+    "Thor: Ragnarok",
+    "Black Panther"
+   ],
+   "used": 383,
+   "essentialsMinutes": 1200,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes gotg",
+     true
+    ],
+    [
+     "includes cw",
+     true
+    ],
+    [
+     "includes ds",
+     true
+    ],
+    [
+     "excludes rag",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T02",
+   "target": "iw",
+   "budget": 1440,
+   "watch": [
+    "Iron Man",
+    "The Avengers",
+    "Thor: The Dark World",
+    "Guardians of the Galaxy",
+    "Avengers: Age of Ultron",
+    "Captain America: Civil War",
+    "Doctor Strange",
+    "Guardians of the Galaxy Vol. 2",
+    "Spider-Man: Homecoming",
+    "Thor: Ragnarok",
+    "Black Panther"
+   ],
+   "key": [],
+   "skipped": [
+    "Thor",
+    "Captain America: The First Avenger",
+    "Captain America: The Winter Soldier"
+   ],
+   "used": 1438,
+   "essentialsMinutes": 1200,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes av",
+     true
+    ],
+    [
+     "includes gotg",
+     true
+    ],
+    [
+     "includes aou",
+     true
+    ],
+    [
+     "includes cw",
+     true
+    ],
+    [
+     "includes ds",
+     true
+    ],
+    [
+     "includes gotg2",
+     true
+    ],
+    [
+     "includes hc",
+     true
+    ],
+    [
+     "includes rag",
+     true
+    ],
+    [
+     "includes bp",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T03",
+   "target": "thun",
+   "budget": 180,
+   "watch": [
+    "Black Widow"
+   ],
+   "key": [],
+   "skipped": [
+    "Captain America: The Winter Soldier",
+    "Captain America: Civil War",
+    "Ant-Man and the Wasp",
+    "Avengers: Endgame",
+    "The Falcon and the Winter Soldier",
+    "Hawkeye",
+    "Captain America: Brave New World"
+   ],
+   "used": 134,
+   "essentialsMinutes": 404,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes bw",
+     true
+    ],
+    [
+     "excludes fws",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T04",
+   "target": "thun",
+   "budget": 480,
+   "watch": [
+    "The Falcon and the Winter Soldier",
+    "Black Widow"
+   ],
+   "key": [],
+   "skipped": [
+    "Captain America: The Winter Soldier",
+    "Captain America: Civil War",
+    "Ant-Man and the Wasp",
+    "Avengers: Endgame",
+    "Hawkeye",
+    "Captain America: Brave New World"
+   ],
+   "used": 404,
+   "essentialsMinutes": 404,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes bw",
+     true
+    ],
+    [
+     "includes fws",
+     true
+    ],
+    [
+     "fws as a full season",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T05",
+   "target": "doomsday",
+   "budget": 120,
+   "watch": [
+    "Captain America: Brave New World"
+   ],
+   "key": [],
+   "skipped": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand",
+    "The Incredible Hulk",
+    "X-Men: Days of Future Past",
+    "Deadpool",
+    "Avengers: Infinity War",
+    "Deadpool 2",
+    "Ant-Man and the Wasp",
+    "Captain Marvel",
+    "Avengers: Endgame",
+    "Dark Phoenix",
+    "The Falcon and the Winter Soldier",
+    "Loki (season 1)",
+    "Black Widow",
+    "Shang-Chi and the Legend of the Ten Rings",
+    "Thor: Love and Thunder",
+    "Black Panther: Wakanda Forever",
+    "Ant-Man and the Wasp: Quantumania",
+    "Loki (season 2)",
+    "The Marvels",
+    "Deadpool & Wolverine",
+    "Thunderbolts*",
+    "The Fantastic Four: First Steps",
+    "Spider-Man: Brand New Day"
+   ],
+   "used": 118,
+   "essentialsMinutes": 939,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes cabnw",
+     true
+    ],
+    [
+     "at most 1 items",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T06",
+   "target": "doomsday",
+   "budget": 360,
+   "watch": [
+    "Captain America: Brave New World",
+    "Thunderbolts*",
+    "The Fantastic Four: First Steps"
+   ],
+   "key": [],
+   "skipped": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand",
+    "The Incredible Hulk",
+    "X-Men: Days of Future Past",
+    "Deadpool",
+    "Avengers: Infinity War",
+    "Deadpool 2",
+    "Ant-Man and the Wasp",
+    "Captain Marvel",
+    "Avengers: Endgame",
+    "Dark Phoenix",
+    "The Falcon and the Winter Soldier",
+    "Loki (season 1)",
+    "Black Widow",
+    "Shang-Chi and the Legend of the Ten Rings",
+    "Thor: Love and Thunder",
+    "Black Panther: Wakanda Forever",
+    "Ant-Man and the Wasp: Quantumania",
+    "Loki (season 2)",
+    "The Marvels",
+    "Deadpool & Wolverine",
+    "Spider-Man: Brand New Day"
+   ],
+   "used": 360,
+   "essentialsMinutes": 939,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes cabnw",
+     true
+    ],
+    [
+     "includes thun",
+     true
+    ],
+    [
+     "includes ff",
+     true
+    ],
+    [
+     "excludes eg",
+     true
+    ],
+    [
+     "excludes dp",
+     true
+    ],
+    [
+     "excludes loki2",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T07",
+   "target": "doomsday",
+   "budget": 720,
+   "watch": [
+    "Loki (season 2)",
+    "Captain America: Brave New World",
+    "Thunderbolts*",
+    "The Fantastic Four: First Steps"
+   ],
+   "key": [],
+   "skipped": [
+    "X-Men",
+    "X2: X-Men United",
+    "X-Men: The Last Stand",
+    "The Incredible Hulk",
+    "X-Men: Days of Future Past",
+    "Deadpool",
+    "Avengers: Infinity War",
+    "Deadpool 2",
+    "Ant-Man and the Wasp",
+    "Captain Marvel",
+    "Avengers: Endgame",
+    "Dark Phoenix",
+    "The Falcon and the Winter Soldier",
+    "Loki (season 1)",
+    "Black Widow",
+    "Shang-Chi and the Legend of the Ten Rings",
+    "Thor: Love and Thunder",
+    "Black Panther: Wakanda Forever",
+    "Ant-Man and the Wasp: Quantumania",
+    "The Marvels",
+    "Deadpool & Wolverine",
+    "Spider-Man: Brand New Day"
+   ],
+   "used": 630,
+   "essentialsMinutes": 939,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes loki2",
+     true
+    ],
+    [
+     "includes cabnw",
+     true
+    ],
+    [
+     "includes thun",
+     true
+    ],
+    [
+     "includes ff",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T08",
+   "target": "nwh",
+   "budget": 240,
+   "watch": [
+    "Spider-Man: Far From Home",
+    "Venom: Let There Be Carnage"
+   ],
+   "key": [],
+   "skipped": [
+    "Spider-Man",
+    "Spider-Man 2",
+    "Spider-Man 3",
+    "The Amazing Spider-Man",
+    "The Amazing Spider-Man 2",
+    "Captain America: Civil War",
+    "Doctor Strange",
+    "Spider-Man: Homecoming",
+    "Avengers: Endgame"
+   ],
+   "used": 226,
+   "essentialsMinutes": 652,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes ffh",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T09",
+   "target": "dp",
+   "budget": 300,
+   "watch": [
+    "Deadpool",
+    "Deadpool 2"
+   ],
+   "key": [],
+   "skipped": [
+    "Blade",
+    "X-Men",
+    "Elektra",
+    "Fantastic Four",
+    "X-Men Origins: Wolverine",
+    "Logan",
+    "Loki (season 1)"
+   ],
+   "used": 227,
+   "essentialsMinutes": 364,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes dp1",
+     true
+    ],
+    [
+     "includes dp2",
+     true
+    ],
+    [
+     "excludes logan",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T10",
+   "target": "mom",
+   "budget": 240,
+   "watch": [
+    "X-Men",
+    "Doctor Strange"
+   ],
+   "key": [],
+   "skipped": [
+    "Spider-Man",
+    "Spider-Man 2",
+    "The Amazing Spider-Man 2",
+    "Guardians of the Galaxy",
+    "Avengers: Age of Ultron",
+    "Captain America: Civil War",
+    "Thor: Ragnarok",
+    "Avengers: Infinity War",
+    "Avengers: Endgame",
+    "Spider-Man: Far From Home",
+    "WandaVision",
+    "Loki (season 1)",
+    "What If...?",
+    "Spider-Man: No Way Home"
+   ],
+   "used": 219,
+   "essentialsMinutes": 817,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes ds",
+     true
+    ],
+    [
+     "excludes wv",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T11",
+   "target": "marvels",
+   "budget": 240,
+   "watch": [
+    "Captain Marvel"
+   ],
+   "key": [],
+   "skipped": [
+    "Avengers: Age of Ultron",
+    "Avengers: Infinity War",
+    "Ant-Man and the Wasp",
+    "Avengers: Endgame",
+    "WandaVision",
+    "Ms. Marvel"
+   ],
+   "used": 123,
+   "essentialsMinutes": 979,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "includes cm",
+     true
+    ],
+    [
+     "excludes msm",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "T12",
+   "target": "eg",
+   "budget": 180,
+   "watch": [
+    "Ant-Man and the Wasp"
+   ],
+   "key": [],
+   "skipped": [
+    "Iron Man",
+    "Thor",
+    "Captain America: The First Avenger",
+    "The Avengers",
+    "Iron Man 3",
+    "Thor: The Dark World",
+    "Captain America: The Winter Soldier",
+    "Guardians of the Galaxy",
+    "Avengers: Age of Ultron",
+    "Ant-Man",
+    "Captain America: Civil War",
+    "Doctor Strange",
+    "Guardians of the Galaxy Vol. 2",
+    "Spider-Man: Homecoming",
+    "Thor: Ragnarok",
+    "Black Panther",
+    "Captain Marvel"
+   ],
+   "used": 118,
+   "essentialsMinutes": 672,
+   "checks": [
+    [
+     "within budget",
+     true
+    ],
+    [
+     "excludes iw",
+     true
+    ],
+    [
+     "exactly one of aw,cm",
+     true
+    ],
+    [
+     "essentials-fit flag",
+     true
+    ]
+   ]
+  }
+ ],
+ "propertyRuns": 1900,
+ "pass": 10233,
+ "fail": 0,
+ "fails": [],
+ "msAllTitles48h": 98
+}

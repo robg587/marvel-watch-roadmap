@@ -1,6 +1,6 @@
 # Hard time budget: design (before implementation)
 
-**Status.** Design only. To be built after engine v9 and your review. C01 confirmed that none of the five products tested picks titles to fit a time limit.
+**Status.** Prototype built on branch feature/time-budget. Not live. See eval/budget/BUDGET-REPORT.md, which lists three changes from this design. C01 confirmed that none of the five products tested picks titles to fit a time limit.
 
 ## The problem
 

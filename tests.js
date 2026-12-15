@@ -174,6 +174,16 @@ ok(/No key-episode guide for this show yet/.test(road),'B6: per-card note on lon
 const kn=await p.evaluate(()=>{const e=document.getElementById('keynote');return e.hidden?'':e.textContent});
 const hasKE=await p.evaluate(()=>MCU.plan('def').filter(MCU.shown).some(x=>MCU.KE[x.id]));
 ok(hasKE?kn==='':/none is in this list/.test(kn),'B6: toggle note matches guide coverage');
+// time budget prototype panel
+{await p.evaluate(()=>{location.hash='doomsday';document.getElementById('fit').open=true});await p.waitForTimeout(150);
+ await p.selectOption('#f-min','360');await p.waitForTimeout(100);
+ ok(/^6 hours: 3 titles/.test(await p.textContent('#fsum')),'fit: 6 hours for Doomsday picks 3, got '+await p.textContent('#fsum'));
+ ok(/isn't enough for the essentials/.test(await p.textContent('#fout')),'fit: says essentials do not fit');
+ await p.selectOption('#f-min','c');await p.fill('#f-hrs','1.5');await p.waitForTimeout(100);
+ const used=await p.evaluate(()=>{const o={minutes:90,tv:true,ext:true,key:true,seen:{}};return MCUB.budgetPlan(MCU.E,'doomsday',o).used});ok(used<=90,'fit: custom hours stay in budget');
+ ok(/^1\.5 hours|^90 minutes|^1\.5/.test(await p.textContent('#fsum')),'fit: custom summary, got '+await p.textContent('#fsum'));
+ await p.selectOption('#f-min','');await p.waitForTimeout(80);ok((await p.textContent('#fsum'))==='Prototype','fit: cleared');
+ await p.evaluate(()=>{document.getElementById('fit').open=false})}
 // R04 MW-73: Multiverse of Madness lists WandaVision, a short show with no guide, so the toggle note must show
 await p.evaluate(()=>{location.hash='mom'});await p.waitForTimeout(120);await p.click('#m-ess');await p.waitForTimeout(60);
 {const ids=await p.evaluate(()=>MCU.plan('mom').filter(MCU.shown).map(x=>x.id));

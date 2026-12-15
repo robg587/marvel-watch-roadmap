@@ -98,7 +98,10 @@ aside{position:sticky;top:16px}
 select{font:600 16px Inter,sans-serif;min-height:44px;width:100%;border-radius:10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:6px 10px;margin-top:6px}
 .plan{background:var(--card);border-radius:12px;padding:4px 14px;margin:0 0 4px}
 .plan summary{cursor:pointer;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:16px}
-#psum{color:var(--mute);font-size:15px}
+#psum,.fsum{color:var(--mute);font-size:15px}
+.fgrp{font:700 15px Inter,sans-serif;margin:12px 0 6px}
+ol.days li.bk{border-left-color:var(--mute)}
+ol.days li.sk{border-left:4px dashed var(--line)}
 .pctl{display:grid;grid-template-columns:auto minmax(0,140px);gap:8px 12px;align-items:center;margin:6px 0 10px;max-width:360px}
 .pctl input,.pctl select{font:600 16px Inter,sans-serif;min-height:44px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:6px 10px;width:100%;margin:0}
 .pbtn{grid-column:1/-1;justify-self:start;background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:10px 14px;font:600 14px Inter,sans-serif;min-height:44px;cursor:pointer}
@@ -204,6 +207,13 @@ footer p{margin:0 0 8px;max-width:80ch}
         <button type="button" id="p-copy" class="pbtn">Copy plan</button>
       </div>
       <div id="pout"></div>
+    </details>
+    <details class="plan" id="fit"><summary><b>Fit it to my time</b> <span id="fsum" class="fsum">Prototype</span></summary>
+      <div class="pctl">
+        <label for="f-min">Time you have</label><select id="f-min"><option value="">Choose</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option><option value="180">3 hours</option><option value="240">4 hours</option><option value="360">6 hours</option><option value="480">8 hours</option><option value="720">12 hours</option><option value="1440">24 hours</option><option value="c">Other</option></select>
+        <label for="f-hrs" id="f-hrsl" hidden>Hours</label><input id="f-hrs" type="number" min="0.5" max="48" step="0.5" inputmode="decimal" hidden>
+      </div>
+      <div id="fout"><p class="gn">Pick how much time you have. It picks the titles that matter most for this one, never goes over, and says what it left out.</p></div>
     </details>
     <ol class="road" id="road"></ol>
     <p class="vote">Did this list work for you? <a href="feedback.html">Tell me in two minutes</a>. Nothing is sent from this site.</p>
@@ -898,6 +908,73 @@ const C={ASSIST,RETRIEVE,SPOILERS,CLEAN,NAMES,REF};
 if(typeof module==='object'&&module.exports)module.exports=C;else root.MCUEVAL=C;
 })(typeof window!=='undefined'?window:globalThis);
 
+// Time budget planner (prototype). Picks the most useful titles that fit a hard time limit.
+// Multiple-choice knapsack over the target's Full context list: for each title, skip it, watch it in full, or watch
+// key episodes where a guide exists. Exact dynamic programming over minutes. Deterministic. No AI, no server.
+// Design: TIME-BUDGET-DESIGN.md. Deviations, all listed in eval/budget/BUDGET-REPORT.md:
+//  (1) direct written links that the crash course drops still count high (8), so they come back once the title
+//      that covered them is seen; crash course 10, other Essentials 5, Full context 1.
+//  (2) prerequisites are not forced; a skipped one is noted on the card instead.
+//  (3) story titles come first: background (Full context only) is used only to fill leftover time and can never
+//      change which story titles are picked. (2 and the first draft of 1 were set before any results; 1 as written
+//      and 3 came after run v0 failed T01 and T08.)
+// Values are internal and never shown as a score.
+(function(root){
+const W={crash:10,direct:8,ess:5,full:1},STORY=1000,KEYSHARE=0.8,MAXMIN=2880;
+function budgetPlan(E,tid,opt){
+  opt={tv:true,ext:true,key:true,seen:{},...(opt||{})};
+  const t=E.by[tid];if(!t)throw new Error('unknown title '+tid);
+  const minutes=Math.max(0,Math.min(MAXMIN,Math.floor(+opt.minutes||0)));
+  const seen=opt.seen||{},vis=x=>(opt.tv||x.ty==='m')&&(opt.ext||x.st==='M');
+  const base={o:'rel',tv:opt.tv,ext:opt.ext};
+  const list=m=>E.plan(tid,{...base,m}).filter(x=>x.kind!=='bg'&&vis(x)&&!seen[x.id]);
+  const ess=list('ess'),essIds=new Set(ess.map(x=>x.id)),crash=new Set(E.crashPicks(tid));
+  const cands=list('full');
+  const items=cands.map(x=>{
+    const tier=crash.has(x.id)?'crash':t.e.includes(x.id)?'direct':essIds.has(x.id)?'ess':'full';
+    const guess=!!(x.prov&&x.prov[0]!=='confirmed');
+    const v=W[tier]*10/(guess?2:1)*(tier==='full'?1:STORY);
+    const opts=[{kind:'full',min:E.mins(x,false),val:v}];
+    if(opt.key&&E.KE[x.id]){const km=E.mins(x,true);if(km<opts[0].min)opts.push({kind:'key',min:km,val:Math.round(v*KEYSHARE),n:E.KE[x.id].n})}
+    return {x,tier,guess,opts};
+  });
+  // suffix DP: best[i][m] = [value, -count] for items i..n-1 within m minutes
+  const n=items.length,better=(a,b)=>a[0]>b[0]||(a[0]===b[0]&&a[1]>b[1]);
+  const best=Array.from({length:n+1},()=>null);best[n]=Array.from({length:minutes+1},()=>[0,0]);
+  for(let i=n-1;i>=0;i--){const row=new Array(minutes+1),nx=best[i+1];
+    for(let m=0;m<=minutes;m++){let b=nx[m];for(const o of items[i].opts)if(o.min<=m){const r=nx[m-o.min],c=[r[0]+o.val,r[1]-1];if(better(c,b))b=c}row[m]=b}
+    best[i]=row}
+  // forward pass: on a tie, take the earlier title (items are in release order)
+  const pick=new Map();let m=minutes;
+  for(let i=0;i<n;i++){const target=best[i][m];let chosen=null;
+    for(const o of items[i].opts)if(o.min<=m){const r=best[i+1][m-o.min];if(r[0]+o.val===target[0]&&r[1]-1===target[1]&&(!chosen||o.val>chosen.val))chosen=o}
+    if(chosen){pick.set(items[i].x.id,chosen);m-=chosen.min}}
+  const used=minutes-m;
+  const essMin=ess.reduce((a,x)=>a+E.mins(x,opt.key),0);
+  const name=id=>E.by[id].t;
+  const out={target:tid,minutes,used,essentialsMinutes:essMin,essentialsFit:essMin<=minutes,watch:[],key:[],skipped:[]};
+  for(const it of items){const o=pick.get(it.x.id),x=it.x;
+    const why=(E.WHY[tid+'>'+x.id])||x.reason||null;
+    if(o){const missing=x.e.filter(p=>essIds.has(p)&&!pick.has(p)&&!seen[p]&&cands.some(c=>c.id===p)).map(name);
+      const row={id:x.id,title:x.t,min:o.min,tier:it.tier,guess:it.guess,why,needsSkipped:missing};
+      if(o.kind==='key'){row.keyEpisodes=o.n;row.fullMin=it.opts[0].min;out.key.push(row)}else out.watch.push(row)}
+    else{const tooBig=it.opts.every(p=>p.min>minutes);
+      const r=it.tier==='direct'||it.tier==='crash'?(tooBig?'Skipped for time. It leads straight into this, but on its own it needs more time than you have.':'Skipped for time. It leads straight into this, but it didn\'t fit with the other picks.')
+        :it.tier==='ess'?'Skipped for time. It helps with the story, but other picks mattered more for the time you have.'
+        :'Skipped. Background only, not needed for the story.';
+      out.skipped.push({id:x.id,title:x.t,min:it.opts[0].min,tier:it.tier,guess:it.guess,reason:r+(it.guess?' Its link is a guess until the film is out.':'')})}}
+  out.value=best[0][minutes][0];
+  return out;
+}
+// what 1 and 2 more hours would add
+function moreTime(E,tid,opt){const now=budgetPlan(E,tid,opt),ids=p=>new Set([...p.watch,...p.key].map(x=>x.id));
+  return [60,120].map(extra=>{if(now.minutes+extra>MAXMIN)return null;const p=budgetPlan(E,tid,{...opt,minutes:now.minutes+extra}),a=ids(now),b=ids(p);
+    const all=[...now.watch,...now.key,...p.watch,...p.key],story=id=>all.find(x=>x.id===id).tier!=='full';
+    return {extra,adds:[...p.watch,...p.key].filter(x=>!a.has(x.id)&&x.tier!=='full').map(x=>x.title),drops:[...a].filter(i=>!b.has(i)&&story(i)).map(i=>E.by[i].t)}}).filter(Boolean)}
+const B={budgetPlan,moreTime,W,KEYSHARE,MAXMIN,STORY};
+if(typeof module!=='undefined'&&module.exports)module.exports=B;else root.MCUB=B;
+})(typeof window!=='undefined'?window:globalThis);
+
 </script>
 <script>
 {
@@ -907,7 +984,7 @@ const POP=['doomsday','bnd','sw','eg','nwh','dp','vq'];
 const $=s=>document.getElementById(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const yr=d=>d.slice(0,4);
-const DEF={t:'doomsday',m:'ess',o:'rel',tv:true,ext:true,hide:false,key:true,bgo:false,pd:null,hpd:3,share:false,nick:'',w:{}};
+const DEF={t:'doomsday',m:'ess',o:'rel',tv:true,ext:true,hide:false,key:true,bgo:false,fit:null,pd:null,hpd:3,share:false,nick:'',w:{}};
 let S={...DEF};
 try{const o=JSON.parse(localStorage.getItem('mcu-road')||'{}');if(o&&typeof o==='object'){for(const k of Object.keys(DEF))if(k in o)S[k]=o[k];if(!S.w||typeof S.w!=='object')S.w={}}}catch(e){}
 // v8 levels are crash/ess/full. v5 to v7 used ess/more/all: "more" was essentials plus a few extras, "all" the long chain.
@@ -1015,7 +1092,7 @@ function render(){
   $('nx').textContent=nx?`${nx.t} (${yr(nx.d)})`:g.t;
   if(location.hash.slice(1)!==hashFor()&&!/^(eval|label|feedback)$/.test(location.hash.slice(1)))history.replaceState(null,'','#'+hashFor());
   $('cpbox').hidden=true;
-  renderPlan(L,g);
+  renderPlan(L,g);renderFit(g);
   save();
 }
 
@@ -1029,6 +1106,32 @@ const fmtDay=d=>d.toLocaleDateString(undefined,{weekday:'short',month:'short',da
 const buildPlan=(L,hpd)=>E.buildPlan(L,hpd,{key:S.key,seen:S.w});
 const itemTxt=o=>o.a?`${o.x.t}, ${keyOn(o.x)?'key ':''}episodes ${o.a===o.b?o.a:o.a+' to '+o.b}${o.a===1&&o.b===o.of?' (all)':''}`:o.x.t;
 let planText='';
+// ---- fit it to my time (prototype, src/budget.js) ----
+const fmtH=m=>m<60?`${m} minutes`:hrs(m);
+function renderFit(g){
+  const sel=$('f-min'),preset=[...sel.options].some(o=>o.value===String(S.fit));
+  if(document.activeElement!==sel)sel.value=S.fit==null?'':preset?String(S.fit):'c';
+  const custom=sel.value==='c';$('f-hrs').hidden=!custom;$('f-hrsl').hidden=!custom;
+  if(custom&&document.activeElement!==$('f-hrs')&&S.fit)$('f-hrs').value=S.fit/60;
+  if(!S.fit||!window.MCUB){$('fsum').textContent='Prototype';return}
+  const o={minutes:S.fit,tv:S.tv,ext:S.ext,key:S.key,seen:S.w},p=MCUB.budgetPlan(E,S.t,o);
+  const story=p.watch.filter(x=>x.tier!=='full'),extra=p.watch.filter(x=>x.tier==='full');
+  const n=p.watch.length+p.key.length;
+  $('fsum').textContent=`${fmtH(S.fit)}: ${n} ${n===1?'title':'titles'}, ${fmtH(p.used)}`;
+  const li=(x,cls,sub)=>`<li class="${cls}"><b>${esc(x.title)}</b><span>${esc(sub)}</span></li>`;
+  let h=p.essentialsFit?'':`<p class="over">${fmtH(S.fit)} isn't enough for the essentials (about ${fmtH(p.essentialsMinutes)}). Here's the best use of ${fmtH(S.fit)}.</p>`;
+  if(!n)h+='<p class="gn">Nothing fits in that time. Try a little more.</p>';
+  if(story.length)h+=`<p class="fgrp">Watch</p><ol class="days">${story.map(x=>li(x,'',[fmtH(x.min),x.why,x.guess?'The link is a guess until the film is out.':'',x.needsSkipped.length?`It builds on ${x.needsSkipped.join(', ')}, which didn't fit.`:''].filter(Boolean).join('. ').replace(/\.\./g,'.'))).join('')}</ol>`;
+  if(p.key.length)h+=`<p class="fgrp">Watch key episodes</p><ol class="days">${p.key.map(x=>li(x,'',`${x.keyEpisodes} key episodes, ${fmtH(x.min)} instead of ${fmtH(x.fullMin)}`)).join('')}</ol>`;
+  if(extra.length)h+=`<p class="fgrp">If you have time left</p><ol class="days">${extra.map(x=>li(x,'bk',`${fmtH(x.min)}. Background only, not needed for the story.`)).join('')}</ol>`;
+  const sk=p.skipped.filter(x=>x.tier!=='full'),bg=p.skipped.length-sk.length;
+  if(sk.length)h+=`<p class="fgrp">Skipped for time</p><ol class="days">${sk.map(x=>li(x,'sk',`${fmtH(x.min)}. ${x.reason.replace(/^Skipped for time\. /,'')}`)).join('')}</ol>`;
+  if(bg)h+=`<p class="gn">${bg} background ${bg===1?'title':'titles'} left out. See Full context for them.</p>`;
+  const more=MCUB.moreTime(E,S.t,o).filter(m=>m.adds.length).filter((m,i,a)=>!i||m.adds.join()!==a[0].adds.join());
+  if(more.length)h+=`<p class="gn">${more.map(m=>`With ${m.extra===60?'1 more hour':'2 more hours'}: adds ${esc(m.adds.join(', '))}${m.drops.length?` instead of ${esc(m.drops.join(', '))}`:''}.`).join(' ')}</p>`;
+  h+='<p class="gn">Prototype. It weighs titles by how directly they lead into this one. Tell me if the cuts make sense.</p>';
+  $('fout').innerHTML=h;
+}
 function renderPlan(L,g){
   const days=S.pd||autoDays(g),hpd=S.hpd||3;
   if(document.activeElement!==$('p-days'))$('p-days').value=days;
@@ -1090,6 +1193,8 @@ $('f-seen').onchange=e=>{S.hide=e.target.checked;render()};
 $('f-key').onchange=e=>{S.key=e.target.checked;render()};
 $('p-days').onchange=e=>{const v=Math.round(+e.target.value);S.pd=v>=1&&v<=60?v:null;render()};
 $('p-hpd').onchange=e=>{S.hpd=+e.target.value||3;render()};
+$('f-min').onchange=e=>{const v=e.target.value;if(v==='c'){$('f-hrs').hidden=false;$('f-hrsl').hidden=false;$('f-hrs').focus();return}S.fit=v?+v:null;render()};
+$('f-hrs').oninput=e=>{const h=parseFloat(e.target.value);S.fit=h>0?Math.min(2880,Math.round(h*60)):null;render()};
 $('plan').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(b){S.m=b.dataset.m;render()}});
 $('p-copy').onclick=async()=>{const box=$('cpbox');if(!planText)return;if(await cp(planText)){box.hidden=true;say('Plan copied. Paste it in your group chat.')}else{box.value=planText;box.hidden=false;box.focus();box.select();say('Copying was blocked here, so the plan is below, already selected.')}};
 $('warn').addEventListener('click',e=>{if(e.target.id==='showall'){S.tv=true;S.ext=true;render()}else if(e.target.id==='bgadd'){S.bgo=true;render()}else if(e.target.id==='bgdrop'){S.bgo=false;render()}});

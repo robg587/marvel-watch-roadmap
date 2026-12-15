@@ -45,6 +45,7 @@ await p.evaluate(()=>{location.hash='doomsday'});await p.waitForTimeout(150);
 await p.evaluate(()=>{const d=document.getElementById('plan');d.open=true});await p.fill('#p-days','4');await p.waitForTimeout(80);
 ok(await p.locator('#pout ol.days li').count()>0,'day plan renders');
 await p.uncheck('#f-tv');await p.waitForTimeout(80);ok(await p.locator('#bgadd').count()===1,'background opt-in present');await p.check('#f-tv');
+await p.evaluate(()=>{document.getElementById('fit').open=true});await p.selectOption('#f-min','240');await p.waitForTimeout(100);ok(/^4 hours: \d+ title/.test(await p.textContent('#fsum')),'fit panel works on the public site');
 // static pages
 const t=await cx.newPage();t.on('pageerror',e=>errs.push(e.message));
 await t.goto(U+'t/thun/');ok((await t.textContent('h1'))==='What to watch before Thunderbolts*','title page');
