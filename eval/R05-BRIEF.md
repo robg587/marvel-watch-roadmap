@@ -1,6 +1,6 @@
 # R05: brief for an outside case author
 
-**Status.** Not started. Needs someone who hasn't seen v8 or v9 output.
+**Status.** Not started. Needs someone who hasn't seen v8 or v9 output. The full package for the author, with the time budget, filters, key episodes and spoilers added, is in `eval/r05/`.
 
 R04 can't judge v9 any more, because its failures shaped v9. R05 is the fair test. It needs a new author, new cases and a key frozen before anyone runs the app.
 
