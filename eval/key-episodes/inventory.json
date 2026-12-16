@@ -1,0 +1,685 @@
+{
+ "note": "Counts use the engine on this branch. \"whatIf\" is a sensitivity test with a stand-in guide at 30% or 50% of the runtime. No episodes were chosen. It shows where a guide could matter, not what it should contain.",
+ "engine": "v9",
+ "films": 63,
+ "series": 32,
+ "withGuide": [
+  "Agents of S.H.I.E.L.D.",
+  "Daredevil",
+  "What If...?",
+  "X-Men: The Animated Series"
+ ],
+ "presetsMinutes": [
+  120,
+  240,
+  360,
+  480,
+  720
+ ],
+ "rows": [
+  {
+   "id": "fws",
+   "title": "The Falcon and the Winter Soldier",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 1,
+   "filmEssentialsLists": 2,
+   "filmFullLists": 3,
+   "essentialsFor": [
+    "Captain America: Brave New World",
+    "Thunderbolts*"
+   ],
+   "distinctWrittenReasons": 2,
+   "whatIf30": {
+    "plansWhereNeeded": 10,
+    "wouldNowFit": 4
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 10,
+    "wouldNowFit": 1
+   }
+  },
+  {
+   "id": "wv",
+   "title": "WandaVision",
+   "episodes": 9,
+   "minutes": 405,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 2,
+   "filmFullLists": 2,
+   "essentialsFor": [
+    "Doctor Strange in the Multiverse of Madness",
+    "The Marvels"
+   ],
+   "distinctWrittenReasons": 2,
+   "whatIf30": {
+    "plansWhereNeeded": 10,
+    "wouldNowFit": 4
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 10,
+    "wouldNowFit": 2
+   }
+  },
+  {
+   "id": "msm",
+   "title": "Ms. Marvel",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 1,
+   "filmEssentialsLists": 1,
+   "filmFullLists": 1,
+   "essentialsFor": [
+    "The Marvels"
+   ],
+   "distinctWrittenReasons": 1,
+   "whatIf30": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 3
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 1
+   }
+  },
+  {
+   "id": "loki2",
+   "title": "Loki (season 2)",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 1,
+   "filmEssentialsLists": 1,
+   "filmFullLists": 2,
+   "essentialsFor": [
+    "Avengers: Doomsday"
+   ],
+   "distinctWrittenReasons": 1,
+   "whatIf30": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 1
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "shh",
+   "title": "She-Hulk: Attorney at Law",
+   "episodes": 9,
+   "minutes": 405,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 1,
+   "filmFullLists": 1,
+   "essentialsFor": [
+    "Spider-Man: Brand New Day"
+   ],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 1
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "olk",
+   "title": "The Punisher: One Last Kill",
+   "episodes": null,
+   "minutes": 130,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 1,
+   "filmFullLists": 1,
+   "essentialsFor": [
+    "Spider-Man: Brand New Day"
+   ],
+   "distinctWrittenReasons": 1,
+   "whatIf30": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 4
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 4
+   }
+  },
+  {
+   "id": "hol",
+   "title": "The Guardians of the Galaxy Holiday Special",
+   "episodes": 44,
+   "minutes": 44,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 1,
+   "filmFullLists": 1,
+   "essentialsFor": [
+    "Guardians of the Galaxy Vol. 3"
+   ],
+   "distinctWrittenReasons": 1,
+   "whatIf30": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 5,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "aos",
+   "title": "Agents of S.H.I.E.L.D.",
+   "episodes": 136,
+   "minutes": 5848,
+   "hasGuide": true,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": null,
+   "whatIf50": null
+  },
+  {
+   "id": "dd",
+   "title": "Daredevil",
+   "episodes": 39,
+   "minutes": 2145,
+   "hasGuide": true,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": null,
+   "whatIf50": null
+  },
+  {
+   "id": "jj",
+   "title": "Jessica Jones",
+   "episodes": 39,
+   "minutes": 2145,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "xtas",
+   "title": "X-Men: The Animated Series",
+   "episodes": 76,
+   "minutes": 1672,
+   "hasGuide": true,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": null,
+   "whatIf50": null
+  },
+  {
+   "id": "lc",
+   "title": "Luke Cage",
+   "episodes": 26,
+   "minutes": 1430,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "pun",
+   "title": "The Punisher",
+   "episodes": 26,
+   "minutes": 1430,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "if",
+   "title": "Iron Fist",
+   "episodes": 23,
+   "minutes": 1265,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "whatif",
+   "title": "What If...?",
+   "episodes": 26,
+   "minutes": 780,
+   "hasGuide": true,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 1,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": null,
+   "whatIf50": null
+  },
+  {
+   "id": "def",
+   "title": "The Defenders",
+   "episodes": 8,
+   "minutes": 440,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "agatha",
+   "title": "Agatha All Along",
+   "episodes": 9,
+   "minutes": 405,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "ddba",
+   "title": "Daredevil: Born Again (season 1)",
+   "episodes": 9,
+   "minutes": 405,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 1,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "wonderman",
+   "title": "Wonder Man",
+   "episodes": 8,
+   "minutes": 360,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "vq",
+   "title": "VisionQuest",
+   "episodes": 8,
+   "minutes": 360,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "x97",
+   "title": "X-Men '97 (season 1)",
+   "episodes": 10,
+   "minutes": 300,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "loki",
+   "title": "Loki (season 1)",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 4,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "hawk",
+   "title": "Hawkeye",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 1,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "mk",
+   "title": "Moon Knight",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "si",
+   "title": "Secret Invasion",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "ironheart",
+   "title": "Ironheart",
+   "episodes": 6,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "ddba2",
+   "title": "Daredevil: Born Again (season 2)",
+   "episodes": null,
+   "minutes": 270,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "echo",
+   "title": "Echo",
+   "episodes": 5,
+   "minutes": 225,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "x972",
+   "title": "X-Men '97 (season 2)",
+   "episodes": null,
+   "minutes": 180,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "eow",
+   "title": "Eyes of Wakanda",
+   "episodes": 4,
+   "minutes": 120,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "mz",
+   "title": "Marvel Zombies",
+   "episodes": 4,
+   "minutes": 120,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  },
+  {
+   "id": "wbn",
+   "title": "Werewolf by Night",
+   "episodes": 53,
+   "minutes": 53,
+   "hasGuide": false,
+   "released": true,
+   "filmCrashLists": 0,
+   "filmEssentialsLists": 0,
+   "filmFullLists": 0,
+   "essentialsFor": [],
+   "distinctWrittenReasons": 0,
+   "whatIf30": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   },
+   "whatIf50": {
+    "plansWhereNeeded": 0,
+    "wouldNowFit": 0
+   }
+  }
+ ]
+}
