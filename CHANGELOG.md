@@ -5,6 +5,9 @@ Each entry gives the problem, its root cause, the change, what I expected, what 
 
 ## Time budget prototype (branch feature/time-budget, not live)
 
+- **Changed (v2).** No background filler. The time you pick is a limit, not a target. The plan has four groups: recommended, important context that didn't fit, optional background (only counted if you add it) and time left. A context pick now comes with its previous chapter when both have the same leads (32 pairs, like Thor and The Dark World). A direct lead-in can stand alone, with a warning.
+- **Measured (v2).** 12 of 12 development cases, 12,205 checks. Of 855 plans compared with v1, 620 are the same, 226 change only background, 9 change story picks. Three of those nine leave a short plan empty or thinner (Age of Ultron in 2 hours, Guardians Vol. 3 in 1 or 2 hours). See eval/budget/METHOD.md.
+
 - **Added.** "Fit it to my time": pick a time and get the most useful plan that fits, with what was skipped and why. Exact knapsack in the browser. Engine unchanged.
 - **Measured.** 12 of 12 frozen cases after two general rule changes (10 of 12 before them, both runs kept). 1,900 property runs pass. Meets C01's budget criteria on both budget cases, which no product tested met.
 - **Limits.** Weights are untested with people. Only 4 shows have key-episode guides. See eval/budget/BUDGET-REPORT.md.

@@ -433,21 +433,34 @@ function renderFit(g){
   if(custom&&document.activeElement!==$('f-hrs')&&S.fit)$('f-hrs').value=S.fit/60;
   if(!S.fit||!window.MCUB){$('fsum').textContent='Prototype';return}
   const o={minutes:S.fit,tv:S.tv,ext:S.ext,key:S.key,seen:S.w},p=MCUB.budgetPlan(E,S.t,o);
-  const story=p.watch.filter(x=>x.tier!=='full'),extra=p.watch.filter(x=>x.tier==='full');
+  // optional background the viewer added: never counted by the planner, only by the viewer
+  if(S.fxT!==S.t){S.fx={};S.fxT=S.t}
+  const added=p.optional.filter(x=>S.fx[x.id]),addMin=added.reduce((a,x)=>a+x.min,0),left=p.left-addMin;
   const n=p.watch.length+p.key.length;
   $('fsum').textContent=`${fmtH(S.fit)}: ${n} ${n===1?'title':'titles'}, ${fmtH(p.used)}`;
-  const li=(x,cls,sub)=>`<li class="${cls}"><b>${esc(x.title)}</b><span>${esc(sub)}</span></li>`;
+  const li=(x,cls,sub,btn)=>`<li class="${cls}"><b>${esc(x.title)}</b><span>${esc(sub)}</span>${btn||''}</li>`;
+  const sent=a=>a.filter(Boolean).map(t=>t.replace(/\.$/,'')).join('. ')+'.';
   let h=p.essentialsFit?'':`<p class="over">${fmtH(S.fit)} isn't enough for the essentials (about ${fmtH(p.essentialsMinutes)}). Here's the best use of ${fmtH(S.fit)}.</p>`;
   if(!n)h+='<p class="gn">Nothing fits in that time. Try a little more.</p>';
-  if(story.length)h+=`<p class="fgrp">Watch</p><ol class="days">${story.map(x=>li(x,'',[fmtH(x.min),x.why,x.guess?'The link is a guess until the film is out.':'',x.needsSkipped.length?`It builds on ${x.needsSkipped.join(', ')}, which didn't fit.`:''].filter(Boolean).join('. ').replace(/\.\./g,'.'))).join('')}</ol>`;
-  if(p.key.length)h+=`<p class="fgrp">Watch key episodes</p><ol class="days">${p.key.map(x=>li(x,'',`${x.keyEpisodes} key episodes, ${fmtH(x.min)} instead of ${fmtH(x.fullMin)}`)).join('')}</ol>`;
-  if(extra.length)h+=`<p class="fgrp">If you have time left</p><ol class="days">${extra.map(x=>li(x,'bk',`${fmtH(x.min)}. Background only, not needed for the story.`)).join('')}</ol>`;
-  const sk=p.skipped.filter(x=>x.tier!=='full'),bg=p.skipped.length-sk.length;
-  if(sk.length)h+=`<p class="fgrp">Skipped for time</p><ol class="days">${sk.map(x=>li(x,'sk',`${fmtH(x.min)}. ${x.reason.replace(/^Skipped for time\. /,'')}`)).join('')}</ol>`;
-  if(bg)h+=`<p class="gn">${bg} background ${bg===1?'title':'titles'} left out. See Full context for them.</p>`;
+  const rec=[...p.watch,...p.key].sort((a,b)=>E.by[a.id].d.localeCompare(E.by[b.id].d));
+  if(rec.length)h+=`<p class="fgrp">1. Recommended (${fmtH(p.used)})</p><ol class="days">${rec.map(x=>li(x,x.tier==='full'?'bk':'',sent([
+    x.keyEpisodes?`${x.keyEpisodes} key episodes, ${fmtH(x.min)} instead of ${fmtH(x.fullMin)}`:fmtH(x.min),
+    x.tier==='full'?`The chapter before ${x.previousChapterFor.join(', ')}. In the plan so that one makes sense`:x.why,
+    x.guess?'The link is a guess until the film is out':'',
+    x.buildsOnSkipped.length?`It also builds on ${x.buildsOnSkipped.join(', ')}, which didn't fit`:'']))).join('')}</ol>`;
+  if(p.warnings.length)h+=`<p class="gn">${esc(p.warnings.join(' '))}</p>`;
+  if(p.notFit.length)h+=`<p class="fgrp">2. Important context that didn't fit</p><ol class="days">${p.notFit.map(x=>li(x,'sk',`${fmtH(x.min)}. ${x.reason}`)).join('')}</ol>`;
+  const opt=p.optional.filter(x=>S.fx[x.id]||x.min<=left);
+  if(opt.length)h+=`<p class="fgrp">3. Optional background</p><p class="gn">Not needed for the story, and not counted in the plan unless you add it.</p><ol class="days">${opt.map(x=>li(x,'bk',sent([fmtH(x.min),x.guess?'The link is a guess until the film is out':'']),
+    `<button type="button" class="pbtn fx" data-fx="${esc(x.id)}" aria-pressed="${S.fx[x.id]?'true':'false'}">${S.fx[x.id]?'Remove':'Add'}</button>`)).join('')}</ol>`;
+  else h+=`<p class="fgrp">3. Optional background</p>`;
+  const rest=p.skippedBackground-opt.length;
+  if(rest)h+=`<p class="gn">${opt.length?rest+' more':rest} background ${rest===1?'title':'titles'} won't fit in the time left. See Full context for them.</p>`;
+  else if(!opt.length)h+='<p class="gn">None for this title.</p>';
+  h+=`<p class="fgrp">4. Time left</p><p class="gn">${left>0?`${fmtH(left)} of ${fmtH(S.fit)} unused`:`None. The plan uses all ${fmtH(S.fit)}`}${addMin?`, after ${fmtH(addMin)} of background you added`:''}. The time you pick is a limit, not a target.</p>`;
   const more=MCUB.moreTime(E,S.t,o).filter(m=>m.adds.length).filter((m,i,a)=>!i||m.adds.join()!==a[0].adds.join());
   if(more.length)h+=`<p class="gn">${more.map(m=>`With ${m.extra===60?'1 more hour':'2 more hours'}: adds ${esc(m.adds.join(', '))}${m.drops.length?` instead of ${esc(m.drops.join(', '))}`:''}.`).join(' ')}</p>`;
-  h+='<p class="gn">Prototype. It weighs titles by how directly they lead into this one. Tell me if the cuts make sense.</p>';
+  h+='<p class="gn">Prototype. It weighs titles by how directly they lead into this one and keeps a film with the chapter right before it. Tell me if the cuts make sense.</p>';
   $('fout').innerHTML=h;
 }
 function renderPlan(L,g){
@@ -568,6 +581,7 @@ $('f-key').onchange=e=>{S.key=e.target.checked;render()};
 $('p-days').onchange=e=>{const v=Math.round(+e.target.value);S.pd=v>=1&&v<=60?v:null;render()};
 $('p-hpd').onchange=e=>{S.hpd=+e.target.value||3;render()};
 $('f-min').onchange=e=>{const v=e.target.value;if(v==='c'){$('f-hrs').hidden=false;$('f-hrsl').hidden=false;$('f-hrs').focus();return}S.fit=v?+v:null;render()};
+$('fout').onclick=e=>{const b=e.target.closest('[data-fx]');if(!b)return;const id=b.dataset.fx;if(S.fx[id])delete S.fx[id];else S.fx[id]=1;render()};
 $('f-hrs').oninput=e=>{const h=parseFloat(e.target.value);S.fit=h>0?Math.min(2880,Math.round(h*60)):null;render()};
 $('plan').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(b){S.m=b.dataset.m;render()}});
 $('p-copy').onclick=async()=>{const box=$('cpbox');if(!planText)return;if(await cp(planText)){box.hidden=true;say('Plan copied. Paste it in your group chat.')}else{box.value=planText;box.hidden=false;box.focus();box.select();say('Copying was blocked here, so the plan is below, already selected.')}};

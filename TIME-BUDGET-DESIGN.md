@@ -1,6 +1,6 @@
 # Hard time budget: design (before implementation)
 
-**Status.** Prototype built on branch feature/time-budget. Not live. See eval/budget/BUDGET-REPORT.md, which lists three changes from this design. C01 confirmed that none of the five products tested picks titles to fit a time limit.
+**Status.** Prototype built on branch feature/time-budget. Not live. See eval/budget/BUDGET-REPORT.md, which lists three changes from this design. C01 confirmed that none of the five products tested picks titles to fit a time limit. v2 (no filler, four groups, next-chapter rule) is described in eval/budget/METHOD.md.
 
 ## The problem
 

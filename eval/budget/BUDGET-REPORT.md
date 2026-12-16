@@ -1,5 +1,7 @@
 # Time budget prototype: results
 
+> **Update, v2.** This report describes v1. v2 removes background filler, shows four groups (recommended, context that didn't fit, optional background, time left) and keeps a context pick with its previous chapter. The method, the 9 plans where story picks changed and the limits are in `METHOD.md`. The 12 cases here are development cases, not an evaluation.
+
 **Status.** Prototype on branch `feature/time-budget`, stacked on `engine/v9`. Not live. It needs your review and the 5-person check from the design before release.
 
 ## What it does
