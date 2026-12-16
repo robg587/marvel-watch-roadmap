@@ -5,6 +5,7 @@
 //   settings (defaults): {level:"ess", order:"rel", tv:true, ext:true, hide:false, key:false, seen:[]}
 //   steps, run in order: {do:"record", label} · {do:"level", value:"crash"|"ess"|"full"} · {do:"order", value:"rel"|"story"}
 //     {do:"tv"|"ext"|"hide"|"key", value:true|false} · {do:"seenTitle", title} · {do:"seenFirst", n, type:"movie"|"any"}
+//     {do:"fit", minutes} opens "Fit it to my time" and sets the time (builds without the panel report Unsupported feature)
 //   With no steps, the case records one state, labelled "result".
 // Each case starts in a new browser context (empty storage), so nothing carries over between cases.
 const {chromium}=require('playwright');const fs=require('fs'),path=require('path'),crypto=require('crypto');
@@ -80,7 +81,11 @@ const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,'');
             totals:{listTitles:all.length,displayedCards:cards.length,remainingTitles:all.filter(x=>!S.w[x.id]).length,
               listMinutes:all.reduce((a,x)=>a+E.mins(x,!!S.key),0),remainingMinutes:all.filter(x=>!S.w[x.id]).reduce((a,x)=>a+E.mins(x,!!S.key),0),
               estimatedRuntimes:all.filter(x=>x.len==null).map(x=>x.t)},
-            dayPlanSummary:T('#psum')}});
+            dayPlanSummary:T('#psum'),
+            fit:(document.getElementById('fit')||{}).open&&S.fit?{minutes:S.fit,summary:T('#fsum'),text:T('#fout'),
+              plan:window.MCUB?(p=>({recommended:[...p.watch,...p.key].map(x=>({id:x.id,title:x.title,minutes:x.min,keyEpisodes:x.keyEpisodes||null,previousChapterFor:x.previousChapterFor||[]})),
+                didNotFit:(p.notFit||p.skipped||[]).map(x=>({id:x.id,title:x.title,reason:x.reason})),optional:(p.optional||[]).map(x=>x.title),
+                warnings:p.warnings||[],minutesUsed:p.used,minutesLeft:p.left??(S.fit-p.used)}))(MCUB.budgetPlan(E,S.t,{minutes:S.fit,tv:S.tv,ext:S.ext,key:S.key,seen:S.w})):null}:null}});
         if(c.screenshots){const f=`${c.id}-${r.states.length+1}-${label.replace(/[^a-z0-9]+/gi,'-')}.png`;
           await p.screenshot({path:path.join(outDir,'screenshots',f),fullPage:true});st.screenshot='screenshots/'+f}
         r.states.push({label,...st})};
@@ -95,6 +100,10 @@ const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,'');
         else if(s.do==='seenFirst'){const ids=await p.$$eval('#road li.st:not(.goal)',(ls,ty)=>ls.map(li=>({id:li.querySelector('input[data-w]').dataset.w,ty:MCU.E.by[li.querySelector('input[data-w]').dataset.w].ty})).filter(x=>ty!=='movie'||x.ty==='m').map(x=>x.id),s.type||'any');
           s.markedIds=ids.slice(0,s.n);if(s.markedIds.length<s.n)r.unsupported.push(`only ${s.markedIds.length} matching titles to mark`);
           for(const id of s.markedIds){await p.click(`#road input[data-w="${id}"]`);await p.waitForTimeout(120)}}
+        else if(s.do==='fit'){if(!(await p.$('#f-min'))){r.unsupported.push('control fit');continue}
+          await p.evaluate(()=>{document.getElementById('fit').open=true});const v=String(s.minutes);
+          if(await p.$(`#f-min option[value="${v}"]`))await p.selectOption('#f-min',v);else{await p.selectOption('#f-min','c');await p.fill('#f-hrs',String(s.minutes/60))}
+          await p.waitForTimeout(150)}
         else r.unsupported.push('unknown step '+s.do);
       }
       r.status=errs.some(e=>e.startsWith('pageerror'))?'Application error':r.unsupported.some(u=>/^(level|order|control|unknown)/.test(u))?'Unsupported feature':'Successfully executed';

@@ -21,7 +21,7 @@ This folder holds a runner for benchmarks written and scored by someone other th
 ```
 
 - Settings left out use the defaults shown.
-- Steps are `record`, `level` (crash, ess, full), `order` (rel, story), `tv`, `ext`, `hide`, `key` (true or false), `seenTitle` (a title) and `seenFirst` (the first n movies, or any titles).
+- Steps are `record`, `level` (crash, ess, full), `order` (rel, story), `tv`, `ext`, `hide`, `key` (true or false), `seenTitle` (a title), `seenFirst` (the first n movies, or any titles) and `fit` (minutes, for the time budget panel; added for R05, reported as Unsupported feature on builds without it).
 - A case with no steps records one state.
 
 ## Run

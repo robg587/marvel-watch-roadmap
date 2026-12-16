@@ -132,3 +132,7 @@ C01 compared us with Loom Timeline, MCU Companion, Nicolfo and Avengers Countdow
 Claims to stop making, based on C01:
 - "More accurate than other guides." It isn't shown on independent references.
 - "Sony and Fox in one place" as a unique feature. Loom covers them too.
+
+## Status, 16 Dec 2026
+
+No new features until people have used what's built. Next is evidence, in this order: beta feedback, cast review, R05, time budget usability, briefing fact check, briefing comprehension. REVIEW-QUEUE.md has the files and who they go to.
