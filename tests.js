@@ -179,6 +179,17 @@ ok(hasKE?kn==='':/none is in this list/.test(kn),'B6: toggle note matches guide 
  await p.selectOption('#f-min','360');await p.waitForTimeout(100);
  ok(/^6 hours: 3 titles/.test(await p.textContent('#fsum')),'fit: 6 hours for Doomsday picks 3, got '+await p.textContent('#fsum'));
  ok(/isn't enough for the essentials/.test(await p.textContent('#fout')),'fit: says essentials do not fit');
+ ok(/2\. Important context that didn't fit/.test(await p.textContent('#fout'))&&/4\. Time left/.test(await p.textContent('#fout')),'fit: shows the groups');
+ // Doctor Strange in the Multiverse of Madness, 4 hours: one pick, no filler, optional background can be added and is counted only then
+ await p.evaluate(()=>{location.hash='mom'});await p.waitForTimeout(150);await p.selectOption('#f-min','240');await p.waitForTimeout(100);
+ ok(/^4 hours: 1 title, 1\.9 hours|^4 hours: 1 title/.test(await p.textContent('#fsum')),'fit: no filler, got '+await p.textContent('#fsum'));
+ const tl=async()=>(await p.textContent('#fout')).match(/([\d.]+ (?:hours|minutes)) of 4 hours unused/);
+ const before=await tl();const nb=await p.$$eval('#fout [data-fx]',b=>b.length);ok(before&&nb>0,'fit: time left and optional background shown');
+ if(nb){await p.click('#fout [data-fx]');await p.waitForTimeout(100);const after=await tl();
+  ok(/after .* of background you added/.test(await p.textContent('#fout'))&&(!after||after[1]!==before[1]),'fit: adding background changes time left');
+  ok((await p.textContent('#fsum')).startsWith('4 hours: 1 title'),'fit: added background is not counted as a pick');
+  await p.click('#fout [data-fx][aria-pressed="true"]');await p.waitForTimeout(100);ok((await tl())?.[1]===before[1],'fit: removing it restores time left')}
+ await p.evaluate(()=>{location.hash='doomsday'});await p.waitForTimeout(150);
  await p.selectOption('#f-min','c');await p.fill('#f-hrs','1.5');await p.waitForTimeout(100);
  const used=await p.evaluate(()=>{const o={minutes:90,tv:true,ext:true,key:true,seen:{}};return MCUB.budgetPlan(MCU.E,'doomsday',o).used});ok(used<=90,'fit: custom hours stay in budget');
  ok(/^1\.5 hours|^90 minutes|^1\.5/.test(await p.textContent('#fsum')),'fit: custom summary, got '+await p.textContent('#fsum'));

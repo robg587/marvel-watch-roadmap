@@ -1,0 +1,126 @@
+{
+ "runs": 855,
+ "same": 620,
+ "onlyBackgroundChanged": 226,
+ "storyPicksChanged": 9,
+ "examples": [
+  {
+   "target": "aou",
+   "minutes": 120,
+   "v1": [
+    "Thor: The Dark World"
+   ],
+   "v2": [],
+   "warnings": []
+  },
+  {
+   "target": "aou",
+   "minutes": 480,
+   "v1": [
+    "The Avengers",
+    "Iron Man 3",
+    "Thor: The Dark World"
+   ],
+   "v2": [
+    "Thor (previous chapter)",
+    "The Avengers",
+    "Thor: The Dark World"
+   ],
+   "warnings": []
+  },
+  {
+   "target": "aou",
+   "minutes": 720,
+   "v1": [
+    "Iron Man (background)",
+    "The Avengers",
+    "Iron Man 3",
+    "Thor: The Dark World",
+    "Captain America: The Winter Soldier"
+   ],
+   "v2": [
+    "Thor (previous chapter)",
+    "Captain America: The First Avenger (previous chapter)",
+    "The Avengers",
+    "Thor: The Dark World",
+    "Captain America: The Winter Soldier"
+   ],
+   "warnings": []
+  },
+  {
+   "target": "loki",
+   "minutes": 480,
+   "v1": [
+    "The Avengers",
+    "Thor: Ragnarok",
+    "Avengers: Endgame"
+   ],
+   "v2": [
+    "The Avengers",
+    "Avengers: Endgame"
+   ],
+   "warnings": []
+  },
+  {
+   "target": "mom",
+   "minutes": 480,
+   "v1": [
+    "Doctor Strange",
+    "Avengers: Infinity War",
+    "Spider-Man: No Way Home"
+   ],
+   "v2": [
+    "Doctor Strange",
+    "Spider-Man: Far From Home (previous chapter)",
+    "Spider-Man: No Way Home"
+   ],
+   "warnings": []
+  },
+  {
+   "target": "gotg3",
+   "minutes": 60,
+   "v1": [
+    "The Guardians of the Galaxy Holiday Special"
+   ],
+   "v2": [],
+   "warnings": []
+  },
+  {
+   "target": "gotg3",
+   "minutes": 120,
+   "v1": [
+    "The Guardians of the Galaxy Holiday Special"
+   ],
+   "v2": [],
+   "warnings": []
+  },
+  {
+   "target": "si",
+   "minutes": 360,
+   "v1": [
+    "Captain Marvel",
+    "Spider-Man: Far From Home"
+   ],
+   "v2": [
+    "Captain Marvel"
+   ],
+   "warnings": []
+  },
+  {
+   "target": "dph",
+   "minutes": 480,
+   "v1": [
+    "X-Men: First Class",
+    "X-Men: Days of Future Past",
+    "X-Men: Apocalypse"
+   ],
+   "v2": [
+    "X-Men: First Class",
+    "X-Men: Apocalypse"
+   ],
+   "warnings": [
+    "X-Men: Apocalypse follows X-Men: Days of Future Past, which didn't fit with the other picks. It stays in the plan because Dark Phoenix picks up straight from it."
+   ]
+  }
+ ]
+}
