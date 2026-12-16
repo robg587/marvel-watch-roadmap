@@ -108,7 +108,10 @@ Done since the competitive benchmark:
 - **Public site.** A static version for GitHub Pages, built from the same code, with 95 title pages and no account needed. The AI planner, group features and in-app feedback are left out, because they need Claude's platform. See PUBLIC-SITE.md.
 - **Engine v9, on a branch.** Continuity lines stop the X-Men films after Days of Future Past from pulling in the original trilogy. 48 of 2,280 lists change. R04, rescored as a regression set, goes from 13 to 15 of 16 list cases with no unneeded titles. It isn't live yet. See eval/v9/V9-REPORT.md.
 
-Still to come: the closed beta with friends, a cast review by two outside reviewers (review/CAST-REVIEW.md), and a new blind set, R05, written by someone else (eval/R05-BRIEF.md). R05 is the only fair test of v9.
+- **Time budget, on a branch.** Pick the time you have, and it picks the titles that matter most, never goes over and says what didn't fit. The time is a limit, not a target, so it never adds filler. It passed C01's two budget cases, which every product tested failed. I wrote those cases and built it after, so that shows the feature exists, not that it's good. See eval/budget/METHOD.md.
+- **Briefings, draft.** Short catch-ups written for one movie. Not in the app. Split into 116 claims for two people to fact-check before anyone uses them.
+
+Still to come, and all of it needs other people: the closed beta with friends, a cast review, a fact check of the briefings, a usability study of the time budget with five people, a comprehension study of the briefings, and a new blind set, R05, written by someone else (eval/r05/). R05 is the only fair test of v9 and the time budget. No new features until those are back.
 
 ## Roles
 
