@@ -2,13 +2,13 @@
 
 **Status.** 24 draft cards for three targets. Not reviewed, not in the app. Secret Wars cards wait until Avengers: Doomsday is out, so nothing unreleased is guessed.
 
-| Target | Cards | Reading time | Stands in for | Viewing time |
+| Target | Cards | Reading time | Covers setup from | Those titles' viewing time |
 |---|---|---|---|---|
 | Thunderbolts* | 8 | about 2 min | Black Widow, FATWS, Ant-Man and the Wasp, Hawkeye | about 13 h |
 | The Marvels | 8 | about 2 min | Captain Marvel, WandaVision, Ms. Marvel | about 13 h |
 | Spider-Man: No Way Home | 8 | about 2 min | Homecoming, Far From Home, Spider-Man, Spider-Man 2, The Amazing Spider-Man 2 | about 11 h |
 
-A briefing isn't the same as watching. The question is whether it gives enough setup to enjoy the target. Only people can answer that.
+A briefing isn't the same as watching, and nothing here claims it replaces those hours. The question is whether it gives enough setup to enjoy the target. Only people can answer that, in the comprehension study (`../../study/`).
 
 ## Files
 
@@ -19,6 +19,7 @@ A briefing isn't the same as watching. The question is whether it gives enough s
 | `PREVIEW.md` | Readable version, generated |
 | `check.js` | Format checks: length, no dashes or quotes, doesn't name its target, sources exist, names its spoilers |
 | `BRIEFING-REVIEW-blank.xlsx` | Sheet for two reviewers: accurate, spoils the target, clear |
+| `factcheck/` | The same cards split into 116 single claims, each with where to check it. Use this for accuracy |
 
 ## Choices to review
 
