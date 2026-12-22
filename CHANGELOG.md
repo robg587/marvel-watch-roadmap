@@ -3,6 +3,14 @@
 Each entry gives the problem, its root cause, the change, what I expected, what was measured and what is still limited. Benchmark numbers come from the frozen 50-case set (`eval/benchmark/`), run in the browser with a fresh profile per case.
 
 
+## 8.4.0 (prepared, not live), Avengers: Doomsday after release
+
+- **Problem.** Doomsday's picks were a guess from the announced cast. Once the film opened on December 18, the app treated it as released, dropped the provisional labels and added three titles through the cast rule (Dark Phoenix, Thor: Love and Thunder, Wakanda Forever), with nothing checked against the film.
+- **Sources.** The directors' public answer that Endgame and Loki are what to watch first, Disney+'s official "Countdown to Doomsday" list, and several spoiler-free guides by people who saw the film. Viewer votes: none yet (0 documents).
+- **Changed.** Direct links are now Endgame, Loki seasons 1 and 2, Multiverse of Madness, Thunderbolts*, First Steps and Deadpool & Wolverine. Brave New World moved to helpful, since no post-release guide named it as needed (Sam still appears through the cast rule). Added The First Avenger, The Avengers, Infinity War and No Way Home as helpful, from the Disney+ list. New spoiler-free reasons for every direct link. Endgame's card suggests the Encore version on Disney+. Where to watch says theaters only. Footer and About page say where the picks come from.
+- **Tests.** Several tests assumed Doomsday was still unreleased and had started failing on main after December 18. Checks of provisional labels now use Secret Wars, counts are read from the engine, and date checks set their own date. 1,940 app, 33 beta and 52 public-site checks pass. Outside Doomsday and Secret Wars, every list and card is unchanged.
+- **Limits.** The cast rule still adds Dark Phoenix and Love and Thunder to Essentials. No source named them. Changing that would mean an engine change, not a content one. Doomsday's runtime is still estimated.
+
 ## 8.3.1, December 15, 2026, Key Episodes note for short shows
 
 - **Fixed.** The 8.2.0 note only covered shows with 20 or more episodes. R04 case MW-73 (Doctor Strange in the Multiverse of Madness) lists WandaVision, a 9-episode show, so the note still didn't show there. The note under the toggle now appears whenever Key Episodes is on and no show in the list has a guide. Cards still mark long shows only, to keep short-show cards quiet.

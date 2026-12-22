@@ -38,7 +38,7 @@ ${CSP}
 <style>${fontsCss('')}
 .nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0}.nav a{color:inherit;font-weight:600;padding:10px 0;display:inline-block}</style>`);
 // the footer promises votes, which need the platform
-app=once(app,' After December 18, viewers can vote on what mattered most, and the roadmap will be updated from those votes.',' After December 18, the lists will be updated once the story is known.');
+app=once(app,' Viewers can vote on what mattered most, and votes feed later updates.','');
 // body: remove what needs Claude's platform
 app=cut(app,'<section id="lab" class="lab" hidden>','</section>\n');
 app=cut(app,'<section class="ask" id="ask" hidden aria-labelledby="ai-h">','</section>\n');
@@ -135,7 +135,7 @@ const aboutHtml=page('','About and known issues | Marvel watch roadmap','What th
 <ul>
 <li>When a story restarts a character in a new continuity, the planner can still list the older version. This affects some X-Men and Fantastic Four lists. It caused 6 of the 7 errors in the independent test.</li>
 <li>Cast details were entered by one person and have not been checked by anyone else. A few lists include a title because of a cast link that may be wrong.</li>
-<li>Avengers: Doomsday and Secret Wars lists are guesses from the announced cast. The plots are not known.</li>
+<li>The Avengers: Doomsday list was updated after release from the directors' comments, Disney+'s official watch list and spoiler-free guides. Its runtime is estimated. The Secret Wars list is still a guess from what has been announced.</li>
 <li>Key-episode guides exist for only four long shows. Other shows count every episode.</li>
 <li>Where to watch is for the US as of December 2026 and changes often.</li>
 <li>The spoiler-free note for The Winter Soldier hints at a reveal more than it should.</li>

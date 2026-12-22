@@ -50,7 +50,7 @@ const t=await cx.newPage();t.on('pageerror',e=>errs.push(e.message));
 await t.goto(U+'t/thun/');ok((await t.textContent('h1'))==='What to watch before Thunderbolts*','title page');
 ok(/Black Widow/.test(await t.textContent('ol.l'))&&/Falcon and the Winter Soldier/.test(await t.textContent('ol.l')),'title page lists essentials');
 await t.click('a.cta');await t.waitForTimeout(300);ok(t.url().endsWith('/#thun')&&(await t.textContent('#rt'))==='Before Thunderbolts*','title page opens planner');
-await t.goto(U+'t/doomsday/');ok(/Provisional/.test(await t.textContent('body')),'unreleased title page says provisional');
+await t.goto(U+'t/sw/');ok(/Provisional/.test(await t.textContent('body')),'unreleased title page says provisional');
 await t.goto(U+'titles.html');const nLinks=await t.locator('ul.t a').count();ok(nLinks===95,'title index lists 95, got '+nLinks);
 let broken=0;for(const h of await t.$$eval('ul.t a',a=>a.map(x=>x.href))){const r=await (await cx.request.get(h)).status();if(r!==200)broken++}ok(!broken,'title links resolve, broken '+broken);
 await t.goto(U+'about.html');ok(/Known issues/.test(await t.textContent('#issues'))&&!/more accurate than/.test((await t.textContent('body')).replace("I don't claim it is more accurate than","")),'about page, no accuracy claim');

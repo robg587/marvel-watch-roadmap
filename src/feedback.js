@@ -1,7 +1,7 @@
 // Beta feedback. Interface only: it reads the current list from the app and never changes the engine.
 // Storage: one doc per person at feedback/{account id}, holding up to 20 submissions.
 // Rules: feedback is read:owner, feedback/{self} is read/write:interact, so only the owner reads everyone's.
-const UIV='8.3.1';
+const UIV='8.4.0';
 const FB={un:new Set(),rows:[],docs:0,sub:false,state:'idle'};
 const FBCOLS=['respondent','submitted_at','app_version','engine_version','target_id','target_title','viewing_mode','order','tv_series','sony_fox_netflix','key_episodes','hide_seen','recommendation_list','relevance_1to5','ease_1to5','missing','unnecessary_from_list','unnecessary_other','use_again','comment'];
 const MODEN={crash:'Crash course',ess:'Essentials',full:'Full context'};

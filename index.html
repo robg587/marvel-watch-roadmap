@@ -278,7 +278,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 <footer class="band"><div class="wrap">
   <p>Solid red circles are essential to follow the story. Dashed circles add helpful context. Blue "other universe" titles come from a different reality that crosses into the main one.</p>
   <p>Story timeline follows Marvel's own timeline order. Fans argue about a few spots, like where Doctor Strange and Hawkeye fall. Titles from other universes sit just before the first title that needs them.</p>
-  <p>Avengers: Doomsday and Secret Wars picks come from the announced cast, because the plots are still secret. Doomsday opens December 18, 2026. Runtimes for titles not yet out are estimated. After December 18, viewers can vote on what mattered most, and the roadmap will be updated from those votes.</p>
+  <p>Avengers: Doomsday picks were updated after its December 18 release, from the directors' comments, Disney+'s official watch list and spoiler-free guides by people who saw it. Its runtime is estimated until an official one is confirmed. Secret Wars picks are still a guess, because it isn't out yet. Viewers can vote on what mattered most, and votes feed later updates.</p>
   <p>Where to watch is for the US as of December 2026 and changes often. Use "other options" for the latest. Episode times are estimates.</p>
   <p><b>Fan-made beta.</b> Not affiliated with or endorsed by Marvel, Disney, Sony, Fox or Netflix. Your checkmarks stay in this browser unless you turn on group sharing, which shows your name and checkmarks to everyone with access to this page. Ask the planner runs on your own Claude account and only knows this app's list. Its recent answers stay in this browser. Feedback you send is saved for the app owner only.</p>
   <p id="ver"></p>
@@ -354,7 +354,7 @@ const D=[
 ['olk','The Punisher: One Last Kill','2026-05-12','p','M','main',54,['ddba'],['pun','ddba2'],'An hour-long Frank Castle special set during Born Again season 2.',null,'punisher special'],
 ['vq','VisionQuest','2026-10-14','s','M','main',55,['wv','agatha'],['aou'],'Vision searches for who he really is. Closes the story WandaVision began.',8,'vision quest'],
 ['bnd','Spider-Man: Brand New Day','2026-07-31','m','M','main',56,['nwh'],['hc','ffh','ih','olk'],'Peter, now on his own, deals with strange changes to his body. The Hulk and the Punisher appear.',null,'spiderman 4 brand new day bnd'],
-['doomsday','Avengers: Doomsday','2026-12-18','m','M','main',57,['eg','ff','thun','cabnw','dp','loki2'],['wf','sc','qm','tlt','marvels','bnd','xm','x2','xm3','dofp'],'Announced: Robert Downey Jr. plays Doctor Doom, with heroes from several universes. Story details are not confirmed.',null,'doomsday avengers 5 doctor doom next avengers new avengers movie latest'],
+['doomsday','Avengers: Doomsday','2026-12-18','m','M','main',57,['eg','loki','loki2','mom','thun','ff','dp'],['cabnw','xm','x2','cap','av','iw','nwh','sc','wf','xm3','dofp','tlt','qm','marvels','bnd'],'Robert Downey Jr. plays Doctor Doom. Heroes from across the multiverse unite, including the Fantastic Four and the original X-Men.',null,'doomsday avengers 5 doctor doom next avengers new avengers movie latest'],
 ['sw','Avengers: Secret Wars','2027-12-17','m','M','main',58,['doomsday'],['nwh','mom','loki2'],'The planned finale of the Multiverse Saga. Not out yet.',null,'secret wars avengers 6'],
 ['whatif','What If...?','2021-08-11','s','M','multi',0,['eg'],['loki'],'Animated stories that change one moment in Marvel history. Seasons 1 to 3.',26,'what if'],
 ['mz','Marvel Zombies','2025-09-24','s','M','multi',0,['whatif'],[],'Surviving heroes in a universe overrun by zombies. Animated.',4,'zombies'],
@@ -405,8 +405,8 @@ const PROV={
  'doomsday>eg':['inferred','Many announced characters were last together here.'],
  'sw>doomsday':['confirmed','Marvel announced Secret Wars as the Avengers film that follows Doomsday.']};
 const PROVNOTE={
- doomsday:{conf:'Opens December 18, 2026. Announced cast includes Robert Downey Jr. as Doctor Doom, Steve Rogers, Thor, Loki, Sam Wilson, the Thunderbolts, Shuri, the Fantastic Four and the original Fox X-Men.',
-   unk:'The story. Which earlier titles matter most will only be clear after release.'},
+ doomsday:{conf:'Released December 18, 2026. Picks were updated after release from the directors\' comments, Disney+\'s official watch list and spoiler-free guides.',
+   unk:'Nothing. This note only shows for titles not out yet.'},
  sw:{conf:'Opens December 17, 2027, and follows Avengers: Doomsday.',
    unk:'The cast and the story. Beyond the Doomsday link, anything here would be a guess, so nothing else is listed.'}};
 
@@ -702,12 +702,18 @@ const WHY={
 'bnd>ffh':'Peter\'s second MCU solo film.',
 'bnd>ih':'The Hulk appears.',
 'bnd>olk':'The Punisher appears.',
-'doomsday>eg':'Many heroes here were last together in Endgame.',
+'doomsday>eg':'Many heroes here were last together in Endgame. If you can, watch Endgame: Encore on Disney+, which adds a few minutes tied to this film.',
+'doomsday>loki':'Loki\'s story leads into this one. The directors named Loki as one of the two things to watch first.',
+'doomsday>mom':'The rules of the multiverse that this film builds on.',
+'doomsday>cap':'Steve Rogers\' beginning.',
+'doomsday>av':'The first time the Avengers team up.',
+'doomsday>iw':'The last time the Avengers faced a threat this size.',
+'doomsday>nwh':'More of the multiverse cracking open.',
 'doomsday>ff':'The Fantastic Four join from their own universe.',
-'doomsday>thun':'This new team plays a part.',
+'doomsday>thun':'This team\'s story continues here, starting from where Thunderbolts* ends.',
 'doomsday>cabnw':'Sam leads as Captain America.',
 'doomsday>dp':'The rules of the multiverse, and the Fox heroes\' place in it.',
-'doomsday>loki2':'The state of the timelines comes from here.',
+'doomsday>loki2':'The state of the timelines comes from here, above all the final episode.',
 'doomsday>wf':'Shuri and Wakanda.',
 'doomsday>sc':'Shang-Chi appears.',
 'doomsday>qm':'Kang and the multiverse.',
@@ -760,7 +766,7 @@ const epMin=x=>x.id==='xtas'?22:ANIM.has(x.id)?30:x.st==='N'?55:x.st==='A'?43:45
 const epsOf=(x,key)=>key&&KE[x.id]?KE[x.id].n:(x.len??6);
 const mins=(x,key)=>x.ty==='s'?epsOf(x,key)*epMin(x):(x.len??130);
 // US streaming as of December 2026. Changes often, so every card also links out.
-const WATCH={doomsday:'In theaters from December 18',sw:'Not out yet',bnd:'Rent or buy digitally',venom:'Varies by service',venom2:'Varies by service',venom3:'Varies by service',blade:'Varies by service',hc:'Disney+ or Netflix'};
+const WATCH={doomsday:'In theaters only, from December 18',sw:'Not out yet',bnd:'Rent or buy digitally',venom:'Varies by service',venom2:'Varies by service',venom3:'Varies by service',blade:'Varies by service',hc:'Disney+ or Netflix'};
 const where=x=>WATCH[x.id]||'Disney+';
 const jw=x=>'https://www.justwatch.com/us/search?q='+encodeURIComponent(x.t.replace(/\s*\(season \d\)/,''));
 function buildPlan(L,hpd,opt){
@@ -1479,7 +1485,7 @@ window.addEventListener('hashchange',route);
 // Beta feedback. Interface only: it reads the current list from the app and never changes the engine.
 // Storage: one doc per person at feedback/{account id}, holding up to 20 submissions.
 // Rules: feedback is read:owner, feedback/{self} is read/write:interact, so only the owner reads everyone's.
-const UIV='8.3.1';
+const UIV='8.4.0';
 const FB={un:new Set(),rows:[],docs:0,sub:false,state:'idle'};
 const FBCOLS=['respondent','submitted_at','app_version','engine_version','target_id','target_title','viewing_mode','order','tv_series','sony_fox_netflix','key_episodes','hide_seen','recommendation_list','relevance_1to5','ease_1to5','missing','unnecessary_from_list','unnecessary_other','use_again','comment'];
 const MODEN={crash:'Crash course',ess:'Essentials',full:'Full context'};

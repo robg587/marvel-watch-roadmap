@@ -36,7 +36,7 @@ async function check(p,dev,tag){
     const visible=S.hide?L.filter(x=>!S.w[x.id]).length:L.length;
     const dates=L.map(x=>x.d);
     const sorted=S.o!=='rel'||dates.every((d,i)=>!i||dates[i-1]<=d);
-    const hashOk=location.hash.slice(1)===S.t;
+    const hashOk=location.hash.slice(1).split('&')[0]===S.t;// 8.3.0: the link also carries non-default settings
     const over=document.documentElement.scrollWidth>innerWidth+1;
     const prog=document.getElementById('pl').textContent;
     const leftMode=!!S.hide&&/left to watch/.test(document.getElementById('nl').textContent); // v8: with seen hidden, the big number is what is left

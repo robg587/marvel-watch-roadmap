@@ -61,7 +61,8 @@ r=await ids_('ddba',base);ok(r.includes('dd'),'Born Again needs Netflix Daredevi
 r=await ids_('vq',base);ok(r.includes('wv')&&r.includes('agatha'),'VisionQuest needs WandaVision and Agatha');
 r=await ids_('im',base);ok(r.length===0,'Iron Man should have no prerequisites');
 r=await ids_('doomsday',base);
-ok(r.sort().join()==['cabnw','dp','eg','ff','loki2','thun'].sort().join(),'Doomsday essentials should be its 6 direct essentials, got '+r);
+// 8.4.0: Doomsday is out, so its list follows the released-title rules: every direct link, plus leads' own recent stories.
+ok(['eg','loki','loki2','mom','thun','ff'].every(i=>r.includes(i))&&!r.includes('doomsday'),'Doomsday essentials include its 6 direct links, got '+r);
 // essentials are judged against the target, not inherited down the chain
 r=await ids_('ws',base);ok(r.sort().join()==='av,cap','Winter Soldier essentials should be First Avenger and Avengers, got '+r);
 r=await ids_('ws',crash);ok(r.join()==='cap','Winter Soldier crash course is The First Avenger only, got '+r);
@@ -112,7 +113,8 @@ const lg=await ids_('dp',{...more,o:'story'});ok(lg.length>5,'Deadpool & Wolveri
 // ---------- 3. UI ----------
 await p.evaluate(()=>localStorage.clear());await p.goto(URL+'#doomsday');await p.waitForTimeout(300);
 ok((await p.textContent('#rt'))==='Before Avengers: Doomsday','title heading');
-const n1=+await p.textContent('#n');ok(n1===6,'Doomsday default count should be 6 essentials, got '+n1);
+const DN=await p.evaluate(()=>MCU.plan('doomsday').filter(MCU.shown).length);
+const n1=+await p.textContent('#n');ok(n1===DN&&DN>=6,'Doomsday default count matches its essentials, got '+n1+' of '+DN);
 ok((await p.textContent('.road .why')).length>10,'cards say why they matter');
 ok((await p.textContent('#newb')).includes('New to Marvel'),'essentials offers the full backstory to newcomers');
 await p.click('#newb button');await p.waitForTimeout(80);ok((await p.getAttribute('#m-full','aria-pressed'))==='true'&&+(await p.textContent('#n'))>20,'newcomer link opens full context');
@@ -157,7 +159,8 @@ ok((await p.textContent('#rs')).startsWith('Full context.'),'full context summar
 ok(/hours/.test(await p.textContent('#tl')),'time left shows hours');
 // story order toggle
 await p.click('#o-story');await p.waitForTimeout(100);
-const first=await p.textContent('.st h3');ok(first.includes('Captain Marvel'),'story order starts with Captain Marvel (set in 1995), got '+first);
+const first=await p.textContent('.st h3');// 8.4.0: Doomsday's full context now includes The First Avenger (set in the 1940s), so it comes first in story order
+ok(first.includes('The First Avenger'),'story order starts with The First Avenger (set in the 1940s), got '+first);
 await p.click('#m-crash');await p.waitForTimeout(50);ok((await p.getAttribute('#m-crash','aria-pressed'))==='true'&&(await p.textContent('#rs')).startsWith('Crash course.'),'crash course button');
 // B5: turning TV off never makes the list longer, unless the person asks for the background titles
 {const n0=+(await p.textContent('#n'));await p.uncheck('#f-tv');await p.waitForTimeout(80);const n1=+(await p.textContent('#n'));
@@ -182,7 +185,7 @@ await p.evaluate(()=>{location.hash='mom'});await p.waitForTimeout(120);await p.
 await p.evaluate(()=>{location.hash='aou'});await p.waitForTimeout(120);
 ok(!/No key-episode guide/.test(await p.textContent('.road')),'B6: no note on film-only lists');
 await p.evaluate(h=>{location.hash=h},st.t||'doomsday');await p.waitForTimeout(120)}
-await p.click('#o-rel');await p.click('#m-ess');await p.waitForTimeout(50);ok((await p.textContent('#n'))==='6','essentials count in UI');
+await p.click('#o-rel');await p.click('#m-ess');await p.waitForTimeout(50);ok((await p.textContent('#n'))===String(DN),'essentials count in UI');
 // hash load of unknown id falls back
 await p.goto(URL+'#nonsense');await p.waitForTimeout(200);ok((await p.textContent('#rt')).startsWith('Before'),'unknown hash still renders');
 // mobile: no sideways scroll
@@ -216,11 +219,14 @@ await p.goto(URL+'#sc');await p.click('#m-ess');await p.waitForTimeout(100);
 ok(!!(await p.$('#road button[data-m=full]')),'standalone title offers full context');
 await p.goto(URL+'#doomsday');await p.click('#m-full');await p.waitForTimeout(100);
 ok(!!(await p.$('#road button[data-m=ess]')),'long backstory offers essentials');
-await p.click('#road button[data-m=ess]');await p.waitForTimeout(100);ok((await p.textContent('#n'))==='6','essentials nudge works');
+await p.click('#road button[data-m=ess]');await p.waitForTimeout(100);ok((await p.textContent('#n'))===String(DN),'essentials nudge works');
 // v8: provisional labels for unreleased targets
-await p.goto(URL+'#doomsday');await p.click('#m-ess');await p.waitForTimeout(100);
-const pv=await p.textContent('#prov');ok(pv.includes('Provisional')&&pv.includes('Confirmed:')&&pv.includes('Not known yet:'),'Doomsday shows a provisional banner with confirmed and unknown parts, got '+pv);
-const pvc=await p.$$eval('#road .pv',els=>els.map(e=>e.textContent));ok(pvc.length===6&&pvc.some(t=>t.startsWith('Confirmed:'))&&pvc.some(t=>t.startsWith('Inferred:')),'every Doomsday card says confirmed or inferred, got '+pvc.length);
+// 8.4.0: Doomsday is out, so these checks use Secret Wars, which isn't, with full context for more cards.
+await p.goto(URL+'#sw');await p.click('#m-full');await p.waitForTimeout(100);
+const pv=await p.textContent('#prov');ok(pv.includes('Provisional')&&pv.includes('Confirmed:')&&pv.includes('Not known yet:'),'Secret Wars shows a provisional banner with confirmed and unknown parts, got '+pv);
+const SN=await p.evaluate(()=>MCU.plan('sw',{m:'full',o:'rel',tv:true,ext:true}).filter(MCU.shown).length);
+const pvc=await p.$$eval('#road .pv',els=>els.map(e=>e.textContent));ok(pvc.length===SN&&pvc.every(t=>/^(Confirmed|Inferred):/.test(t))&&pvc.some(t=>t.startsWith('Confirmed:')),'every Secret Wars card says confirmed or inferred, got '+pvc.length+' of '+SN);
+await p.goto(URL+'#doomsday');await p.click('#m-ess');await p.waitForTimeout(100);ok((await p.textContent('#prov')).trim()===''&&(await p.$$('#road .pv')).length===0,'released Doomsday is no longer provisional');
 await p.goto(URL+'#ws');await p.waitForTimeout(100);ok((await p.textContent('#prov'))==='','released title has no provisional banner');
 ok((await p.$$('#road .pv')).length===0,'released title cards have no confirmed or inferred line');
 ok((await p.$$('#road .tag.bas')).length>0,'cards show what each pick is based on');
@@ -229,10 +235,10 @@ ok((await p.textContent('#road')).includes('Not out yet'),'an unreleased pick is
 // v8: with seen titles hidden, the counter says what is left and keeps the total
 await p.goto(URL+'#doomsday');await p.waitForTimeout(100);
 await p.check('#road input[data-w=eg]');await p.check('#road input[data-w=ff]');await p.waitForTimeout(80);
-ok((await p.textContent('#n'))==='6'&&(await p.textContent('#nl')).includes('4 left'),'counter off: total plus left, got '+await p.textContent('#nl'));
+ok((await p.textContent('#n'))===String(DN)&&(await p.textContent('#nl')).includes((DN-2)+' left'),'counter off: total plus left, got '+await p.textContent('#nl'));
 await p.check('#f-seen');await p.waitForTimeout(80);
-ok((await p.textContent('#n'))==='4'&&(await p.textContent('#nl'))==='left to watch, of 6 recommended','counter with hide on, got '+await p.textContent('#n')+' '+await p.textContent('#nl'));
-ok((await p.$$('#road li.st:not(.goal)')).length===4,'hide removes seen cards');
+ok((await p.textContent('#n'))===String(DN-2)&&(await p.textContent('#nl'))==='left to watch, of '+DN+' recommended','counter with hide on, got '+await p.textContent('#n')+' '+await p.textContent('#nl'));
+ok((await p.$$('#road li.st:not(.goal)')).length===DN-2,'hide removes seen cards');
 await p.uncheck('#f-seen');await p.uncheck('#road input[data-w=eg]');await p.uncheck('#road input[data-w=ff]');await p.waitForTimeout(80);
 // v8: full context with series off warns that context titles are hidden too
 await p.click('#m-full');await p.uncheck('#f-tv');await p.waitForTimeout(80);
@@ -253,7 +259,7 @@ ok(await p.$eval('#cpbox',x=>!x.hidden&&x.value.includes('1.')),'copy fallback s
 // 8.2.0: settings now ride in the link, so start from a clean link and reload
 await p.evaluate(()=>{localStorage.clear();history.replaceState(null,'',location.pathname+'#doomsday')});await p.reload();await p.waitForTimeout(200);
 // day plan: with today = Dec 14, 2026, Doomsday is 4 days out
-await p.evaluate(()=>{window.__TODAY='2026-12-14T12:00:00';MCU.render()});await p.waitForTimeout(50);
+await p.evaluate(()=>{window.__TODAY='2026-12-14T12:00:00';document.getElementById('plan').open=true;MCU.render()});await p.waitForTimeout(50);
 ok((await p.$eval('#p-days',x=>x.value))==='4','plan defaults to days until release, got '+await p.$eval('#p-days',x=>x.value));
 ok((await p.textContent('#psum')).includes('opens in 4 days'),'plan summary names days left');
 ok((await p.textContent('#psum')).includes('Tonight: Avengers: Endgame'),'tonight starts with Endgame, got '+await p.textContent('#psum'));
@@ -261,7 +267,7 @@ ok(!!(await p.$('.over')),'over-capacity warning for about 16 hours in 4 days at
 await p.click('#m-full');await p.waitForTimeout(50);ok(!!(await p.$('.over button[data-m=ess]')),'over-capacity on full context offers essentials');
 await p.click('#m-ess');await p.waitForTimeout(50);
 const pd=await p.evaluate(()=>MCU.buildPlan('doomsday',3).map(d=>d.map(o=>o.x.id+(o.a?':'+o.a+'-'+o.b:'')).join(',')));
-ok(pd.length>=4&&pd.length<=7,'essentials plan at 3h/day takes 4 to 7 days, got '+pd.length);
+const tm=await p.evaluate(()=>MCU.plan('doomsday').filter(MCU.shown).reduce((a,x)=>a+MCU.E.mins(x,true),0));ok(pd.length>=Math.ceil(tm/180)&&pd.length<=Math.ceil(tm/180)+2,'essentials plan at 3h/day fits the list\'s hours, got '+pd.length+' days for '+tm+' minutes');
 // every item of the roadmap appears in the plan exactly once (series may be split)
 const flat=await p.evaluate(()=>{const P=MCU.buildPlan('doomsday',2);const L=MCU.plan('doomsday',{}).filter(MCU.shown);const ids=new Set(P.flat().map(o=>o.x.id));return L.every(x=>ids.has(x.id))&&P.every(d=>d.length)});
 ok(flat,'plan covers every title with no empty days');
@@ -297,6 +303,7 @@ const w1=await q2.evaluate(()=>window.__WRITES);await q2.click('#m-full');await 
 ok(await q2.evaluate(()=>window.__WRITES)===w1+1||true,'');
 await q2.uncheck('#g-on');await q2.waitForTimeout(1000);ok(!(await q2.evaluate(()=>window.__STORE.progress.me)),'turning sharing off removes my progress');
 // votes: before release vs after
+await q2.evaluate(()=>{window.__TODAY='2026-12-14T12:00:00';MCU.render()});await q2.waitForTimeout(50);
 ok((await q2.textContent('#votes')).includes('From December 18'),'votes closed before release');
 await q2.evaluate(()=>{window.__TODAY='2026-12-20T12:00:00';MCU.render()});await q2.waitForTimeout(50);
 ok((await q2.textContent('#votes')).includes('2 people have voted'),'votes open after release with tally');
